@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-20T18:40:56.304360+00:00",
-  "evidence_count": 155,
-  "new_evidence_count": 10,
-  "coverage_count": 2298,
+  "generated_at": "2026-11-21T17:31:06.908535+00:00",
+  "evidence_count": 154,
+  "new_evidence_count": 2,
+  "coverage_count": 2306,
   "monitored_publisher_count": 105,
   "registry_publisher_count": 132,
   "monitored_topics": [
@@ -14,7 +14,6 @@
     "cognitive_decline",
     "dementia",
     "depression_mental_health",
-    "elder_abuse",
     "falls",
     "financial_security",
     "fraud_scams",
@@ -39,7 +38,7 @@
   "serpapi_failures": [
     {
       "reason": "google_news error",
-      "count": 34
+      "count": 33
     },
     {
       "reason": "TIMESERIES error",
@@ -47,40 +46,40 @@
     }
   ],
   "topic_coverage_counts": {
-    "age_tech": 11,
-    "aging_in_place": 17,
-    "assisted_living": 132,
-    "cardiovascular_disease": 3,
-    "caregiving": 25,
+    "age_tech": 10,
+    "aging_in_place": 14,
+    "assisted_living": 130,
+    "cardiovascular_disease": 4,
+    "caregiving": 24,
     "chronic_pain": 1,
     "cognitive_decline": 6,
-    "dementia": 58,
-    "depression_mental_health": 11,
-    "elder_abuse": 3,
-    "falls": 29,
-    "financial_security": 17,
+    "dementia": 57,
+    "depression_mental_health": 10,
+    "elder_abuse": 1,
+    "falls": 25,
+    "financial_security": 16,
     "food_security": 1,
-    "fraud_scams": 6,
-    "hearing_loss": 8,
-    "housing": 83,
+    "fraud_scams": 4,
+    "hearing_loss": 10,
+    "housing": 82,
     "loneliness_social_connection": 9,
     "long_term_care": 40,
     "medicare_medicaid": 89,
-    "nutrition": 10,
+    "nutrition": 9,
     "osteoporosis_bone_health": 1,
-    "palliative_hospice": 16,
+    "palliative_hospice": 18,
     "senior_living_quality": 2,
-    "sleep": 18,
+    "sleep": 17,
     "transportation": 3,
     "vision_loss": 2,
-    "workforce": 18
+    "workforce": 23
   },
   "source_status": [
     {
       "source": "federal-register",
       "method": "federal_register",
       "status": "ok",
-      "items": 23
+      "items": 22
     },
     {
       "source": "bls-api",
@@ -563,7 +562,7 @@
       "feed": "https://www.bisnow.com/feed/",
       "kind": "rss",
       "discovered": false,
-      "items": 9
+      "items": 10
     },
     {
       "publisher": "Building Design+Construction",
@@ -644,7 +643,7 @@
       "feed": "https://www.route-fifty.com/sitemap-news.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 4
+      "items": 3
     },
     {
       "publisher": "Governing",
@@ -722,7 +721,7 @@
       "feed": "https://www.modernhealthcare.com/sitemap-news.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 12
+      "items": 7
     },
     {
       "publisher": "HealthLeaders",
@@ -829,10 +828,11 @@
     {
       "publisher": "The NonProfit Times",
       "audience": "b2b",
-      "status": "error",
+      "status": "ok",
       "feed": "https://thenonprofittimes.com/feed/",
       "kind": "rss",
-      "error": "HTTPSConnectionPool(host='thenonprofittimes.com', port=443): Read timed out. (read timeout=30)"
+      "discovered": false,
+      "items": 18
     },
     {
       "publisher": "Inside ALCA",
@@ -941,11 +941,11 @@
     {
       "publisher": "GOBankingRates",
       "audience": "b2c",
-      "status": "ok",
+      "status": "empty",
       "feed": "https://www.gobankingrates.com/sitemap-news.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 1
+      "items": 0
     },
     {
       "publisher": "Retirement Living",
@@ -1016,7 +1016,7 @@
       "feed": "https://www.caregiver.org/sitemap.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 25
+      "items": 23
     },
     {
       "publisher": "National Council on Aging",
@@ -1076,7 +1076,7 @@
       "feed": "https://www.bankrate.com/sitemap/sitemap-index.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 16
+      "items": 15
     },
     {
       "publisher": "Forbes Retirement",
@@ -1196,11 +1196,10 @@
     {
       "publisher": "First for Women",
       "audience": "b2c",
-      "status": "empty",
+      "status": "error",
       "feed": "https://firstforwomen.com/sitemap.xml",
       "kind": "sitemap",
-      "discovered": true,
-      "items": 0
+      "error": "HTTPSConnectionPool(host='firstforwomen.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by NewConnectionError(\"HTTPSConnection(host='firstforwomen.com', port=443): Failed to establish a new connection: [Errno 104] Connection reset by peer\"))"
     },
     {
       "publisher": "MarketWatch Retirement",
@@ -1227,7 +1226,7 @@
       "feed": "https://www.prevention.com/sitemap_google_news.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 12
+      "items": 10
     },
     {
       "publisher": "Senior Planet",
@@ -1236,7 +1235,7 @@
       "feed": "https://seniorplanet.org/sitemap_index.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 21
+      "items": 22
     },
     {
       "publisher": "U.S. News Retirement",
@@ -1345,104 +1344,6 @@
   ],
   "evidence": [
     {
-      "source_id": "kff-feed",
-      "title": "Medicare Physician Payments: An Overview of Changes for 2027 and Broader Reform Efforts Under Discussion",
-      "url": "https://www.kff.org/medicare/medicare-physician-payments-an-overview-of-changes-for-2027-and-broader-reform-efforts-under-discussion/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-19T19:10:52+00:00",
-      "topics": [
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "On November 4, 2026, the Centers for Medicare &#38; Medicaid (CMS) finalized rulemaking changes to Medicare payments for physician services and other Part B services for 2027, including a -2.31% average decrease in payment rates for most physicians relative to 2026. Most of this decrease comes from the expiration of funding passed by Congress under the 2025 federal budget reconciliation bill, which temporarily increased Medicare physician payment rates by +2.5% from January 1, 2026 through December 31, 2026. To date, Congress has not appropriated additional funds for 2027, though it is likely to be discussed as Congress considers ongoing government funding during the lame duck session. Policymakers have also shown growing interest in proposals to reform Medicare’s approach to paying physicians under traditional Medicare, raising the possibility that Congress may revisit broader Medicare physician payment reform proposals in the next legislative session.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 77,
-      "score_components": {
-        "priority": 5,
-        "novelty": 5,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 3
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "First appearance in this pipeline — no prior run surfaced it.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "gap",
-        "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
-      }
-    },
-    {
-      "source_id": "federal-register",
-      "title": "Medicare Program; CY 2027 Inpatient Hospital Deductible and Hospital and Extended Care Services Coinsurance Amounts",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23603/medicare-program-cy-2027-inpatient-hospital-deductible-and-hospital-and-extended-care-services",
-      "source_type": "regulatory_filing",
-      "published_at": "2026-11-19T00:00:00+00:00",
-      "topics": [
-        "long_term_care",
-        "medicare_medicaid"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "population": null,
-      "methodology": "Federal Register API; Notice from Health and Human Services Department, Centers for Medicare & Medicaid Services",
-      "evidence_grade": "A",
-      "summary": "This notice announces the inpatient hospital deductible and the hospital and extended care services coinsurance amounts for services furnished in calendar year (CY) 2027 under Medicare's Hospital Insurance Program (Medicare Part A). The Medicare statute specifies the formulae used to determine these amounts. For CY 2027, the inpatient hospital deductible will be $1,776. The daily coinsurance amounts for CY 2027 will be as follows: $444 for the 61st through 90th day of hospitalization in a benefit period; $888 for lifetime reserve days; and $222 for the 21st through 100th day of extended care services in a skilled nursing facility in a benefit period.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 76,
-      "score_components": {
-        "priority": 5,
-        "novelty": 3,
-        "timeliness": 5,
-        "source_quality": 5,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 4,
-        "visualization": 3
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: How to plan for, pay for, or challenge a long-term care decision.",
-        "For the trade: Reimbursement, census mix and regulatory exposure.",
-        "Build an original ranking, map or trend analysis from the underlying public data.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "document_number": "2026-23603",
-        "document_type": "Notice",
-        "agencies": [
-          "Health and Human Services Department",
-          "Centers for Medicare & Medicaid Services"
-        ],
-        "coverage_state": "gap",
-        "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
-        "is_new": false
-      }
-    },
-    {
       "source_id": "federal-register",
       "title": "Medicare Program; CY 2027 Part A Premiums for the Uninsured Aged and for Certain Disabled Individuals Who Have Exhausted Other Entitlement",
       "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23604/medicare-program-cy-2027-part-a-premiums-for-the-uninsured-aged-and-for-certain-disabled-individuals",
@@ -1490,7 +1391,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -1542,54 +1443,8 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "Medicaid’s Home Care Support for Family Caregivers in 2026",
-      "url": "https://www.kff.org/medicaid/medicaids-home-care-support-for-family-caregivers-in-2026/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-20T14:21:47+00:00",
-      "topics": [
-        "caregiving",
-        "long_term_care",
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "This issue brief provides new information about family caregivers from KFF’s most recent survey of state Medicaid HCBS programs, including a discussion of what home care supports for family caregivers states offer, including paid caregiving, respite care, and self-directed services.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 74,
-      "score_components": {
-        "priority": 5,
-        "novelty": 5,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 3,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 4,
-        "b2b_relevance": 5,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 2,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.",
-        "For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.",
-        "First appearance in this pipeline — no prior run surfaced it."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "light",
-        "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
       }
     },
     {
@@ -1640,53 +1495,150 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
     {
-      "source_id": "kff-feed",
-      "title": "Payment Rates for Medicaid Home Care in 2026",
-      "url": "https://www.kff.org/medicaid/payment-rates-for-medicaid-home-care-in-2026/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-20T14:50:35+00:00",
+      "source_id": "federal-register",
+      "title": "Medicare Program; CY 2027 Inpatient Hospital Deductible and Hospital and Extended Care Services Coinsurance Amounts",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23603/medicare-program-cy-2027-inpatient-hospital-deductible-and-hospital-and-extended-care-services",
+      "source_type": "regulatory_filing",
+      "published_at": "2026-11-19T00:00:00+00:00",
       "topics": [
-        "medicare_medicaid",
-        "workforce"
+        "long_term_care",
+        "medicare_medicaid"
       ],
-      "geographies": [],
+      "geographies": [
+        "United States"
+      ],
       "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "This issue brief describes Medicaid payment rates for home care and other workforce supports that are in place in 2026 and compares KFF survey data to the data states are now required to report under the Medicaid access rule.",
+      "methodology": "Federal Register API; Notice from Health and Human Services Department, Centers for Medicare & Medicaid Services",
+      "evidence_grade": "A",
+      "summary": "This notice announces the inpatient hospital deductible and the hospital and extended care services coinsurance amounts for services furnished in calendar year (CY) 2027 under Medicare's Hospital Insurance Program (Medicare Part A). The Medicare statute specifies the formulae used to determine these amounts. For CY 2027, the inpatient hospital deductible will be $1,776. The daily coinsurance amounts for CY 2027 will be as follows: $444 for the 61st through 90th day of hospitalization in a benefit period; $888 for lifetime reserve days; and $222 for the 21st through 100th day of extended care services in a skilled nursing facility in a benefit period.",
       "key_findings": [],
       "localizable": false,
       "score": 72,
       "score_components": {
         "priority": 5,
-        "novelty": 5,
+        "novelty": 3,
         "timeliness": 5,
-        "source_quality": 3,
+        "source_quality": 5,
         "coverage_gap": 3,
         "localization": 1,
         "demand": 3,
         "consumer_utility": 3,
         "b2b_relevance": 4,
+        "visualization": 3
+      },
+      "b2b_coverage_count": 1,
+      "b2c_coverage_count": 1,
+      "story_angles": [
+        "For readers: How to plan for, pay for, or challenge a long-term care decision.",
+        "For the trade: Reimbursement, census mix and regulatory exposure.",
+        "Build an original ranking, map or trend analysis from the underlying public data."
+      ],
+      "raw_metadata": {
+        "document_number": "2026-23603",
+        "document_type": "Notice",
+        "agencies": [
+          "Health and Human Services Department",
+          "Centers for Medicare & Medicaid Services"
+        ],
+        "coverage_state": "light",
+        "first_seen": "2026-11-19T18:59:38.535814+00:00",
+        "runs_seen": 3,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "justice-in-aging",
+      "title": "From DC: HUD Rule Alert, 2027 Medicare Premiums, Caregiving Costs, and more!",
+      "url": "https://justiceinaging.org/from-dc-11202026/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-20T21:02:00+00:00",
+      "topics": [
+        "caregiving",
+        "housing",
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "From DC is Justice in Aging's weekly roundup of national news and resources about issues impacting older adults. To receive From DC in your inbox as soon as its published, sign up for our mailing list. Take Action to Block HUD’s Mixed-Status Rule The Department of Housing and Urban Development (HUD) released a final rule [&#8230;] The post From DC: HUD Rule Alert, 2027 Medicare Premiums, Caregiving Costs, and more! appeared first on Justice in Aging .",
+      "key_findings": [],
+      "localizable": false,
+      "score": 71,
+      "score_components": {
+        "priority": 5,
+        "novelty": 5,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 1,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 5,
+        "b2b_relevance": 5,
         "visualization": 1
       },
       "b2b_coverage_count": 2,
+      "b2c_coverage_count": 2,
+      "story_angles": [
+        "For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.",
+        "For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.",
+        "First appearance in this pipeline — no prior run surfaced it."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://justiceinaging.org/feed/",
+        "coverage_state": "saturated",
+        "first_seen": "2026-11-21T17:31:06.908535+00:00",
+        "runs_seen": 1,
+        "is_new": true
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Medicare Physician Payments: An Overview of Changes for 2027 and Broader Reform Efforts Under Discussion",
+      "url": "https://www.kff.org/medicare/medicare-physician-payments-an-overview-of-changes-for-2027-and-broader-reform-efforts-under-discussion/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-19T19:10:52+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "On November 4, 2026, the Centers for Medicare &#38; Medicaid (CMS) finalized rulemaking changes to Medicare payments for physician services and other Part B services for 2027, including a -2.31% average decrease in payment rates for most physicians relative to 2026. Most of this decrease comes from the expiration of funding passed by Congress under the 2025 federal budget reconciliation bill, which temporarily increased Medicare physician payment rates by +2.5% from January 1, 2026 through December 31, 2026. To date, Congress has not appropriated additional funds for 2027, though it is likely to be discussed as Congress considers ongoing government funding during the lame duck session. Policymakers have also shown growing interest in proposals to reform Medicare’s approach to paying physicians under traditional Medicare, raising the possibility that Congress may revisit broader Medicare physician payment reform proposals in the next legislative session.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 71,
+      "score_components": {
+        "priority": 5,
+        "novelty": 3,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 5,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 3
+      },
+      "b2b_coverage_count": 0,
       "b2c_coverage_count": 0,
       "story_angles": [
         "For readers: What a beneficiary should check about their own coverage, and by when.",
         "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "First appearance in this pipeline — no prior run surfaced it."
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
       ],
       "raw_metadata": {
         "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "light",
+        "coverage_state": "gap",
         "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
+        "runs_seen": 2,
+        "is_new": false
       }
     },
     {
@@ -1729,52 +1681,8 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "Out-of-Pocket Costs for Insulin Among People with Medicare Decreased by Half Between 2020 and 2024",
-      "url": "https://www.kff.org/medicare/out-of-pocket-costs-for-insulin-among-people-with-medicare-decreased-by-half-between-2020-and-2024/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-20T13:57:34+00:00",
-      "topics": [
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "This analysis examines out-of-pocket costs on insulin among Medicare Part D enrollees between 2020 and 2024 to assess changes over time as voluntary and mandatory insulin copay limits took effect. The implementation of these measures resulted in a substantial reduction in out-of-pocket spending by enrollees without low-income subsidies who used insulin, with out-of-pocket spending on insulin decreasing from $971 million to $506 million in the aggregate between 2020 and 2024 and from $54 to $25 for each insulin prescription over the same period.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 68,
-      "score_components": {
-        "priority": 5,
-        "novelty": 5,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 1,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 3
-      },
-      "b2b_coverage_count": 2,
-      "b2c_coverage_count": 2,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "First appearance in this pipeline — no prior run surfaced it."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "saturated",
-        "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
       }
     },
     {
@@ -1817,7 +1725,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -1868,6 +1776,51 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
+        "runs_seen": 3,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Medicaid’s Home Care Support for Family Caregivers in 2026",
+      "url": "https://www.kff.org/medicaid/medicaids-home-care-support-for-family-caregivers-in-2026/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-20T14:21:47+00:00",
+      "topics": [
+        "caregiving",
+        "long_term_care",
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "This issue brief provides new information about family caregivers from KFF’s most recent survey of state Medicaid HCBS programs, including a discussion of what home care supports for family caregivers states offer, including paid caregiving, respite care, and self-directed services.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 67,
+      "score_components": {
+        "priority": 5,
+        "novelty": 3,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 3,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 4,
+        "b2b_relevance": 5,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 2,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.",
+        "For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "light",
+        "first_seen": "2026-11-20T18:40:56.304360+00:00",
         "runs_seen": 2,
         "is_new": false
       }
@@ -1926,7 +1879,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -1994,7 +1947,51 @@
         "data_file": "outputs/data/acs-2023-state-profile.json",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Payment Rates for Medicaid Home Care in 2026",
+      "url": "https://www.kff.org/medicaid/payment-rates-for-medicaid-home-care-in-2026/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-20T14:50:35+00:00",
+      "topics": [
+        "medicare_medicaid",
+        "workforce"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "This issue brief describes Medicaid payment rates for home care and other workforce supports that are in place in 2026 and compares KFF survey data to the data states are now required to report under the Medicaid access rule.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 65,
+      "score_components": {
+        "priority": 5,
+        "novelty": 3,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 3,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 4,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 2,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "light",
+        "first_seen": "2026-11-20T18:40:56.304360+00:00",
+        "runs_seen": 2,
         "is_new": false
       }
     },
@@ -2053,7 +2050,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 19,
+        "runs_seen": 20,
         "is_new": false
       }
     },
@@ -2112,7 +2109,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 19,
+        "runs_seen": 20,
         "is_new": false
       }
     },
@@ -2170,7 +2167,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 57,
+        "runs_seen": 58,
         "is_new": false
       }
     },
@@ -2228,7 +2225,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-11-12T18:20:17.490891+00:00",
-        "runs_seen": 9,
+        "runs_seen": 10,
         "is_new": false
       }
     },
@@ -2286,7 +2283,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-11-12T18:20:17.490891+00:00",
-        "runs_seen": 9,
+        "runs_seen": 10,
         "is_new": false
       }
     },
@@ -2344,7 +2341,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-10-28T16:37:58.439523+00:00",
-        "runs_seen": 24,
+        "runs_seen": 25,
         "is_new": false
       }
     },
@@ -2402,104 +2399,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-11-12T18:20:17.490891+00:00",
-        "runs_seen": 9,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "Medical Frailty and Medicaid Work Requirements: Challenges for People with Mental Health Conditions",
-      "url": "https://www.kff.org/medicaid/medical-frailty-and-medicaid-work-requirements-challenges-for-people-with-mental-health-conditions/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-17T20:18:36+00:00",
-      "topics": [
-        "depression_mental_health",
-        "medicare_medicaid",
-        "sarcopenia_frailty"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "This analysis presents data showing the share of Medicaid expansion adults who have mental health conditions and discusses the challenges these individuals may face in qualifying for a medical frailty exclusion for Medicaid work requirements.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 64,
-      "score_components": {
-        "priority": 5,
-        "novelty": 3,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 3,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 2,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "light",
-        "first_seen": "2026-11-18T18:51:32.854924+00:00",
-        "runs_seen": 3,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "federal-register",
-      "title": "Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Hospices",
-      "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23242/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and",
-      "source_type": "regulatory_filing",
-      "published_at": "2026-11-16T00:00:00+00:00",
-      "topics": [
-        "medicare_medicaid"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "population": null,
-      "methodology": "Federal Register API; Notice from Health and Human Services Department, Centers for Medicare & Medicaid Services",
-      "evidence_grade": "A",
-      "summary": "This notice announces the extension and modification of the nationwide temporary moratorium on the enrollment of new Medicare hospices.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 64,
-      "score_components": {
-        "priority": 5,
-        "novelty": 1,
-        "timeliness": 4,
-        "source_quality": 5,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "Build an original ranking, map or trend analysis from the underlying public data.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "document_number": "2026-23242",
-        "document_type": "Notice",
-        "agencies": [
-          "Health and Human Services Department",
-          "Centers for Medicare & Medicaid Services"
-        ],
-        "coverage_state": "gap",
-        "first_seen": "2026-11-14T16:37:04.155767+00:00",
-        "runs_seen": 7,
+        "runs_seen": 10,
         "is_new": false
       }
     },
@@ -2557,7 +2457,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 57,
+        "runs_seen": 58,
         "is_new": false
       }
     },
@@ -2615,7 +2515,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -2673,7 +2573,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-11-12T18:20:17.490891+00:00",
-        "runs_seen": 9,
+        "runs_seen": 10,
         "is_new": false
       }
     },
@@ -2731,7 +2631,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-10-28T16:37:58.439523+00:00",
-        "runs_seen": 24,
+        "runs_seen": 25,
         "is_new": false
       }
     },
@@ -2789,7 +2689,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-10-28T16:37:58.439523+00:00",
-        "runs_seen": 24,
+        "runs_seen": 25,
         "is_new": false
       }
     },
@@ -2847,7 +2747,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-10-01T17:02:24.226428+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -2905,7 +2805,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-10-01T17:02:24.226428+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -2963,7 +2863,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-11-12T18:20:17.490891+00:00",
-        "runs_seen": 9,
+        "runs_seen": 10,
         "is_new": false
       }
     },
@@ -3021,7 +2921,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-11-12T18:20:17.490891+00:00",
-        "runs_seen": 9,
+        "runs_seen": 10,
         "is_new": false
       }
     },
@@ -3079,7 +2979,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-11-12T18:20:17.490891+00:00",
-        "runs_seen": 9,
+        "runs_seen": 10,
         "is_new": false
       }
     },
@@ -3137,7 +3037,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-11-12T18:20:17.490891+00:00",
-        "runs_seen": 9,
+        "runs_seen": 10,
         "is_new": false
       }
     },
@@ -3272,7 +3172,50 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-06T17:29:18.070679+00:00",
-        "runs_seen": 14,
+        "runs_seen": 15,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Out-of-Pocket Costs for Insulin Among People with Medicare Decreased by Half Between 2020 and 2024",
+      "url": "https://www.kff.org/medicare/out-of-pocket-costs-for-insulin-among-people-with-medicare-decreased-by-half-between-2020-and-2024/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-20T13:57:34+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "This analysis examines out-of-pocket costs on insulin among Medicare Part D enrollees between 2020 and 2024 to assess changes over time as voluntary and mandatory insulin copay limits took effect. The implementation of these measures resulted in a substantial reduction in out-of-pocket spending by enrollees without low-income subsidies who used insulin, with out-of-pocket spending on insulin decreasing from $971 million to $506 million in the aggregate between 2020 and 2024 and from $54 to $25 for each insulin prescription over the same period.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 62,
+      "score_components": {
+        "priority": 5,
+        "novelty": 3,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 1,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 3
+      },
+      "b2b_coverage_count": 2,
+      "b2c_coverage_count": 2,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "saturated",
+        "first_seen": "2026-11-20T18:40:56.304360+00:00",
+        "runs_seen": 2,
         "is_new": false
       }
     },
@@ -3405,7 +3348,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-10T17:51:20.405712+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
         "is_new": false
       }
     },
@@ -3539,51 +3482,60 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-06T17:29:18.070679+00:00",
-        "runs_seen": 14,
+        "runs_seen": 15,
         "is_new": false
       }
     },
     {
-      "source_id": "rand-research",
-      "title": "The Role of Community Help in Mitigating the Behavioral Health Impacts of Disasters",
-      "url": "https://www.rand.org/pubs/external_publications/EP71568.html",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-20T08:00:00+00:00",
+      "source_id": "federal-register",
+      "title": "Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Hospices",
+      "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23242/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and",
+      "source_type": "regulatory_filing",
+      "published_at": "2026-11-16T00:00:00+00:00",
       "topics": [
-        "depression_mental_health"
+        "medicare_medicaid"
       ],
-      "geographies": [],
+      "geographies": [
+        "United States"
+      ],
       "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Using longitudinal survey data from U.S. Gulf Coast residents, the authors examined how self-reported community help after hurricanes relates to hurricane losses and to post-traumatic stress, depression, and alcohol use, finding that community help served as an indirect pathway between hurricane impacts and post-traumatic stress and depression.",
+      "methodology": "Federal Register API; Notice from Health and Human Services Department, Centers for Medicare & Medicaid Services",
+      "evidence_grade": "A",
+      "summary": "This notice announces the extension and modification of the nationwide temporary moratorium on the enrollment of new Medicare hospices.",
       "key_findings": [],
       "localizable": false,
       "score": 61,
       "score_components": {
-        "priority": 2,
-        "novelty": 5,
-        "timeliness": 5,
-        "source_quality": 3,
+        "priority": 5,
+        "novelty": 0,
+        "timeliness": 4,
+        "source_quality": 5,
         "coverage_gap": 5,
         "localization": 1,
         "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
         "visualization": 1
       },
       "b2b_coverage_count": 0,
       "b2c_coverage_count": 0,
       "story_angles": [
-        "First appearance in this pipeline — no prior run surfaced it.",
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers.",
+        "Build an original ranking, map or trend analysis from the underlying public data.",
         "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
       ],
       "raw_metadata": {
-        "feed_url": "https://www.rand.org/pubs/new.xml",
+        "document_number": "2026-23242",
+        "document_type": "Notice",
+        "agencies": [
+          "Health and Human Services Department",
+          "Centers for Medicare & Medicaid Services"
+        ],
         "coverage_state": "gap",
-        "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
+        "first_seen": "2026-11-14T16:37:04.155767+00:00",
+        "runs_seen": 8,
+        "is_new": false
       }
     },
     {
@@ -3633,7 +3585,59 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "federal-register",
+      "title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
+      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care",
+      "source_type": "regulatory_filing",
+      "published_at": "2026-11-10T00:00:00+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "population": null,
+      "methodology": "Federal Register API; Proposed Rule from Health and Human Services Department, Centers for Medicare & Medicaid Services",
+      "evidence_grade": "A",
+      "summary": "This proposed rule would reform Medicare and Medicaid regulations deemed obsolete or excessively burdensome on healthcare providers and suppliers, with the objective of reducing costs, enhancing flexibility in delivering innovative care, and streamlining existing regulations. This reform seeks to enable healthcare professionals to devote more resources to improving patient care by eliminating or minimizing requirements that impede quality patient care or that divert resources away from furnishing high quality patient care.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 61,
+      "score_components": {
+        "priority": 5,
+        "novelty": 0,
+        "timeliness": 4,
+        "source_quality": 5,
+        "coverage_gap": 5,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers.",
+        "Build an original ranking, map or trend analysis from the underlying public data.",
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
+      ],
+      "raw_metadata": {
+        "document_number": "2026-22812",
+        "document_type": "Proposed Rule",
+        "agencies": [
+          "Health and Human Services Department",
+          "Centers for Medicare & Medicaid Services"
+        ],
+        "coverage_state": "gap",
+        "first_seen": "2026-11-10T17:51:20.405712+00:00",
+        "runs_seen": 12,
         "is_new": false
       }
     },
@@ -3685,7 +3689,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-08T16:40:36.146461+00:00",
-        "runs_seen": 13,
+        "runs_seen": 14,
         "is_new": false
       }
     },
@@ -3737,7 +3741,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-08T16:40:36.146461+00:00",
-        "runs_seen": 13,
+        "runs_seen": 14,
         "is_new": false
       }
     },
@@ -3790,7 +3794,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-08T16:40:36.146461+00:00",
-        "runs_seen": 13,
+        "runs_seen": 14,
         "is_new": false
       }
     },
@@ -3925,7 +3929,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-06T17:29:18.070679+00:00",
-        "runs_seen": 14,
+        "runs_seen": 15,
         "is_new": false
       }
     },
@@ -4058,54 +4062,8 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-06T17:29:18.070679+00:00",
-        "runs_seen": 14,
+        "runs_seen": 15,
         "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-issue-briefs",
-      "title": "Medicaid’s Home Care Support for Family Caregivers in 2026",
-      "url": "https://www.kff.org/medicaid/medicaids-home-care-support-for-family-caregivers-in-2026/",
-      "source_type": "web_release",
-      "published_at": null,
-      "topics": [
-        "caregiving",
-        "long_term_care",
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Nov 20, 2026 Issue Brief This issue brief provides new information about family caregivers from KFF’s most recent survey of state Medicaid HCBS programs, including a discussion of what home care supports for family caregivers states offer, including paid caregiving, respite care, and self-directed services.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 61,
-      "score_components": {
-        "priority": 5,
-        "novelty": 5,
-        "timeliness": 0,
-        "source_quality": 2,
-        "coverage_gap": 3,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 4,
-        "b2b_relevance": 5,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 2,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.",
-        "For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.",
-        "First appearance in this pipeline — no prior run surfaced it."
-      ],
-      "raw_metadata": {
-        "listing_page": "https://www.kff.org/content-type/issue-brief/",
-        "coverage_state": "light",
-        "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
       }
     },
     {
@@ -4147,7 +4105,7 @@
         "feed_url": "https://justiceinaging.org/feed/",
         "coverage_state": "saturated",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -4191,7 +4149,7 @@
         "feed_url": "https://www.rand.org/pubs/new.xml",
         "coverage_state": "gap",
         "first_seen": "2026-11-16T20:28:06.748298+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -4236,102 +4194,7 @@
         "feed_url": "https://www.rand.org/pubs/new.xml",
         "coverage_state": "gap",
         "first_seen": "2026-11-16T20:28:06.748298+00:00",
-        "runs_seen": 5,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "federal-register",
-      "title": "Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Home Health Agencies (HHAs)",
-      "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23241/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and",
-      "source_type": "regulatory_filing",
-      "published_at": "2026-11-16T00:00:00+00:00",
-      "topics": [
-        "medicare_medicaid"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "population": null,
-      "methodology": "Federal Register API; Notice from Health and Human Services Department, Centers for Medicare & Medicaid Services",
-      "evidence_grade": "A",
-      "summary": "This notice announces the extension and modification of the nationwide temporary moratorium on the enrollment of new Medicare Home Health Agencies.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 60,
-      "score_components": {
-        "priority": 5,
-        "novelty": 1,
-        "timeliness": 4,
-        "source_quality": 5,
-        "coverage_gap": 3,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 1,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "Build an original ranking, map or trend analysis from the underlying public data."
-      ],
-      "raw_metadata": {
-        "document_number": "2026-23241",
-        "document_type": "Notice",
-        "agencies": [
-          "Health and Human Services Department",
-          "Centers for Medicare & Medicaid Services"
-        ],
-        "coverage_state": "light",
-        "first_seen": "2026-11-14T16:37:04.155767+00:00",
-        "runs_seen": 7,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "What the Recent Elections and an Evolving Federal Policy Landscape Could Mean for Medicaid Expansion Efforts in 2027",
-      "url": "https://www.kff.org/medicaid/what-the-recent-elections-and-an-evolving-federal-policy-landscape-could-mean-for-medicaid-expansion-efforts-in-2027/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-13T18:00:44+00:00",
-      "topics": [
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Among the ten states that have not adopted the Medicaid expansion, Georgia, Kansas, Texas and Wisconsin are key states to watch for potential new debates about expansion given the outcome of the elections.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 60,
-      "score_components": {
-        "priority": 5,
-        "novelty": 1,
-        "timeliness": 4,
-        "source_quality": 3,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "gap",
-        "first_seen": "2026-11-14T16:37:04.155767+00:00",
-        "runs_seen": 7,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -4382,7 +4245,59 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-05T18:01:52.316935+00:00",
-        "runs_seen": 16,
+        "runs_seen": 17,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "federal-register",
+      "title": "Medicare and Medicaid Programs; Organ Procurement Organizations Conditions for Coverage: Revisions to the Conditions for Coverage",
+      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22381/medicare-and-medicaid-programs-organ-procurement-organizations-conditions-for-coverage-revisions-to",
+      "source_type": "regulatory_filing",
+      "published_at": "2026-11-03T00:00:00+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [
+        "United States"
+      ],
+      "population": null,
+      "methodology": "Federal Register API; Rule from Health and Human Services Department, Centers for Medicare & Medicaid Services",
+      "evidence_grade": "A",
+      "summary": "This final rule revises the Conditions for Coverage for Organ Procurement Organizations (OPOs) to clarify outstanding procedural questions and provide additional operational flexibility for OPOs to achieve high performance resulting in the successful procurement, distribution, and transplantation of more life-saving organs. This rule revises definitions, revises the designation requirements for OPOs, clarifies when an OPO's service area is open for competition, and updates the process for appeals. We are committed to holding all OPOs accountable for their performance and this final rule does not revise the focus on improving the volume of donors and transplants assessed in the outcome measures or the tier structure used for re-certification and de-certification of OPOs.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 59,
+      "score_components": {
+        "priority": 5,
+        "novelty": 0,
+        "timeliness": 3,
+        "source_quality": 5,
+        "coverage_gap": 5,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers.",
+        "Build an original ranking, map or trend analysis from the underlying public data.",
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
+      ],
+      "raw_metadata": {
+        "document_number": "2026-22381",
+        "document_type": "Rule",
+        "agencies": [
+          "Health and Human Services Department",
+          "Centers for Medicare & Medicaid Services"
+        ],
+        "coverage_state": "gap",
+        "first_seen": "2026-11-03T17:51:25.776010+00:00",
+        "runs_seen": 19,
         "is_new": false
       }
     },
@@ -4434,7 +4349,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-10-31T15:45:33.644897+00:00",
-        "runs_seen": 21,
+        "runs_seen": 22,
         "is_new": false
       }
     },
@@ -4486,7 +4401,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-10-30T16:42:34.211809+00:00",
-        "runs_seen": 22,
+        "runs_seen": 23,
         "is_new": false
       }
     },
@@ -4537,7 +4452,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-10-27T15:53:40.162673+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -4588,69 +4503,26 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-10-26T01:38:56.952479+00:00",
-        "runs_seen": 27,
+        "runs_seen": 28,
         "is_new": false
       }
     },
     {
-      "source_id": "kff-issue-briefs",
-      "title": "Payment Rates for Medicaid Home Care in 2026",
-      "url": "https://www.kff.org/medicaid/payment-rates-for-medicaid-home-care-in-2026/",
-      "source_type": "web_release",
-      "published_at": null,
+      "source_id": "kff-feed",
+      "title": "Medical Frailty and Medicaid Work Requirements: Challenges for People with Mental Health Conditions",
+      "url": "https://www.kff.org/medicaid/medical-frailty-and-medicaid-work-requirements-challenges-for-people-with-mental-health-conditions/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-17T20:18:36+00:00",
       "topics": [
+        "depression_mental_health",
         "medicare_medicaid",
-        "workforce"
+        "sarcopenia_frailty"
       ],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "Nov 20, 2026 Issue Brief This issue brief describes Medicaid payment rates for home care and other workforce supports that are in place in 2026 and compares KFF survey data to the data states are now required to report under the Medicaid access rule.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 59,
-      "score_components": {
-        "priority": 5,
-        "novelty": 5,
-        "timeliness": 0,
-        "source_quality": 2,
-        "coverage_gap": 3,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 4,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 2,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "First appearance in this pipeline — no prior run surfaced it."
-      ],
-      "raw_metadata": {
-        "listing_page": "https://www.kff.org/content-type/issue-brief/",
-        "coverage_state": "light",
-        "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
-      }
-    },
-    {
-      "source_id": "center-retirement-research",
-      "title": "How Well Do Individuals Recognize Family Risks to Retirement Security?",
-      "url": "https://crr.bc.edu/how-well-do-individuals-recognize-family-risks-to-retirement-security/",
-      "source_type": "web_release",
-      "published_at": "2026-11-17T00:00:00+00:00",
-      "topics": [
-        "financial_security"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Siyan Liu , and Gal Wettstein November 17, 2026",
+      "summary": "This analysis presents data showing the share of Medicaid expansion adults who have mental health conditions and discusses the challenges these individuals may face in qualifying for a medical frailty exclusion for Medicaid work requirements.",
       "key_findings": [],
       "localizable": false,
       "score": 58,
@@ -4658,25 +4530,24 @@
         "priority": 5,
         "novelty": 1,
         "timeliness": 5,
-        "source_quality": 2,
-        "coverage_gap": 5,
+        "source_quality": 3,
+        "coverage_gap": 3,
         "localization": 1,
         "demand": 3,
         "consumer_utility": 3,
-        "b2b_relevance": 1,
+        "b2b_relevance": 3,
         "visualization": 1
       },
-      "b2b_coverage_count": 0,
+      "b2b_coverage_count": 2,
       "b2c_coverage_count": 0,
       "story_angles": [
-        "For readers: What it means for your retirement income and what to do before it bites.",
-        "For the trade: Resident affordability and what it does to rate increases and length of stay.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers."
       ],
       "raw_metadata": {
-        "listing_page": "https://crr.bc.edu/publications/",
-        "coverage_state": "gap",
-        "first_seen": "2026-11-17T19:11:51.516999+00:00",
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "light",
+        "first_seen": "2026-11-18T18:51:32.854924+00:00",
         "runs_seen": 4,
         "is_new": false
       }
@@ -4721,16 +4592,16 @@
         "listing_page": "https://acl.gov/news",
         "coverage_state": "gap",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
     {
       "source_id": "federal-register",
-      "title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
-      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care",
+      "title": "Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Home Health Agencies (HHAs)",
+      "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23241/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and",
       "source_type": "regulatory_filing",
-      "published_at": "2026-11-10T00:00:00+00:00",
+      "published_at": "2026-11-16T00:00:00+00:00",
       "topics": [
         "medicare_medicaid"
       ],
@@ -4738,9 +4609,9 @@
         "United States"
       ],
       "population": null,
-      "methodology": "Federal Register API; Proposed Rule from Health and Human Services Department, Centers for Medicare & Medicaid Services",
+      "methodology": "Federal Register API; Notice from Health and Human Services Department, Centers for Medicare & Medicaid Services",
       "evidence_grade": "A",
-      "summary": "This proposed rule would reform Medicare and Medicaid regulations deemed obsolete or excessively burdensome on healthcare providers and suppliers, with the objective of reducing costs, enhancing flexibility in delivering innovative care, and streamlining existing regulations. This reform seeks to enable healthcare professionals to devote more resources to improving patient care by eliminating or minimizing requirements that impede quality patient care or that divert resources away from furnishing high quality patient care.",
+      "summary": "This notice announces the extension and modification of the nationwide temporary moratorium on the enrollment of new Medicare Home Health Agencies.",
       "key_findings": [],
       "localizable": false,
       "score": 57,
@@ -4757,22 +4628,66 @@
         "visualization": 1
       },
       "b2b_coverage_count": 1,
-      "b2c_coverage_count": 1,
+      "b2c_coverage_count": 0,
       "story_angles": [
         "For readers: What a beneficiary should check about their own coverage, and by when.",
         "For the trade: Payment, eligibility and compliance exposure for providers.",
         "Build an original ranking, map or trend analysis from the underlying public data."
       ],
       "raw_metadata": {
-        "document_number": "2026-22812",
-        "document_type": "Proposed Rule",
+        "document_number": "2026-23241",
+        "document_type": "Notice",
         "agencies": [
           "Health and Human Services Department",
           "Centers for Medicare & Medicaid Services"
         ],
         "coverage_state": "light",
-        "first_seen": "2026-11-10T17:51:20.405712+00:00",
-        "runs_seen": 11,
+        "first_seen": "2026-11-14T16:37:04.155767+00:00",
+        "runs_seen": 8,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "What the Recent Elections and an Evolving Federal Policy Landscape Could Mean for Medicaid Expansion Efforts in 2027",
+      "url": "https://www.kff.org/medicaid/what-the-recent-elections-and-an-evolving-federal-policy-landscape-could-mean-for-medicaid-expansion-efforts-in-2027/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-13T18:00:44+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Among the ten states that have not adopted the Medicaid expansion, Georgia, Kansas, Texas and Wisconsin are key states to watch for potential new debates about expansion given the outcome of the elections.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 57,
+      "score_components": {
+        "priority": 5,
+        "novelty": 0,
+        "timeliness": 4,
+        "source_quality": 3,
+        "coverage_gap": 5,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers.",
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "gap",
+        "first_seen": "2026-11-14T16:37:04.155767+00:00",
+        "runs_seen": 8,
         "is_new": false
       }
     },
@@ -4823,58 +4738,51 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-11-08T16:40:36.146461+00:00",
-        "runs_seen": 13,
+        "runs_seen": 14,
         "is_new": false
       }
     },
     {
-      "source_id": "federal-register",
-      "title": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; including the Hospital Outpatient Quality Reporting Program and Ambulatory Surgical Center Quality Program; Request for Information on Strengthening the Standardization and Comparability of Hospital Price Transparency (HPT) Data; Prior Authorization; Accrediting Organization (AO) Deeming for Emergency Medical Treatment and Labor Act (EMTALA); and Notices of Cl",
-      "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22739/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment",
-      "source_type": "regulatory_filing",
-      "published_at": "2026-11-06T00:00:00+00:00",
+      "source_id": "center-retirement-research",
+      "title": "How Well Do Individuals Recognize Family Risks to Retirement Security?",
+      "url": "https://crr.bc.edu/how-well-do-individuals-recognize-family-risks-to-retirement-security/",
+      "source_type": "web_release",
+      "published_at": "2026-11-17T00:00:00+00:00",
       "topics": [
-        "medicare_medicaid"
+        "financial_security"
       ],
-      "geographies": [
-        "United States"
-      ],
+      "geographies": [],
       "population": null,
-      "methodology": "Federal Register API; Rule from Health and Human Services Department, Centers for Medicare & Medicaid Services",
-      "evidence_grade": "A",
-      "summary": "This final rule with comment period revises the Medicare Hospital Outpatient Prospective Payment System (OPPS) and the Medicare Ambulatory Surgical Center (ASC) payment system for calendar year 2027 based on our continuing experience with these systems. We also describe the changes to the amounts and factors used to determine the payment rates for Medicare services paid under the OPPS and those paid under the ASC payment systems. In addition, this final rule with comment period updates and refines the requirements for the Hospital Outpatient Quality Reporting Program and the Ambulatory Surgical Center Quality Reporting Program. There are no changes to the Rural Emergency Hospital Quality Reporting Program. We finalized the expansion of the prior authorization requirement to include additional Botulinum Toxin Injection services. We also finalized implementation of certain provisions of the Consolidated Appropriations Act, 2026, for off-campus outpatient departments of a provider. In addition, this final rule with comment period announces notices of closure of teaching hospitals and opportunities to apply for available slots. Additionally, we finalized the policy that hospital accred",
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Siyan Liu , and Gal Wettstein November 17, 2026",
       "key_findings": [],
       "localizable": false,
-      "score": 57,
+      "score": 56,
       "score_components": {
         "priority": 5,
-        "novelty": 0,
+        "novelty": 1,
         "timeliness": 4,
-        "source_quality": 5,
-        "coverage_gap": 3,
+        "source_quality": 2,
+        "coverage_gap": 5,
         "localization": 1,
         "demand": 3,
         "consumer_utility": 3,
-        "b2b_relevance": 3,
+        "b2b_relevance": 1,
         "visualization": 1
       },
-      "b2b_coverage_count": 1,
-      "b2c_coverage_count": 1,
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
       "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "Build an original ranking, map or trend analysis from the underlying public data."
+        "For readers: What it means for your retirement income and what to do before it bites.",
+        "For the trade: Resident affordability and what it does to rate increases and length of stay.",
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
       ],
       "raw_metadata": {
-        "document_number": "2026-22739",
-        "document_type": "Rule",
-        "agencies": [
-          "Health and Human Services Department",
-          "Centers for Medicare & Medicaid Services"
-        ],
-        "coverage_state": "light",
-        "first_seen": "2026-11-06T17:29:18.070679+00:00",
-        "runs_seen": 15,
+        "listing_page": "https://crr.bc.edu/publications/",
+        "coverage_state": "gap",
+        "first_seen": "2026-11-17T19:11:51.516999+00:00",
+        "runs_seen": 5,
         "is_new": false
       }
     },
@@ -5007,16 +4915,16 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-11-06T17:29:18.070679+00:00",
-        "runs_seen": 14,
+        "runs_seen": 15,
         "is_new": false
       }
     },
     {
       "source_id": "rand-research",
-      "title": "Relationships of State Alcohol Policy Environments With Homicides and Suicides",
-      "url": "https://www.rand.org/pubs/external_publications/EP71566.html",
+      "title": "The Role of Community Help in Mitigating the Behavioral Health Impacts of Disasters",
+      "url": "https://www.rand.org/pubs/external_publications/EP71568.html",
       "source_type": "institutional_rss",
-      "published_at": "2026-11-18T08:15:00+00:00",
+      "published_at": "2026-11-20T08:00:00+00:00",
       "topics": [
         "depression_mental_health"
       ],
@@ -5024,7 +4932,7 @@
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "This study examines how changes in the restrictiveness of state alcohol policy environments relate to overall and firearm-related homicide and suicide rates across U.S. states from 2002 to 2018.",
+      "summary": "Using longitudinal survey data from U.S. Gulf Coast residents, the authors examined how self-reported community help after hurricanes relates to hurricane losses and to post-traumatic stress, depression, and alcohol use, finding that community help served as an indirect pathway between hurricane impacts and post-traumatic stress and depression.",
       "key_findings": [],
       "localizable": false,
       "score": 55,
@@ -5048,61 +4956,17 @@
       "raw_metadata": {
         "feed_url": "https://www.rand.org/pubs/new.xml",
         "coverage_state": "gap",
-        "first_seen": "2026-11-18T18:51:32.854924+00:00",
-        "runs_seen": 3,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "justice-in-aging",
-      "title": "From DC: Medicare Eligibility Changes, Reduced Dental Benefits, Fair Housing Trends, and more!",
-      "url": "https://justiceinaging.org/from-dc-11062026/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-06T20:19:44+00:00",
-      "topics": [
-        "housing",
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "In this week's edition: Medicare Eligibility Changes, Reduced Dental Benefits, Fair Housing Trends, and more. The post From DC: Medicare Eligibility Changes, Reduced Dental Benefits, Fair Housing Trends, and more! appeared first on Justice in Aging .",
-      "key_findings": [],
-      "localizable": false,
-      "score": 55,
-      "score_components": {
-        "priority": 5,
-        "novelty": 0,
-        "timeliness": 4,
-        "source_quality": 3,
-        "coverage_gap": 3,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 4,
-        "b2b_relevance": 4,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 1,
-      "story_angles": [
-        "For readers: What it means for an older renter or owner weighing whether to stay put or move.",
-        "For the trade: Occupancy, development pipeline and pricing pressure for operators."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://justiceinaging.org/feed/",
-        "coverage_state": "light",
-        "first_seen": "2026-11-07T16:26:00.926349+00:00",
-        "runs_seen": 14,
+        "first_seen": "2026-11-20T18:40:56.304360+00:00",
+        "runs_seen": 2,
         "is_new": false
       }
     },
     {
       "source_id": "federal-register",
-      "title": "Medicare and Medicaid Programs; Organ Procurement Organizations Conditions for Coverage: Revisions to the Conditions for Coverage",
-      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22381/medicare-and-medicaid-programs-organ-procurement-organizations-conditions-for-coverage-revisions-to",
+      "title": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; including the Hospital Outpatient Quality Reporting Program and Ambulatory Surgical Center Quality Program; Request for Information on Strengthening the Standardization and Comparability of Hospital Price Transparency (HPT) Data; Prior Authorization; Accrediting Organization (AO) Deeming for Emergency Medical Treatment and Labor Act (EMTALA); and Notices of Cl",
+      "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22739/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment",
       "source_type": "regulatory_filing",
-      "published_at": "2026-11-03T00:00:00+00:00",
+      "published_at": "2026-11-06T00:00:00+00:00",
       "topics": [
         "medicare_medicaid"
       ],
@@ -5112,7 +4976,7 @@
       "population": null,
       "methodology": "Federal Register API; Rule from Health and Human Services Department, Centers for Medicare & Medicaid Services",
       "evidence_grade": "A",
-      "summary": "This final rule revises the Conditions for Coverage for Organ Procurement Organizations (OPOs) to clarify outstanding procedural questions and provide additional operational flexibility for OPOs to achieve high performance resulting in the successful procurement, distribution, and transplantation of more life-saving organs. This rule revises definitions, revises the designation requirements for OPOs, clarifies when an OPO's service area is open for competition, and updates the process for appeals. We are committed to holding all OPOs accountable for their performance and this final rule does not revise the focus on improving the volume of donors and transplants assessed in the outcome measures or the tier structure used for re-certification and de-certification of OPOs.",
+      "summary": "This final rule with comment period revises the Medicare Hospital Outpatient Prospective Payment System (OPPS) and the Medicare Ambulatory Surgical Center (ASC) payment system for calendar year 2027 based on our continuing experience with these systems. We also describe the changes to the amounts and factors used to determine the payment rates for Medicare services paid under the OPPS and those paid under the ASC payment systems. In addition, this final rule with comment period updates and refines the requirements for the Hospital Outpatient Quality Reporting Program and the Ambulatory Surgical Center Quality Reporting Program. There are no changes to the Rural Emergency Hospital Quality Reporting Program. We finalized the expansion of the prior authorization requirement to include additional Botulinum Toxin Injection services. We also finalized implementation of certain provisions of the Consolidated Appropriations Act, 2026, for off-campus outpatient departments of a provider. In addition, this final rule with comment period announces notices of closure of teaching hospitals and opportunities to apply for available slots. Additionally, we finalized the policy that hospital accred",
       "key_findings": [],
       "localizable": false,
       "score": 55,
@@ -5136,15 +5000,15 @@
         "Build an original ranking, map or trend analysis from the underlying public data."
       ],
       "raw_metadata": {
-        "document_number": "2026-22381",
+        "document_number": "2026-22739",
         "document_type": "Rule",
         "agencies": [
           "Health and Human Services Department",
           "Centers for Medicare & Medicaid Services"
         ],
         "coverage_state": "light",
-        "first_seen": "2026-11-03T17:51:25.776010+00:00",
-        "runs_seen": 18,
+        "first_seen": "2026-11-06T17:29:18.070679+00:00",
+        "runs_seen": 16,
         "is_new": false
       }
     },
@@ -5278,375 +5142,53 @@
         ],
         "coverage_state": "saturated",
         "first_seen": "2026-11-06T17:29:18.070679+00:00",
-        "runs_seen": 14,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "cms-provider-data",
-      "title": "CMS refreshed dataset: Hospice - Zip Data",
-      "url": "https://data.cms.gov/provider-data/dataset/95rg-2usp",
-      "source_type": "government_api",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "topics": [
-        "palliative_hospice"
-      ],
-      "geographies": [
-        "US states",
-        "US counties"
-      ],
-      "population": "Medicare-certified providers",
-      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
-      "evidence_grade": "A",
-      "summary": "A list of zip codes where hospice provides services.",
-      "key_findings": [],
-      "localizable": true,
-      "score": 54,
-      "score_components": {
-        "priority": 2,
-        "novelty": 0,
-        "timeliness": 3,
-        "source_quality": 5,
-        "coverage_gap": 3,
-        "localization": 5,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 5
-      },
-      "b2b_coverage_count": 1,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Localize the finding by state, metro or county and identify geographic outliers.",
-        "Build an original ranking, map or trend analysis from the underlying public data."
-      ],
-      "raw_metadata": {
-        "record_type": "dataset",
-        "dataset_id": "95rg-2usp",
-        "modified": "2026-11-05",
-        "next_update": null,
-        "themes": [
-          {
-            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
-            "data": "Hospice care"
-          }
-        ],
-        "coverage_state": "light",
-        "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 29,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "cms-provider-data",
-      "title": "CMS refreshed dataset: Hospice - General Information",
-      "url": "https://data.cms.gov/provider-data/dataset/yc9t-dgbk",
-      "source_type": "government_api",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "topics": [
-        "palliative_hospice"
-      ],
-      "geographies": [
-        "US states",
-        "US counties"
-      ],
-      "population": "Medicare-certified providers",
-      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
-      "evidence_grade": "A",
-      "summary": "This dataset shows characteristics of hospice providers such as address, phone number, ownership data and more.",
-      "key_findings": [],
-      "localizable": true,
-      "score": 54,
-      "score_components": {
-        "priority": 2,
-        "novelty": 0,
-        "timeliness": 3,
-        "source_quality": 5,
-        "coverage_gap": 3,
-        "localization": 5,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 5
-      },
-      "b2b_coverage_count": 1,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Localize the finding by state, metro or county and identify geographic outliers.",
-        "Build an original ranking, map or trend analysis from the underlying public data."
-      ],
-      "raw_metadata": {
-        "record_type": "dataset",
-        "dataset_id": "yc9t-dgbk",
-        "modified": "2026-11-05",
-        "next_update": null,
-        "themes": [
-          {
-            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
-            "data": "Hospice care"
-          }
-        ],
-        "coverage_state": "light",
-        "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 30,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "cms-provider-data",
-      "title": "CMS refreshed dataset: Hospice - Provider Data",
-      "url": "https://data.cms.gov/provider-data/dataset/252m-zfp9",
-      "source_type": "government_api",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "topics": [
-        "palliative_hospice"
-      ],
-      "geographies": [
-        "US states",
-        "US counties"
-      ],
-      "population": "Medicare-certified providers",
-      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
-      "evidence_grade": "A",
-      "summary": "A list of hospice providers with data on the quality of patient care measures.",
-      "key_findings": [],
-      "localizable": true,
-      "score": 54,
-      "score_components": {
-        "priority": 2,
-        "novelty": 0,
-        "timeliness": 3,
-        "source_quality": 5,
-        "coverage_gap": 3,
-        "localization": 5,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 5
-      },
-      "b2b_coverage_count": 1,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Localize the finding by state, metro or county and identify geographic outliers.",
-        "Build an original ranking, map or trend analysis from the underlying public data."
-      ],
-      "raw_metadata": {
-        "record_type": "dataset",
-        "dataset_id": "252m-zfp9",
-        "modified": "2026-11-05",
-        "next_update": null,
-        "themes": [
-          {
-            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
-            "data": "Hospice care"
-          }
-        ],
-        "coverage_state": "light",
-        "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 19,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "cms-provider-data",
-      "title": "CMS refreshed dataset: Hospice - State Data",
-      "url": "https://data.cms.gov/provider-data/dataset/eda0-92f0",
-      "source_type": "government_api",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "topics": [
-        "palliative_hospice"
-      ],
-      "geographies": [
-        "US states",
-        "US counties"
-      ],
-      "population": "Medicare-certified providers",
-      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
-      "evidence_grade": "A",
-      "summary": "State data on the quality of patient care measures.",
-      "key_findings": [],
-      "localizable": true,
-      "score": 54,
-      "score_components": {
-        "priority": 2,
-        "novelty": 0,
-        "timeliness": 3,
-        "source_quality": 5,
-        "coverage_gap": 3,
-        "localization": 5,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 5
-      },
-      "b2b_coverage_count": 1,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Localize the finding by state, metro or county and identify geographic outliers.",
-        "Build an original ranking, map or trend analysis from the underlying public data."
-      ],
-      "raw_metadata": {
-        "record_type": "dataset",
-        "dataset_id": "eda0-92f0",
-        "modified": "2026-11-05",
-        "next_update": null,
-        "themes": [
-          {
-            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
-            "data": "Hospice care"
-          }
-        ],
-        "coverage_state": "light",
-        "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 19,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "cms-provider-data",
-      "title": "CMS refreshed dataset: Hospice - National Data",
-      "url": "https://data.cms.gov/provider-data/dataset/3xeb-u9wp",
-      "source_type": "government_api",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "topics": [
-        "palliative_hospice"
-      ],
-      "geographies": [
-        "US states",
-        "US counties"
-      ],
-      "population": "Medicare-certified providers",
-      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
-      "evidence_grade": "A",
-      "summary": "National data on the quality of patient care measures.",
-      "key_findings": [],
-      "localizable": true,
-      "score": 54,
-      "score_components": {
-        "priority": 2,
-        "novelty": 0,
-        "timeliness": 3,
-        "source_quality": 5,
-        "coverage_gap": 3,
-        "localization": 5,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 5
-      },
-      "b2b_coverage_count": 1,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Localize the finding by state, metro or county and identify geographic outliers.",
-        "Build an original ranking, map or trend analysis from the underlying public data."
-      ],
-      "raw_metadata": {
-        "record_type": "dataset",
-        "dataset_id": "3xeb-u9wp",
-        "modified": "2026-11-05",
-        "next_update": null,
-        "themes": [
-          {
-            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
-            "data": "Hospice care"
-          }
-        ],
-        "coverage_state": "light",
-        "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 19,
+        "runs_seen": 15,
         "is_new": false
       }
     },
     {
       "source_id": "kff-issue-briefs",
-      "title": "Out-of-Pocket Costs for Insulin Among People with Medicare Decreased by Half Between 2020 and 2024",
-      "url": "https://www.kff.org/medicare/out-of-pocket-costs-for-insulin-among-people-with-medicare-decreased-by-half-between-2020-and-2024/",
+      "title": "Medicaid’s Home Care Support for Family Caregivers in 2026",
+      "url": "https://www.kff.org/medicaid/medicaids-home-care-support-for-family-caregivers-in-2026/",
       "source_type": "web_release",
       "published_at": null,
       "topics": [
+        "caregiving",
+        "long_term_care",
         "medicare_medicaid"
       ],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "Nov 20, 2026 Issue Brief This analysis examines out-of-pocket costs on insulin among Medicare Part D enrollees between 2020 and 2024 to assess changes over time as voluntary and mandatory insulin copay limits took effect. The implementation of these measures resulted in a substantial reduction in out-of-pocket spending by enrollees without low-income subsidies who used insulin, with out-of-pocket ",
+      "summary": "Nov 20, 2026 Issue Brief This issue brief provides new information about family caregivers from KFF’s most recent survey of state Medicaid HCBS programs, including a discussion of what home care supports for family caregivers states offer, including paid caregiving, respite care, and self-directed services.",
       "key_findings": [],
       "localizable": false,
-      "score": 54,
+      "score": 55,
       "score_components": {
         "priority": 5,
-        "novelty": 5,
+        "novelty": 3,
         "timeliness": 0,
         "source_quality": 2,
-        "coverage_gap": 1,
+        "coverage_gap": 3,
         "localization": 1,
         "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
+        "consumer_utility": 4,
+        "b2b_relevance": 5,
         "visualization": 1
       },
       "b2b_coverage_count": 2,
-      "b2c_coverage_count": 2,
+      "b2c_coverage_count": 0,
       "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "First appearance in this pipeline — no prior run surfaced it."
+        "For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.",
+        "For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers."
       ],
       "raw_metadata": {
         "listing_page": "https://www.kff.org/content-type/issue-brief/",
-        "coverage_state": "saturated",
+        "coverage_state": "light",
         "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
-      }
-    },
-    {
-      "source_id": "federal-register",
-      "title": "Petition for Rulemaking of Alden Graham",
-      "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23705/petition-for-rulemaking-of-alden-graham",
-      "source_type": "regulatory_filing",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "topics": [],
-      "geographies": [
-        "United States"
-      ],
-      "population": null,
-      "methodology": "Federal Register API; Proposed Rule from Federal Trade Commission",
-      "evidence_grade": "A",
-      "summary": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Alden Graham and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 53,
-      "score_components": {
-        "priority": 0,
-        "novelty": 5,
-        "timeliness": 5,
-        "source_quality": 5,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Build an original ranking, map or trend analysis from the underlying public data.",
-        "First appearance in this pipeline — no prior run surfaced it.",
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "document_number": "2026-23705",
-        "document_type": "Proposed Rule",
-        "agencies": [
-          "Federal Trade Commission"
-        ],
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
+        "runs_seen": 2,
+        "is_new": false
       }
     },
     {
@@ -5688,7 +5230,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "light",
         "first_seen": "2026-09-29T18:05:10.168906+00:00",
-        "runs_seen": 23,
+        "runs_seen": 24,
         "is_new": false
       }
     },
@@ -5731,7 +5273,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "light",
         "first_seen": "2026-09-29T18:05:10.168906+00:00",
-        "runs_seen": 23,
+        "runs_seen": 24,
         "is_new": false
       }
     },
@@ -5774,7 +5316,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "light",
         "first_seen": "2026-09-09T16:38:13.943757+00:00",
-        "runs_seen": 32,
+        "runs_seen": 33,
         "is_new": false
       }
     },
@@ -5818,7 +5360,219 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "gap",
         "first_seen": "2026-10-26T01:38:56.952479+00:00",
-        "runs_seen": 27,
+        "runs_seen": 28,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-issue-briefs",
+      "title": "Payment Rates for Medicaid Home Care in 2026",
+      "url": "https://www.kff.org/medicaid/payment-rates-for-medicaid-home-care-in-2026/",
+      "source_type": "web_release",
+      "published_at": null,
+      "topics": [
+        "medicare_medicaid",
+        "workforce"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Nov 20, 2026 Issue Brief This issue brief describes Medicaid payment rates for home care and other workforce supports that are in place in 2026 and compares KFF survey data to the data states are now required to report under the Medicaid access rule.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 53,
+      "score_components": {
+        "priority": 5,
+        "novelty": 3,
+        "timeliness": 0,
+        "source_quality": 2,
+        "coverage_gap": 3,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 4,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 2,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers."
+      ],
+      "raw_metadata": {
+        "listing_page": "https://www.kff.org/content-type/issue-brief/",
+        "coverage_state": "light",
+        "first_seen": "2026-11-20T18:40:56.304360+00:00",
+        "runs_seen": 2,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "cms-provider-data",
+      "title": "CMS refreshed dataset: Hospice - Zip Data",
+      "url": "https://data.cms.gov/provider-data/dataset/95rg-2usp",
+      "source_type": "government_api",
+      "published_at": "2026-11-05T00:00:00+00:00",
+      "topics": [
+        "palliative_hospice"
+      ],
+      "geographies": [
+        "US states",
+        "US counties"
+      ],
+      "population": "Medicare-certified providers",
+      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
+      "evidence_grade": "A",
+      "summary": "A list of zip codes where hospice provides services.",
+      "key_findings": [],
+      "localizable": true,
+      "score": 52,
+      "score_components": {
+        "priority": 2,
+        "novelty": 0,
+        "timeliness": 3,
+        "source_quality": 5,
+        "coverage_gap": 2,
+        "localization": 5,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 5
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Localize the finding by state, metro or county and identify geographic outliers.",
+        "Build an original ranking, map or trend analysis from the underlying public data.",
+        "Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply."
+      ],
+      "raw_metadata": {
+        "record_type": "dataset",
+        "dataset_id": "95rg-2usp",
+        "modified": "2026-11-05",
+        "next_update": null,
+        "themes": [
+          {
+            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
+            "data": "Hospice care"
+          }
+        ],
+        "coverage_state": "reference",
+        "first_seen": "2026-09-03T20:29:38.474573+00:00",
+        "runs_seen": 30,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "cms-provider-data",
+      "title": "CMS refreshed dataset: Hospice - General Information",
+      "url": "https://data.cms.gov/provider-data/dataset/yc9t-dgbk",
+      "source_type": "government_api",
+      "published_at": "2026-11-05T00:00:00+00:00",
+      "topics": [
+        "palliative_hospice"
+      ],
+      "geographies": [
+        "US states",
+        "US counties"
+      ],
+      "population": "Medicare-certified providers",
+      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
+      "evidence_grade": "A",
+      "summary": "This dataset shows characteristics of hospice providers such as address, phone number, ownership data and more.",
+      "key_findings": [],
+      "localizable": true,
+      "score": 52,
+      "score_components": {
+        "priority": 2,
+        "novelty": 0,
+        "timeliness": 3,
+        "source_quality": 5,
+        "coverage_gap": 2,
+        "localization": 5,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 5
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Localize the finding by state, metro or county and identify geographic outliers.",
+        "Build an original ranking, map or trend analysis from the underlying public data.",
+        "Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply."
+      ],
+      "raw_metadata": {
+        "record_type": "dataset",
+        "dataset_id": "yc9t-dgbk",
+        "modified": "2026-11-05",
+        "next_update": null,
+        "themes": [
+          {
+            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
+            "data": "Hospice care"
+          }
+        ],
+        "coverage_state": "reference",
+        "first_seen": "2026-09-03T20:29:38.474573+00:00",
+        "runs_seen": 31,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "cms-provider-data",
+      "title": "CMS refreshed dataset: Hospice - Provider Data",
+      "url": "https://data.cms.gov/provider-data/dataset/252m-zfp9",
+      "source_type": "government_api",
+      "published_at": "2026-11-05T00:00:00+00:00",
+      "topics": [
+        "palliative_hospice"
+      ],
+      "geographies": [
+        "US states",
+        "US counties"
+      ],
+      "population": "Medicare-certified providers",
+      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
+      "evidence_grade": "A",
+      "summary": "A list of hospice providers with data on the quality of patient care measures.",
+      "key_findings": [],
+      "localizable": true,
+      "score": 52,
+      "score_components": {
+        "priority": 2,
+        "novelty": 0,
+        "timeliness": 3,
+        "source_quality": 5,
+        "coverage_gap": 2,
+        "localization": 5,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 5
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Localize the finding by state, metro or county and identify geographic outliers.",
+        "Build an original ranking, map or trend analysis from the underlying public data.",
+        "Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply."
+      ],
+      "raw_metadata": {
+        "record_type": "dataset",
+        "dataset_id": "252m-zfp9",
+        "modified": "2026-11-05",
+        "next_update": null,
+        "themes": [
+          {
+            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
+            "data": "Hospice care"
+          }
+        ],
+        "coverage_state": "reference",
+        "first_seen": "2026-09-03T20:29:38.474573+00:00",
+        "runs_seen": 20,
         "is_new": false
       }
     },
@@ -5874,7 +5628,119 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 19,
+        "runs_seen": 20,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "cms-provider-data",
+      "title": "CMS refreshed dataset: Hospice - State Data",
+      "url": "https://data.cms.gov/provider-data/dataset/eda0-92f0",
+      "source_type": "government_api",
+      "published_at": "2026-11-05T00:00:00+00:00",
+      "topics": [
+        "palliative_hospice"
+      ],
+      "geographies": [
+        "US states",
+        "US counties"
+      ],
+      "population": "Medicare-certified providers",
+      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
+      "evidence_grade": "A",
+      "summary": "State data on the quality of patient care measures.",
+      "key_findings": [],
+      "localizable": true,
+      "score": 52,
+      "score_components": {
+        "priority": 2,
+        "novelty": 0,
+        "timeliness": 3,
+        "source_quality": 5,
+        "coverage_gap": 2,
+        "localization": 5,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 5
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Localize the finding by state, metro or county and identify geographic outliers.",
+        "Build an original ranking, map or trend analysis from the underlying public data.",
+        "Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply."
+      ],
+      "raw_metadata": {
+        "record_type": "dataset",
+        "dataset_id": "eda0-92f0",
+        "modified": "2026-11-05",
+        "next_update": null,
+        "themes": [
+          {
+            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
+            "data": "Hospice care"
+          }
+        ],
+        "coverage_state": "reference",
+        "first_seen": "2026-09-03T20:29:38.474573+00:00",
+        "runs_seen": 20,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "cms-provider-data",
+      "title": "CMS refreshed dataset: Hospice - National Data",
+      "url": "https://data.cms.gov/provider-data/dataset/3xeb-u9wp",
+      "source_type": "government_api",
+      "published_at": "2026-11-05T00:00:00+00:00",
+      "topics": [
+        "palliative_hospice"
+      ],
+      "geographies": [
+        "US states",
+        "US counties"
+      ],
+      "population": "Medicare-certified providers",
+      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
+      "evidence_grade": "A",
+      "summary": "National data on the quality of patient care measures.",
+      "key_findings": [],
+      "localizable": true,
+      "score": 52,
+      "score_components": {
+        "priority": 2,
+        "novelty": 0,
+        "timeliness": 3,
+        "source_quality": 5,
+        "coverage_gap": 2,
+        "localization": 5,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 5
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Localize the finding by state, metro or county and identify geographic outliers.",
+        "Build an original ranking, map or trend analysis from the underlying public data.",
+        "Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply."
+      ],
+      "raw_metadata": {
+        "record_type": "dataset",
+        "dataset_id": "3xeb-u9wp",
+        "modified": "2026-11-05",
+        "next_update": null,
+        "themes": [
+          {
+            "identifier": "2e78fc6b-a248-57c6-9c69-0ecef4abe16d",
+            "data": "Hospice care"
+          }
+        ],
+        "coverage_state": "reference",
+        "first_seen": "2026-09-03T20:29:38.474573+00:00",
+        "runs_seen": 20,
         "is_new": false
       }
     },
@@ -5919,96 +5785,49 @@
         "listing_page": "https://www.ebri.org/media",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
     {
-      "source_id": "kff-issue-briefs",
-      "title": "Medical Frailty and Medicaid Work Requirements: Challenges for People with Mental Health Conditions",
-      "url": "https://www.kff.org/medicaid/medical-frailty-and-medicaid-work-requirements-challenges-for-people-with-mental-health-conditions/",
-      "source_type": "web_release",
-      "published_at": null,
-      "topics": [
-        "depression_mental_health",
-        "medicare_medicaid",
-        "sarcopenia_frailty"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Nov 17, 2026 Issue Brief This analysis presents data showing the share of Medicaid expansion adults who have mental health conditions and discusses the challenges these individuals may face in qualifying for a medical frailty exclusion for Medicaid work requirements.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 52,
-      "score_components": {
-        "priority": 5,
-        "novelty": 3,
-        "timeliness": 0,
-        "source_quality": 2,
-        "coverage_gap": 3,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 2,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers."
-      ],
-      "raw_metadata": {
-        "listing_page": "https://www.kff.org/content-type/issue-brief/",
-        "coverage_state": "light",
-        "first_seen": "2026-11-18T18:51:32.854924+00:00",
-        "runs_seen": 3,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "alliance-aging-research",
-      "title": "Alliance Resources and Live Event Help Beneficiaries Navigate Medicare Open Enrollment Season",
-      "url": "https://www.agingresearch.org/blog/alliance-resources-and-live-event-help-beneficiaries-navigate-medicare-open-enrollment-season/",
+      "source_id": "justice-in-aging",
+      "title": "Making New Jersey More Affordable for Older Adults and People with Disabilities: Raise NJ FamilyCare’s asset limits to $40,000",
+      "url": "https://justiceinaging.org/making-new-jersey-more-affordable-for-older-adults/",
       "source_type": "institutional_rss",
-      "published_at": "2026-10-15T16:50:09+00:00",
-      "topics": [
-        "medicare_medicaid"
-      ],
+      "published_at": "2026-11-20T21:04:25+00:00",
+      "topics": [],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "The post Alliance Resources and Live Event Help Beneficiaries Navigate Medicare Open Enrollment Season appeared first on Alliance for Aging Research .",
+      "summary": "Raising NJ FamilyCare’s asset limits would advance the Sherrill administration’s affordability agenda by helping older adults and people with disabilities afford essential care while preserving modest savings. The change also offers opportunities to use state dollars more efficiently by reducing administrative burdens which will soon be further complicated by implementation of H.R. 1, connecting residents [&#8230;] The post Making New Jersey More Affordable for Older Adults and People with Disabilities: Raise NJ FamilyCare’s asset limits to $40,000 appeared first on Justice in Aging .",
       "key_findings": [],
       "localizable": false,
       "score": 51,
       "score_components": {
-        "priority": 5,
-        "novelty": 0,
-        "timeliness": 3,
+        "priority": 0,
+        "novelty": 5,
+        "timeliness": 5,
         "source_quality": 3,
-        "coverage_gap": 3,
+        "coverage_gap": 2,
         "localization": 1,
         "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 1
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 3
       },
       "b2b_coverage_count": 0,
-      "b2c_coverage_count": 1,
+      "b2c_coverage_count": 0,
       "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers."
+        "First appearance in this pipeline — no prior run surfaced it.",
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
       ],
       "raw_metadata": {
-        "feed_url": "https://www.agingresearch.org/feed/",
-        "coverage_state": "light",
-        "first_seen": "2026-10-16T14:51:25.999997+00:00",
-        "runs_seen": 26,
-        "is_new": false
+        "feed_url": "https://justiceinaging.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-11-21T17:31:06.908535+00:00",
+        "runs_seen": 1,
+        "is_new": true
       }
     },
     {
@@ -6051,7 +5870,7 @@
         "listing_page": "https://www.ebri.org/media",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -6097,7 +5916,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
         "is_new": false
       }
     },
@@ -6141,31 +5960,33 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "light",
         "first_seen": "2026-10-26T01:38:56.952479+00:00",
-        "runs_seen": 27,
+        "runs_seen": 28,
         "is_new": false
       }
     },
     {
-      "source_id": "kff-feed",
-      "title": "Exploring Insulin Cost-Sharing Caps for Patients with Private Coverage",
-      "url": "https://www.kff.org/health-costs/exploring-insulin-cost-sharing-caps-for-patients-with-private-coverage/",
+      "source_id": "rand-research",
+      "title": "Relationships of State Alcohol Policy Environments With Homicides and Suicides",
+      "url": "https://www.rand.org/pubs/external_publications/EP71566.html",
       "source_type": "institutional_rss",
-      "published_at": "2026-11-20T13:57:20+00:00",
-      "topics": [],
+      "published_at": "2026-11-18T08:15:00+00:00",
+      "topics": [
+        "depression_mental_health"
+      ],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "This Issue Brief explains the evolution of cost-sharing caps for insulin in recent years, including existing state laws, the proposed federal legislation, and key policy considerations when assessing whether this approach may improve insulin affordability for consumers.",
+      "summary": "This study examines how changes in the restrictiveness of state alcohol policy environments relate to overall and firearm-related homicide and suicide rates across U.S. states from 2002 to 2018.",
       "key_findings": [],
       "localizable": false,
       "score": 48,
       "score_components": {
-        "priority": 0,
-        "novelty": 5,
+        "priority": 2,
+        "novelty": 1,
         "timeliness": 5,
         "source_quality": 3,
-        "coverage_gap": 2,
+        "coverage_gap": 5,
         "localization": 1,
         "demand": 3,
         "consumer_utility": 1,
@@ -6175,15 +5996,14 @@
       "b2b_coverage_count": 0,
       "b2c_coverage_count": 0,
       "story_angles": [
-        "First appearance in this pipeline — no prior run surfaced it.",
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
       ],
       "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 1,
-        "is_new": true
+        "feed_url": "https://www.rand.org/pubs/new.xml",
+        "coverage_state": "gap",
+        "first_seen": "2026-11-18T18:51:32.854924+00:00",
+        "runs_seen": 4,
+        "is_new": false
       }
     },
     {
@@ -6225,7 +6045,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "saturated",
         "first_seen": "2026-09-29T18:05:10.168906+00:00",
-        "runs_seen": 21,
+        "runs_seen": 22,
         "is_new": false
       }
     },
@@ -6270,7 +6090,140 @@
         "listing_page": "https://www.caregiving.org/",
         "coverage_state": "gap",
         "first_seen": "2026-09-16T16:56:14.102324+00:00",
-        "runs_seen": 57,
+        "runs_seen": 58,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-issue-briefs",
+      "title": "Out-of-Pocket Costs for Insulin Among People with Medicare Decreased by Half Between 2020 and 2024",
+      "url": "https://www.kff.org/medicare/out-of-pocket-costs-for-insulin-among-people-with-medicare-decreased-by-half-between-2020-and-2024/",
+      "source_type": "web_release",
+      "published_at": null,
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Nov 20, 2026 Issue Brief This analysis examines out-of-pocket costs on insulin among Medicare Part D enrollees between 2020 and 2024 to assess changes over time as voluntary and mandatory insulin copay limits took effect. The implementation of these measures resulted in a substantial reduction in out-of-pocket spending by enrollees without low-income subsidies who used insulin, with out-of-pocket ",
+      "key_findings": [],
+      "localizable": false,
+      "score": 47,
+      "score_components": {
+        "priority": 5,
+        "novelty": 3,
+        "timeliness": 0,
+        "source_quality": 2,
+        "coverage_gap": 1,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 2,
+      "b2c_coverage_count": 2,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers."
+      ],
+      "raw_metadata": {
+        "listing_page": "https://www.kff.org/content-type/issue-brief/",
+        "coverage_state": "saturated",
+        "first_seen": "2026-11-20T18:40:56.304360+00:00",
+        "runs_seen": 2,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "federal-register",
+      "title": "Petition for Rulemaking of Alden Graham",
+      "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23705/petition-for-rulemaking-of-alden-graham",
+      "source_type": "regulatory_filing",
+      "published_at": "2026-11-20T00:00:00+00:00",
+      "topics": [],
+      "geographies": [
+        "United States"
+      ],
+      "population": null,
+      "methodology": "Federal Register API; Proposed Rule from Federal Trade Commission",
+      "evidence_grade": "A",
+      "summary": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Alden Graham and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 46,
+      "score_components": {
+        "priority": 0,
+        "novelty": 3,
+        "timeliness": 5,
+        "source_quality": 5,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Build an original ranking, map or trend analysis from the underlying public data.",
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "document_number": "2026-23705",
+        "document_type": "Proposed Rule",
+        "agencies": [
+          "Federal Trade Commission"
+        ],
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-11-20T18:40:56.304360+00:00",
+        "runs_seen": 2,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "alliance-aging-research",
+      "title": "Alliance Resources and Live Event Help Beneficiaries Navigate Medicare Open Enrollment Season",
+      "url": "https://www.agingresearch.org/blog/alliance-resources-and-live-event-help-beneficiaries-navigate-medicare-open-enrollment-season/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-10-15T16:50:09+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "The post Alliance Resources and Live Event Help Beneficiaries Navigate Medicare Open Enrollment Season appeared first on Alliance for Aging Research .",
+      "key_findings": [],
+      "localizable": false,
+      "score": 46,
+      "score_components": {
+        "priority": 5,
+        "novelty": 0,
+        "timeliness": 3,
+        "source_quality": 3,
+        "coverage_gap": 1,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 1,
+      "b2c_coverage_count": 2,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.agingresearch.org/feed/",
+        "coverage_state": "saturated",
+        "first_seen": "2026-10-16T14:51:25.999997+00:00",
+        "runs_seen": 27,
         "is_new": false
       }
     },
@@ -6314,7 +6267,7 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -6358,7 +6311,7 @@
         "listing_page": "https://www.caregiving.org/",
         "coverage_state": "gap",
         "first_seen": "2026-11-09T20:43:17.846301+00:00",
-        "runs_seen": 12,
+        "runs_seen": 13,
         "is_new": false
       }
     },
@@ -6402,7 +6355,7 @@
         "listing_page": "https://www.caregiving.org/",
         "coverage_state": "gap",
         "first_seen": "2026-10-08T17:25:29.418360+00:00",
-        "runs_seen": 36,
+        "runs_seen": 37,
         "is_new": false
       }
     },
@@ -6446,7 +6399,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -6490,7 +6443,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
         "is_new": false
       }
     },
@@ -6534,7 +6487,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
         "is_new": false
       }
     },
@@ -6578,7 +6531,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
         "is_new": false
       }
     },
@@ -6622,7 +6575,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
         "is_new": false
       }
     },
@@ -6666,47 +6619,52 @@
         "listing_page": "https://www.ebri.org/media",
         "coverage_state": "light",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
     {
-      "source_id": "kff-feed",
-      "title": "How Does Medical Inflation Compare to Inflation in the Rest of the Economy?",
-      "url": "https://www.kff.org/health-costs/how-does-medical-inflation-compare-to-inflation-in-the-rest-of-the-economy/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-18T15:26:00+00:00",
-      "topics": [],
+      "source_id": "kff-issue-briefs",
+      "title": "Medical Frailty and Medicaid Work Requirements: Challenges for People with Mental Health Conditions",
+      "url": "https://www.kff.org/medicaid/medical-frailty-and-medicaid-work-requirements-challenges-for-people-with-mental-health-conditions/",
+      "source_type": "web_release",
+      "published_at": null,
+      "topics": [
+        "depression_mental_health",
+        "medicare_medicaid",
+        "sarcopenia_frailty"
+      ],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "This analysis describes both short-term and long-term inflation trends to provide a more nuanced understanding of how healthcare price growth compares to price growth in the rest of the economy. Between January 2000 and October 2026, medical care prices grew 33% more than overall consumer prices, with the price of hospital services experiencing the fastest growth.",
+      "summary": "Nov 17, 2026 Issue Brief This analysis presents data showing the share of Medicaid expansion adults who have mental health conditions and discusses the challenges these individuals may face in qualifying for a medical frailty exclusion for Medicaid work requirements.",
       "key_findings": [],
       "localizable": false,
-      "score": 44,
+      "score": 45,
       "score_components": {
-        "priority": 0,
-        "novelty": 3,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 2,
+        "priority": 5,
+        "novelty": 1,
+        "timeliness": 0,
+        "source_quality": 2,
+        "coverage_gap": 3,
         "localization": 1,
         "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 3
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 1
       },
-      "b2b_coverage_count": 0,
+      "b2b_coverage_count": 2,
       "b2c_coverage_count": 0,
       "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers."
       ],
       "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "unmonitored",
+        "listing_page": "https://www.kff.org/content-type/issue-brief/",
+        "coverage_state": "light",
         "first_seen": "2026-11-18T18:51:32.854924+00:00",
-        "runs_seen": 3,
+        "runs_seen": 4,
         "is_new": false
       }
     },
@@ -6750,7 +6708,7 @@
         "listing_page": "https://www.phinational.org/policy-research/",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -6794,7 +6752,7 @@
         "listing_page": "https://www.phinational.org/policy-research/",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -6838,7 +6796,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
         "is_new": false
       }
     },
@@ -6882,7 +6840,7 @@
         "listing_page": "https://www.phinational.org/policy-research/",
         "coverage_state": "light",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -6926,7 +6884,47 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "light",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Exploring Insulin Cost-Sharing Caps for Patients with Private Coverage",
+      "url": "https://www.kff.org/health-costs/exploring-insulin-cost-sharing-caps-for-patients-with-private-coverage/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-20T13:57:20+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "This Issue Brief explains the evolution of cost-sharing caps for insulin in recent years, including existing state laws, the proposed federal legislation, and key policy considerations when assessing whether this approach may improve insulin affordability for consumers.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 42,
+      "score_components": {
+        "priority": 0,
+        "novelty": 3,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-11-20T18:40:56.304360+00:00",
+        "runs_seen": 2,
         "is_new": false
       }
     },
@@ -6966,7 +6964,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -7006,86 +7004,6 @@
         "feed_url": "https://justiceinaging.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "Key Global Health Positions and Officials in the U.S. Government",
-      "url": "https://www.kff.org/global-health-policy/key-u-s-government-agency-positions-and-officials-in-global-health-policy-related-areas/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-17T20:33:17+00:00",
-      "topics": [],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "This fact sheet identifies key U.S. government global health positions and officials.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 42,
-      "score_components": {
-        "priority": 0,
-        "novelty": 3,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-11-18T18:51:32.854924+00:00",
-        "runs_seen": 3,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "Women’s Experiences with Contraception: Use, Coverage, and Preferences",
-      "url": "https://www.kff.org/womens-health-policy/womens-experiences-with-contraception-use-coverage-and-preferences/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-17T19:23:04+00:00",
-      "topics": [],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "This brief uses data from the 2026 KFF Women's Health Survey to look at reproductive age women's experiences using contraception, where they go for care, their preferences for methods, and how it is covered with insurance.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 42,
-      "score_components": {
-        "priority": 0,
-        "novelty": 3,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-11-18T18:51:32.854924+00:00",
         "runs_seen": 3,
         "is_new": false
       }
@@ -7126,7 +7044,7 @@
         "feed_url": "https://www.rand.org/pubs/new.xml",
         "coverage_state": "light",
         "first_seen": "2026-11-16T20:28:06.748298+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -7160,7 +7078,7 @@
         "visualization": 1
       },
       "b2b_coverage_count": 2,
-      "b2c_coverage_count": 4,
+      "b2c_coverage_count": 5,
       "story_angles": [
         "For readers: What it means for your retirement income and what to do before it bites.",
         "For the trade: Resident affordability and what it does to rate increases and length of stay."
@@ -7169,7 +7087,7 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "saturated",
         "first_seen": "2026-10-26T01:38:56.952479+00:00",
-        "runs_seen": 27,
+        "runs_seen": 28,
         "is_new": false
       }
     },
@@ -7209,7 +7127,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -7252,49 +7170,7 @@
         "listing_page": "https://www.phinational.org/policy-research/",
         "coverage_state": "light",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "center-retirement-research",
-      "title": "How Much Do Older Workers Value Retiree Health Insurance?",
-      "url": "https://crr.bc.edu/how-much-do-older-workers-value-retiree-health-insurance-2/",
-      "source_type": "web_release",
-      "published_at": "2026-10-06T00:00:00+00:00",
-      "topics": [
-        "ageism_work"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Gal Wettstein October 6, 2026",
-      "key_findings": [],
-      "localizable": false,
-      "score": 39,
-      "score_components": {
-        "priority": 3,
-        "novelty": 1,
-        "timeliness": 3,
-        "source_quality": 2,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "listing_page": "https://crr.bc.edu/publications/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-11-17T19:11:51.516999+00:00",
-        "runs_seen": 4,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -7336,95 +7212,47 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-09-28T19:41:34.214143+00:00",
-        "runs_seen": 43,
+        "runs_seen": 44,
         "is_new": false
       }
     },
     {
-      "source_id": "acl-news",
-      "title": "Events and Observances",
-      "url": "https://acl.gov/news-and-events/events-and-observances/",
-      "source_type": "web_release",
-      "published_at": null,
-      "topics": [
-        "elder_abuse"
-      ],
+      "source_id": "kff-feed",
+      "title": "How Does Medical Inflation Compare to Inflation in the Rest of the Economy?",
+      "url": "https://www.kff.org/health-costs/how-does-medical-inflation-compare-to-inflation-in-the-rest-of-the-economy/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-18T15:26:00+00:00",
+      "topics": [],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "Additional Resources Events and Observances May is Older Americans Month and June 15 is World Elder Abuse Awareness Day. Learn more about these and other events and observances. Available for download ACL logos, fact sheets, ready-to-publish articles, infographics, and more.",
+      "summary": "This analysis describes both short-term and long-term inflation trends to provide a more nuanced understanding of how healthcare price growth compares to price growth in the rest of the economy. Between January 2000 and October 2026, medical care prices grew 33% more than overall consumer prices, with the price of hospital services experiencing the fastest growth.",
       "key_findings": [],
       "localizable": false,
       "score": 38,
       "score_components": {
-        "priority": 3,
-        "novelty": 0,
-        "timeliness": 0,
-        "source_quality": 2,
-        "coverage_gap": 5,
+        "priority": 0,
+        "novelty": 1,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 2,
         "localization": 1,
         "demand": 3,
-        "consumer_utility": 3,
+        "consumer_utility": 1,
         "b2b_relevance": 1,
-        "visualization": 1
+        "visualization": 3
       },
       "b2b_coverage_count": 0,
       "b2c_coverage_count": 0,
       "story_angles": [
-        "For readers: The warning signs and who to call.",
-        "For the trade: Reporting duties, screening practice and survey risk.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
       ],
       "raw_metadata": {
-        "listing_page": "https://acl.gov/news",
-        "coverage_state": "gap",
-        "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "acl-news",
-      "title": "Available for download",
-      "url": "https://acl.gov/news-and-events/downloads-and-multimedia",
-      "source_type": "web_release",
-      "published_at": null,
-      "topics": [
-        "elder_abuse"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Additional Resources Events and Observances May is Older Americans Month and June 15 is World Elder Abuse Awareness Day. Learn more about these and other events and observances. Available for download ACL logos, fact sheets, ready-to-publish articles, infographics, and more.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 38,
-      "score_components": {
-        "priority": 3,
-        "novelty": 0,
-        "timeliness": 0,
-        "source_quality": 2,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: The warning signs and who to call.",
-        "For the trade: Reporting duties, screening practice and survey risk.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "listing_page": "https://acl.gov/news",
-        "coverage_state": "gap",
-        "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-11-18T18:51:32.854924+00:00",
+        "runs_seen": 4,
         "is_new": false
       }
     },
@@ -7466,30 +7294,32 @@
         "listing_page": "https://www.caregiving.org/",
         "coverage_state": "gap",
         "first_seen": "2026-11-17T19:11:51.516999+00:00",
-        "runs_seen": 4,
+        "runs_seen": 5,
         "is_new": false
       }
     },
     {
-      "source_id": "justice-in-aging",
-      "title": "120 Aging and Disability Organizations Urge Governor-Elect Becerra to Eliminate the Medi-Cal Asset Limit",
-      "url": "https://justiceinaging.org/120-aging-and-disability-organizations-urge-governor-elect-becerra-to-eliminate-the-medi-cal-asset-limit/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-17T16:42:33+00:00",
-      "topics": [],
+      "source_id": "center-retirement-research",
+      "title": "How Much Do Older Workers Value Retiree Health Insurance?",
+      "url": "https://crr.bc.edu/how-much-do-older-workers-value-retiree-health-insurance-2/",
+      "source_type": "web_release",
+      "published_at": "2026-10-06T00:00:00+00:00",
+      "topics": [
+        "ageism_work"
+      ],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "More than 120 aging and disability organizations urge Governor-Elect Becerra to eliminate the Medi-Cal asset limit and expand access to health coverage for older adults and people with disabilities. The post 120 Aging and Disability Organizations Urge Governor-Elect Becerra to Eliminate the Medi-Cal Asset Limit appeared first on Justice in Aging .",
+      "summary": "Gal Wettstein October 6, 2026",
       "key_findings": [],
       "localizable": false,
-      "score": 36,
+      "score": 37,
       "score_components": {
-        "priority": 0,
+        "priority": 3,
         "novelty": 1,
-        "timeliness": 5,
-        "source_quality": 3,
+        "timeliness": 2,
+        "source_quality": 2,
         "coverage_gap": 2,
         "localization": 1,
         "demand": 3,
@@ -7503,105 +7333,25 @@
         "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
       ],
       "raw_metadata": {
-        "feed_url": "https://justiceinaging.org/feed/",
+        "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-17T19:11:51.516999+00:00",
-        "runs_seen": 4,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "justice-in-aging",
-      "title": "120 Aging and Disability Organizations Letter to Governor-Elect Becerra",
-      "url": "https://justiceinaging.org/120-aging-and-disability-organizations-letter-to-governor-elect-becerra/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-17T16:41:22+00:00",
-      "topics": [],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "More than 120 organizations call on Governor-Elect Becerra to advance policies that promote the health, independence, and well-being of older adults and people with disabilities. The post 120 Aging and Disability Organizations Letter to Governor-Elect Becerra appeared first on Justice in Aging .",
-      "key_findings": [],
-      "localizable": false,
-      "score": 36,
-      "score_components": {
-        "priority": 0,
-        "novelty": 1,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://justiceinaging.org/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-11-17T19:11:51.516999+00:00",
-        "runs_seen": 4,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "justice-in-aging",
-      "title": "Justice in Aging Letter to Governor-Elect Becerra",
-      "url": "https://justiceinaging.org/justice-in-aging-letter-to-governor-elect-becerra/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-17T16:39:43+00:00",
-      "topics": [],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Read Justice in Aging’s letter to Governor-Elect Becerra outlining priorities to strengthen services, protect benefits, and advance equity for older Californians. The post Justice in Aging Letter to Governor-Elect Becerra appeared first on Justice in Aging .",
-      "key_findings": [],
-      "localizable": false,
-      "score": 36,
-      "score_components": {
-        "priority": 0,
-        "novelty": 1,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://justiceinaging.org/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-11-17T19:11:51.516999+00:00",
-        "runs_seen": 4,
+        "runs_seen": 5,
         "is_new": false
       }
     },
     {
       "source_id": "kff-feed",
-      "title": "Measles Elimination Status: What It Is and How the U.S. Lost It",
-      "url": "https://www.kff.org/other-health/measles-elimination-status-what-it-is-and-how-the-u-s-could-lose-it/",
+      "title": "Key Global Health Positions and Officials in the U.S. Government",
+      "url": "https://www.kff.org/global-health-policy/key-u-s-government-agency-positions-and-officials-in-global-health-policy-related-areas/",
       "source_type": "institutional_rss",
-      "published_at": "2026-11-17T16:00:17+00:00",
+      "published_at": "2026-11-17T20:33:17+00:00",
       "topics": [],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "This policy watch examines the United States’ measles elimination status, including what it means to eliminate measles, whether the current measles outbreak could threaten the country’s measles elimination status, and what losing that status might mean for measles control.",
+      "summary": "This fact sheet identifies key U.S. government global health positions and officials.",
       "key_findings": [],
       "localizable": false,
       "score": 36,
@@ -7625,23 +7375,23 @@
       "raw_metadata": {
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "unmonitored",
-        "first_seen": "2026-11-17T19:11:51.516999+00:00",
+        "first_seen": "2026-11-18T18:51:32.854924+00:00",
         "runs_seen": 4,
         "is_new": false
       }
     },
     {
       "source_id": "kff-feed",
-      "title": "Abortion in the United States Dashboard",
-      "url": "https://www.kff.org/womens-health-policy/abortion-in-the-u-s-dashboard/",
+      "title": "Women’s Experiences with Contraception: Use, Coverage, and Preferences",
+      "url": "https://www.kff.org/womens-health-policy/womens-experiences-with-contraception-use-coverage-and-preferences/",
       "source_type": "institutional_rss",
-      "published_at": "2026-11-16T21:13:00+00:00",
+      "published_at": "2026-11-17T19:23:04+00:00",
       "topics": [],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "The Abortion in the U.S. Dashboard is an ongoing research project tracking state abortion policies and litigation following the overturning of Roe v. Wade.",
+      "summary": "This brief uses data from the 2026 KFF Women's Health Survey to look at reproductive age women's experiences using contraception, where they go for care, their preferences for methods, and how it is covered with insurance.",
       "key_findings": [],
       "localizable": false,
       "score": 36,
@@ -7665,7 +7415,7 @@
       "raw_metadata": {
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "unmonitored",
-        "first_seen": "2026-11-17T19:11:51.516999+00:00",
+        "first_seen": "2026-11-18T18:51:32.854924+00:00",
         "runs_seen": 4,
         "is_new": false
       }
@@ -7700,7 +7450,7 @@
         "visualization": 1
       },
       "b2b_coverage_count": 2,
-      "b2c_coverage_count": 4,
+      "b2c_coverage_count": 5,
       "story_angles": [
         "For readers: What it means for your retirement income and what to do before it bites.",
         "For the trade: Resident affordability and what it does to rate increases and length of stay."
@@ -7709,22 +7459,102 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "saturated",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
     {
-      "source_id": "kff-feed",
-      "title": "The Advancing Global Health Annual Program Statement (AGH/APS) Mechanism: Supplementing the America First MOUs",
-      "url": "https://www.kff.org/global-health-policy/the-advancing-global-health-annual-program-statement-agh-aps-mechanism-supplementing-the-america-first-mous/",
+      "source_id": "justice-in-aging",
+      "title": "120 Aging and Disability Organizations Urge Governor-Elect Becerra to Eliminate the Medi-Cal Asset Limit",
+      "url": "https://justiceinaging.org/120-aging-and-disability-organizations-urge-governor-elect-becerra-to-eliminate-the-medi-cal-asset-limit/",
       "source_type": "institutional_rss",
-      "published_at": "2026-11-13T20:04:41+00:00",
+      "published_at": "2026-11-17T16:42:33+00:00",
       "topics": [],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "To shed greater light on U.S. global health efforts under the AFGHS, this analysis examines the Advancing Global Health APS (AGH/APS) award opportunities announced to date by looking at how funding may be directed across countries and selected areas of global health programming, painting a fuller picture of how continued U.S. global health investment may look in a post-USAID foreign aid landscape.",
+      "summary": "More than 120 aging and disability organizations urge Governor-Elect Becerra to eliminate the Medi-Cal asset limit and expand access to health coverage for older adults and people with disabilities. The post 120 Aging and Disability Organizations Urge Governor-Elect Becerra to Eliminate the Medi-Cal Asset Limit appeared first on Justice in Aging .",
+      "key_findings": [],
+      "localizable": false,
+      "score": 34,
+      "score_components": {
+        "priority": 0,
+        "novelty": 1,
+        "timeliness": 4,
+        "source_quality": 3,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://justiceinaging.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-11-17T19:11:51.516999+00:00",
+        "runs_seen": 5,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "justice-in-aging",
+      "title": "120 Aging and Disability Organizations Letter to Governor-Elect Becerra",
+      "url": "https://justiceinaging.org/120-aging-and-disability-organizations-letter-to-governor-elect-becerra/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-17T16:41:22+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "More than 120 organizations call on Governor-Elect Becerra to advance policies that promote the health, independence, and well-being of older adults and people with disabilities. The post 120 Aging and Disability Organizations Letter to Governor-Elect Becerra appeared first on Justice in Aging .",
+      "key_findings": [],
+      "localizable": false,
+      "score": 34,
+      "score_components": {
+        "priority": 0,
+        "novelty": 1,
+        "timeliness": 4,
+        "source_quality": 3,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://justiceinaging.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-11-17T19:11:51.516999+00:00",
+        "runs_seen": 5,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Measles Elimination Status: What It Is and How the U.S. Lost It",
+      "url": "https://www.kff.org/other-health/measles-elimination-status-what-it-is-and-how-the-u-s-could-lose-it/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-17T16:00:17+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "This policy watch examines the United States’ measles elimination status, including what it means to eliminate measles, whether the current measles outbreak could threaten the country’s measles elimination status, and what losing that status might mean for measles control.",
       "key_findings": [],
       "localizable": false,
       "score": 34,
@@ -7748,8 +7578,48 @@
       "raw_metadata": {
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "unmonitored",
-        "first_seen": "2026-11-14T16:37:04.155767+00:00",
-        "runs_seen": 7,
+        "first_seen": "2026-11-17T19:11:51.516999+00:00",
+        "runs_seen": 5,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Abortion in the United States Dashboard",
+      "url": "https://www.kff.org/womens-health-policy/abortion-in-the-u-s-dashboard/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-16T21:13:00+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "The Abortion in the U.S. Dashboard is an ongoing research project tracking state abortion policies and litigation following the overturning of Roe v. Wade.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 34,
+      "score_components": {
+        "priority": 0,
+        "novelty": 1,
+        "timeliness": 4,
+        "source_quality": 3,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-11-17T19:11:51.516999+00:00",
+        "runs_seen": 5,
         "is_new": false
       }
     },
@@ -7796,32 +7666,118 @@
         ],
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-05T18:01:52.316935+00:00",
-        "runs_seen": 16,
+        "runs_seen": 17,
         "is_new": false
       }
     },
     {
-      "source_id": "federal-register",
-      "title": "Petition for Rulemaking of Jason Plotzker",
-      "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21510/petition-for-rulemaking-of-jason-plotzker",
-      "source_type": "regulatory_filing",
-      "published_at": "2026-10-21T00:00:00+00:00",
-      "topics": [],
-      "geographies": [
-        "United States"
+      "source_id": "acl-news",
+      "title": "Events and Observances",
+      "url": "https://acl.gov/news-and-events/events-and-observances/",
+      "source_type": "web_release",
+      "published_at": null,
+      "topics": [
+        "elder_abuse"
       ],
+      "geographies": [],
       "population": null,
-      "methodology": "Federal Register API; Proposed Rule from Federal Trade Commission",
-      "evidence_grade": "A",
-      "summary": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Jason Plotzker and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Additional Resources Events and Observances May is Older Americans Month and June 15 is World Elder Abuse Awareness Day. Learn more about these and other events and observances. Available for download ACL logos, fact sheets, ready-to-publish articles, infographics, and more.",
       "key_findings": [],
       "localizable": false,
-      "score": 33,
+      "score": 32,
+      "score_components": {
+        "priority": 3,
+        "novelty": 0,
+        "timeliness": 0,
+        "source_quality": 2,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: The warning signs and who to call.",
+        "For the trade: Reporting duties, screening practice and survey risk.",
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "listing_page": "https://acl.gov/news",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-09-03T20:29:38.474573+00:00",
+        "runs_seen": 70,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "acl-news",
+      "title": "Available for download",
+      "url": "https://acl.gov/news-and-events/downloads-and-multimedia",
+      "source_type": "web_release",
+      "published_at": null,
+      "topics": [
+        "elder_abuse"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Additional Resources Events and Observances May is Older Americans Month and June 15 is World Elder Abuse Awareness Day. Learn more about these and other events and observances. Available for download ACL logos, fact sheets, ready-to-publish articles, infographics, and more.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 32,
+      "score_components": {
+        "priority": 3,
+        "novelty": 0,
+        "timeliness": 0,
+        "source_quality": 2,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: The warning signs and who to call.",
+        "For the trade: Reporting duties, screening practice and survey risk.",
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "listing_page": "https://acl.gov/news",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-09-03T20:29:38.474573+00:00",
+        "runs_seen": 70,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "The Advancing Global Health Annual Program Statement (AGH/APS) Mechanism: Supplementing the America First MOUs",
+      "url": "https://www.kff.org/global-health-policy/the-advancing-global-health-annual-program-statement-agh-aps-mechanism-supplementing-the-america-first-mous/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-13T20:04:41+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "To shed greater light on U.S. global health efforts under the AFGHS, this analysis examines the Advancing Global Health APS (AGH/APS) award opportunities announced to date by looking at how funding may be directed across countries and selected areas of global health programming, painting a fuller picture of how continued U.S. global health investment may look in a post-USAID foreign aid landscape.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 31,
       "score_components": {
         "priority": 0,
         "novelty": 0,
-        "timeliness": 3,
-        "source_quality": 5,
+        "timeliness": 4,
+        "source_quality": 3,
         "coverage_gap": 2,
         "localization": 1,
         "demand": 3,
@@ -7832,18 +7788,13 @@
       "b2b_coverage_count": 0,
       "b2c_coverage_count": 0,
       "story_angles": [
-        "Build an original ranking, map or trend analysis from the underlying public data.",
         "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
       ],
       "raw_metadata": {
-        "document_number": "2026-21510",
-        "document_type": "Proposed Rule",
-        "agencies": [
-          "Federal Trade Commission"
-        ],
+        "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "unmonitored",
-        "first_seen": "2026-10-26T01:38:56.952479+00:00",
-        "runs_seen": 27,
+        "first_seen": "2026-11-14T16:37:04.155767+00:00",
+        "runs_seen": 8,
         "is_new": false
       }
     },
@@ -7883,7 +7834,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 9,
+        "runs_seen": 10,
         "is_new": false
       }
     },
@@ -7925,7 +7876,7 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -7965,7 +7916,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-03T17:51:25.776010+00:00",
-        "runs_seen": 16,
+        "runs_seen": 17,
         "is_new": false
       }
     },
@@ -8005,7 +7956,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-10-27T15:53:40.162673+00:00",
-        "runs_seen": 23,
+        "runs_seen": 24,
         "is_new": false
       }
     },
@@ -8045,7 +7996,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-10-27T15:53:40.162673+00:00",
-        "runs_seen": 23,
+        "runs_seen": 24,
         "is_new": false
       }
     },
@@ -8085,7 +8036,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-10-14T15:08:04.493367+00:00",
-        "runs_seen": 30,
+        "runs_seen": 31,
         "is_new": false
       }
     },
@@ -8125,7 +8076,7 @@
         "listing_page": "https://acl.gov/news",
         "coverage_state": "light",
         "first_seen": "2026-10-01T17:02:24.226428+00:00",
-        "runs_seen": 43,
+        "runs_seen": 44,
         "is_new": false
       }
     },
@@ -8165,7 +8116,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-10-02T16:17:14.035998+00:00",
-        "runs_seen": 42,
+        "runs_seen": 43,
         "is_new": false
       }
     },
@@ -8205,7 +8156,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-28T19:41:34.214143+00:00",
-        "runs_seen": 43,
+        "runs_seen": 44,
         "is_new": false
       }
     },
@@ -8245,7 +8196,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-16T16:56:14.102324+00:00",
-        "runs_seen": 54,
+        "runs_seen": 55,
         "is_new": false
       }
     },
@@ -8285,7 +8236,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 66,
+        "runs_seen": 67,
         "is_new": false
       }
     },
@@ -8325,7 +8276,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8365,7 +8316,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8405,7 +8356,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8445,7 +8396,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8485,7 +8436,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8525,7 +8476,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8565,7 +8516,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8605,7 +8556,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8645,7 +8596,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8685,7 +8636,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8725,7 +8676,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8765,7 +8716,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8805,7 +8756,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8845,7 +8796,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8885,7 +8836,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8925,7 +8876,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -8965,7 +8916,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -9005,7 +8956,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -9045,7 +8996,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -9085,7 +9036,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     },
@@ -9125,7 +9076,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 69,
+        "runs_seen": 70,
         "is_new": false
       }
     }
