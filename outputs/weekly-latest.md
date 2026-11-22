@@ -1,149 +1,37 @@
 # AgingWire weekly research intelligence
 
-Week ending: 11/15/26
+Week ending: 11/22/26
 
 Daily runs in window: **9**  
-Distinct evidence candidates: **186**  
-First surfaced this week: **47**  
-Confirmed coverage gaps: **63**
+Distinct evidence candidates: **212**  
+First surfaced this week: **45**  
+Confirmed coverage gaps: **78**
 
 ## Top opportunities
 
-### 1. CMS refreshed dataset: Hospital General Information
+### 1. Medicare Program; CY 2027 Inpatient Hospital Deductible and Hospital and Extended Care Services Coinsurance Amounts
 
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/26/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/xubh-q36u
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 2. CMS refreshed dataset: Birthing Friendly Hospitals with Geocoded Addresses
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/26/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/hbf-map
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 3. CMS refreshed dataset: CMS Medicare PSI-90 and component measures - six-digit estimate dataset
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/muwa-iene
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 4. CMS refreshed dataset: Inpatient Psychiatric Facility Quality Measure Data - by Facility
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/q9vs-r7wp
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 5. CMS refreshed dataset: Inpatient Psychiatric Facility Quality Measure Data - National
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/s5xg-sys6
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 6. CMS refreshed dataset: Inpatient Psychiatric Facility Quality Measure Data - by State
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/dc76-gh7x
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 7. CMS refreshed dataset: Medicare Spending Per Beneficiary - Hospital
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/rrqw-56er
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 8. BLS: Consumer Price Index, medical care, October 2026 — 595.47 index 1982-84=100
-
-**Score:** 80/100  
-**Source:** bls-api  
-**Published:** 10/01/26  
-**Topics:** financial_security, medicare_medicaid  
+**Score:** 82/100  
+**Source:** federal-register  
+**Published:** 11/19/26  
+**Topics:** long_term_care, medicare_medicaid  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://data.bls.gov/timeseries/CUUR0000SAM
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23603/medicare-program-cy-2027-inpatient-hospital-deductible-and-hospital-and-extended-care-services
 
-- For readers: What it means for your retirement income and what to do before it bites.
-- For the trade: Resident affordability and what it does to rate increases and length of stay.
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
 - Build an original ranking, map or trend analysis from the underlying public data.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 9. Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026; Correction
+### 2. Medicare and Medicaid Programs; Quarterly Listing of Program Issuances-July Through September 2026
 
 **Score:** 79/100  
 **Source:** federal-register  
-**Published:** 11/09/26  
+**Published:** 11/19/26  
 **Topics:** medicare_medicaid  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/09/2026-22807/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23540/medicare-and-medicaid-programs-quarterly-listing-of-program-issuances-july-through-september-2026
 
 - For readers: What a beneficiary should check about their own coverage, and by when.
 - For the trade: Payment, eligibility and compliance exposure for providers.
@@ -151,235 +39,63 @@ Confirmed coverage gaps: **63**
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 10. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - National
+### 3. About 3 in 10 Adults Have Provided Unpaid Care to a Friend or Family Member in the Past Year, Including Higher Shares of Women and People Ages 50 to 64
 
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/26/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/tf3h-mrrs
+**Score:** 77/100  
+**Source:** kff-feed  
+**Published:** 11/19/26  
+**Topics:** caregiving  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.kff.org/public-opinion/about-3-in-10-adults-have-provided-unpaid-care-to-a-friend-or-family-member-in-the-past-year-including-higher-shares-of-women-and-people-ages-50-to-64/
 
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
+- For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
+- For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
 - First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 11. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - Facility
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/48nr-hqxx
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 12. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - State
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/x663-bwbj
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 13. CMS refreshed dataset: Patient survey (HCAHPS) - Hospital
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/dgck-syfz
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 14. CMS refreshed dataset: Healthcare Associated Infections - Hospital
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/77hc-ibv8
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 15. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - Facility
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/yizn-abxn
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 16. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - National
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/s5pj-hua3
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 17. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - State
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/6pfg-whmx
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 18. CMS refreshed dataset: Patient Survey (PCH - HCAHPS) PPS-Exempt Cancer Hospital - Hospital
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/iy27-wz37
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 19. Housing and Community Development Act of 1980: Verification of Eligible Status
+### 4. Medicare Program; CY 2027 Part A Premiums for the Uninsured Aged and for Certain Disabled Individuals Who Have Exhausted Other Entitlement
 
 **Score:** 77/100  
 **Source:** federal-register  
-**Published:** 11/12/26  
-**Topics:** housing  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status
+**Published:** 11/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** light — B2B 1 · B2C 1  
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23604/medicare-program-cy-2027-part-a-premiums-for-the-uninsured-aged-and-for-certain-disabled-individuals
 
-- For readers: What it means for an older renter or owner weighing whether to stay put or move.
-- For the trade: Occupancy, development pipeline and pricing pressure for operators.
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
 - Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 5. Medicare Program; Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible Beginning January 1, 2027
+
+**Score:** 77/100  
+**Source:** federal-register  
+**Published:** 11/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** light — B2B 1 · B2C 1  
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23601/medicare-program-medicare-part-b-monthly-actuarial-rates-premium-rates-and-annual-deductible
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 6. Medicare Physician Payments: An Overview of Changes for 2027 and Broader Reform Efforts Under Discussion
+
+**Score:** 77/100  
+**Source:** kff-feed  
+**Published:** 11/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.kff.org/medicare/medicare-physician-payments-an-overview-of-changes-for-2027-and-broader-reform-efforts-under-discussion/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 20. From DC: Medicare Eligibility Changes, Reduced Dental Benefits, Fair Housing Trends, and more!
-
-**Score:** 75/100  
-**Source:** justice-in-aging  
-**Published:** 11/06/26  
-**Topics:** housing, medicare_medicaid  
-**Coverage:** light — B2B 0 · B2C 1  
-**URL:** https://justiceinaging.org/from-dc-11062026/
-
-- For readers: What it means for an older renter or owner weighing whether to stay put or move.
-- For the trade: Occupancy, development pipeline and pricing pressure for operators.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 21. Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program
-
-**Score:** 75/100  
-**Source:** federal-register  
-**Published:** 11/09/26  
-**Topics:** medicare_medicaid  
-**Coverage:** light — B2B 1 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/09/2026-22792/medicare-drug-price-negotiation-program-and-medicare-prescription-drug-benefit-program
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 22. Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies
-
-**Score:** 75/100  
-**Source:** federal-register  
-**Published:** 11/09/26  
-**Topics:** medicare_medicaid, palliative_hospice  
-**Coverage:** light — B2B 1 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/09/2026-22750/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 23. Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program
-
-**Score:** 75/100  
-**Source:** federal-register  
-**Published:** 11/09/26  
-**Topics:** medicare_medicaid  
-**Coverage:** light — B2B 2 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 24. Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care
-
-**Score:** 75/100  
-**Source:** federal-register  
-**Published:** 11/10/26  
-**Topics:** medicare_medicaid  
-**Coverage:** light — B2B 0 · B2C 1  
-**URL:** https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 25. What the Recent Elections and an Evolving Federal Policy Landscape Could Mean for Medicaid Expansion Efforts in 2027
+### 7. What the Recent Elections and an Evolving Federal Policy Landscape Could Mean for Medicaid Expansion Efforts in 2027
 
 **Score:** 75/100  
 **Source:** kff-feed  
@@ -393,76 +109,195 @@ Confirmed coverage gaps: **63**
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 26. Medicare Cuts to 340B Drug Payments Will Hit Safety-Net Hospitals While Benefiting For-Profit Hospitals
+### 8. CMS refreshed dataset: Hospital General Information
 
-**Score:** 73/100  
-**Source:** kff-feed  
-**Published:** 11/07/26  
+**Score:** 75/100  
+**Source:** cms-provider-data  
+**Published:** 10/26/26  
 **Topics:** medicare_medicaid  
-**Coverage:** light — B2B 1 · B2C 0  
-**URL:** https://www.kff.org/health-costs/medicares-proposed-cut-to-340b-drug-payments-would-hit-safety-net-hospitals-while-benefiting-for-profit-hospitals/
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/xubh-q36u
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 9. CMS refreshed dataset: Birthing Friendly Hospitals with Geocoded Addresses
+
+**Score:** 75/100  
+**Source:** cms-provider-data  
+**Published:** 10/26/26  
+**Topics:** medicare_medicaid  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/hbf-map
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 10. CMS refreshed dataset: CMS Medicare PSI-90 and component measures - six-digit estimate dataset
+
+**Score:** 75/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/muwa-iene
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 11. CMS refreshed dataset: Inpatient Psychiatric Facility Quality Measure Data - by Facility
+
+**Score:** 75/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/q9vs-r7wp
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 12. CMS refreshed dataset: Inpatient Psychiatric Facility Quality Measure Data - National
+
+**Score:** 75/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/s5xg-sys6
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 13. CMS refreshed dataset: Inpatient Psychiatric Facility Quality Measure Data - by State
+
+**Score:** 75/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/dc76-gh7x
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 14. CMS refreshed dataset: Medicare Spending Per Beneficiary - Hospital
+
+**Score:** 75/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/rrqw-56er
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 15. Estimating the Impact of Drought on California’s Housing Needs
+
+**Score:** 75/100  
+**Source:** rand-research  
+**Published:** 11/16/26  
+**Topics:** housing  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.rand.org/pubs/external_publications/EP71564.html
+
+- For readers: What it means for an older renter or owner weighing whether to stay put or move.
+- For the trade: Occupancy, development pipeline and pricing pressure for operators.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 16. Comparison of End-of-Life Care Processes and Outcomes for Patients Treated by Allopathic Versus Osteopathic Physicians
+
+**Score:** 75/100  
+**Source:** rand-research  
+**Published:** 11/16/26  
+**Topics:** medicare_medicaid, palliative_hospice  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.rand.org/pubs/external_publications/EP71543.html
 
 - For readers: What a beneficiary should check about their own coverage, and by when.
 - For the trade: Payment, eligibility and compliance exposure for providers.
 - First appearance in this pipeline — no prior run surfaced it.
-
-### 27. BLS: Home health care services employment, October 2026 — 1,903.60 thousands of jobs (+4.4% year over year)
-
-**Score:** 73/100  
-**Source:** bls-api  
-**Published:** 10/01/26  
-**Topics:** workforce, caregiving, aging_in_place  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://data.bls.gov/timeseries/CES6562160001
-
-- For readers: Whether staying in your own home stays realistic, and what would have to change.
-- For the trade: How home-based demand reshapes the case for congregate settings.
-- Build an original ranking, map or trend analysis from the underlying public data.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 28. BLS: Nursing care facilities employment, October 2026 — 1,591.80 thousands of jobs (+2.1% year over year)
+### 17. Addressing Vehicular Homelessness
 
-**Score:** 73/100  
-**Source:** bls-api  
-**Published:** 10/01/26  
-**Topics:** workforce, long_term_care, senior_living_quality  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://data.bls.gov/timeseries/CES6562310001
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 29. BLS: Employment level, 65 years and over, October 2026 — 11,862 thousands of people
-
-**Score:** 73/100  
-**Source:** bls-api  
-**Published:** 10/01/26  
-**Topics:** workforce, financial_security  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://data.bls.gov/timeseries/LNU02000097
-
-- For readers: What it means for your retirement income and what to do before it bites.
-- For the trade: Resident affordability and what it does to rate increases and length of stay.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 30. Alignment Between High School Career and Technical Education and Postsecondary and Workforce Outcomes in Nevada
-
-**Score:** 73/100  
+**Score:** 75/100  
 **Source:** rand-research  
-**Published:** 11/09/26  
-**Topics:** workforce  
+**Published:** 11/16/26  
+**Topics:** housing  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.rand.org/pubs/research_reports/RRA4872-1.html
+**URL:** https://www.rand.org/pubs/research_reports/RRA4731-1.html
 
-- For readers: Whether you will be able to find and afford help at home.
-- For the trade: Wage pressure, turnover cost and staffing-ratio compliance.
+- For readers: What it means for an older renter or owner weighing whether to stay put or move.
+- For the trade: Occupancy, development pipeline and pricing pressure for operators.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 31. Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Hospices
+### 18. Experiences of Unpaid Caregivers in the U.S.
+
+**Score:** 75/100  
+**Source:** kff-feed  
+**Published:** 11/19/26  
+**Topics:** caregiving  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.kff.org/public-opinion/experiences-of-unpaid-caregivers-in-the-u-s/
+
+- For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
+- For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 19. Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)
+
+**Score:** 75/100  
+**Source:** federal-register  
+**Published:** 11/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** light — B2B 1 · B2C 0  
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 20. Medicaid’s Home Care Support for Family Caregivers in 2026
+
+**Score:** 74/100  
+**Source:** kff-feed  
+**Published:** 11/20/26  
+**Topics:** caregiving, long_term_care, medicare_medicaid  
+**Coverage:** light — B2B 2 · B2C 0  
+**URL:** https://www.kff.org/medicaid/medicaids-home-care-support-for-family-caregivers-in-2026/
+
+- For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
+- For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 21. Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Hospices
 
 **Score:** 73/100  
 **Source:** federal-register  
@@ -476,11 +311,213 @@ Confirmed coverage gaps: **63**
 - Build an original ranking, map or trend analysis from the underlying public data.
 - First appearance in this pipeline — no prior run surfaced it.
 
-### 32. CMS refreshed dataset: Medical Equipment Suppliers
+### 22. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - National
+
+**Score:** 73/100  
+**Source:** cms-provider-data  
+**Published:** 10/26/26  
+**Topics:** long_term_care  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/tf3h-mrrs
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 23. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - Facility
+
+**Score:** 73/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** long_term_care  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/48nr-hqxx
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 24. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - State
+
+**Score:** 73/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** long_term_care  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/x663-bwbj
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 25. CMS refreshed dataset: Patient survey (HCAHPS) - Hospital
+
+**Score:** 73/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** long_term_care  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/dgck-syfz
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 26. CMS refreshed dataset: Healthcare Associated Infections - Hospital
+
+**Score:** 73/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** long_term_care  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/77hc-ibv8
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 27. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - Facility
+
+**Score:** 73/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** long_term_care  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/yizn-abxn
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 28. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - National
+
+**Score:** 73/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** long_term_care  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/s5pj-hua3
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 29. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - State
+
+**Score:** 73/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** long_term_care  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/6pfg-whmx
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 30. CMS refreshed dataset: Patient Survey (PCH - HCAHPS) PPS-Exempt Cancer Hospital - Hospital
+
+**Score:** 73/100  
+**Source:** cms-provider-data  
+**Published:** 10/19/26  
+**Topics:** long_term_care  
+**Coverage:** reference — B2B 0 · B2C 0  
+**URL:** https://data.cms.gov/provider-data/dataset/iy27-wz37
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Localize the finding by state, metro or county and identify geographic outliers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
+
+### 31. A Post-Discharge Remote Monitoring System to Enhance Adverse Event Surveillance in Patients with Multiple Chronic Conditions
+
+**Score:** 73/100  
+**Source:** rand-research  
+**Published:** 11/16/26  
+**Topics:** age_tech  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.rand.org/pubs/external_publications/EP71559.html
+
+- For readers: Whether the device or service is worth it, and what it does not do.
+- For the trade: Procurement case, integration cost and what to demand from vendors.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 32. Payment Rates for Medicaid Home Care in 2026
 
 **Score:** 72/100  
+**Source:** kff-feed  
+**Published:** 11/20/26  
+**Topics:** medicare_medicaid, workforce  
+**Coverage:** light — B2B 2 · B2C 0  
+**URL:** https://www.kff.org/medicaid/payment-rates-for-medicaid-home-care-in-2026/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 33. How Well Do Individuals Recognize Family Risks to Retirement Security?
+
+**Score:** 71/100  
+**Source:** center-retirement-research  
+**Published:** 11/17/26  
+**Topics:** financial_security  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://crr.bc.edu/how-well-do-individuals-recognize-family-risks-to-retirement-security/
+
+- For readers: What it means for your retirement income and what to do before it bites.
+- For the trade: Resident affordability and what it does to rate increases and length of stay.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 34. Older Immigrants and Medicare Updates
+
+**Score:** 71/100  
+**Source:** justice-in-aging  
+**Published:** 11/18/26  
+**Topics:** medicare_medicaid  
+**Coverage:** light — B2B 0 · B2C 1  
+**URL:** https://justiceinaging.org/older-immigrants-and-medicare-updates/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 35. From DC: HUD Rule Alert, 2027 Medicare Premiums, Caregiving Costs, and more!
+
+**Score:** 71/100  
+**Source:** justice-in-aging  
+**Published:** 11/20/26  
+**Topics:** caregiving, housing, medicare_medicaid  
+**Coverage:** saturated — B2B 2 · B2C 2  
+**URL:** https://justiceinaging.org/from-dc-11202026/
+
+- For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
+- For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 36. CMS refreshed dataset: Medical Equipment Suppliers
+
+**Score:** 69/100  
 **Source:** cms-provider-data  
-**Published:** 11/08/26  
+**Published:** 11/15/26  
 **Topics:** medicare_medicaid  
 **Coverage:** reference — B2B 0 · B2C 0  
 **URL:** https://data.cms.gov/provider-data/dataset/ct36-nrcq
@@ -491,544 +528,7 @@ Confirmed coverage gaps: **63**
 - Build an original ranking, map or trend analysis from the underlying public data.
 - Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
 
-### 33. Medicaid Payment Transparency Rules: State Reporting Requirements and Limitations
-
-**Score:** 71/100  
-**Source:** kff-feed  
-**Published:** 11/06/26  
-**Topics:** medicare_medicaid  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.kff.org/medicaid/medicaid-payment-transparency-rules-state-reporting-requirements-and-limitations/
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 34. Health Care in the 2026 Midterm Election
-
-**Score:** 71/100  
-**Source:** kff-feed  
-**Published:** 11/06/26  
-**Topics:** medicare_medicaid  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.kff.org/public-opinion/health-care-in-the-2026-midterm-election/
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 35. 1115 Waiver Watch: A Look at Budget Neutrality Policy Changes
-
-**Score:** 71/100  
-**Source:** kff-feed  
-**Published:** 11/05/26  
-**Topics:** medicare_medicaid  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.kff.org/medicaid/1115-waiver-watch-a-look-at-budget-neutrality-policy-changes/
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 36. BLS: Home health care services average hourly earnings, September 2026 — 28.26 dollars per hour (+2.5% year over year)
-
-**Score:** 69/100  
-**Source:** bls-api  
-**Published:** 09/01/26  
-**Topics:** workforce, caregiving  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://data.bls.gov/timeseries/CES6562160003
-
-- For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
-- For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 37. Tribal Intergovernmental Advisory Committee Request for Member Nominations; Extension of Comment Period
-
-**Score:** 68/100  
-**Source:** federal-register  
-**Published:** 11/05/26  
-**Topics:** housing  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/05/2026-22554/tribal-intergovernmental-advisory-committee-request-for-member-nominations-extension-of-comment
-
-- For readers: What it means for an older renter or owner weighing whether to stay put or move.
-- For the trade: Occupancy, development pipeline and pricing pressure for operators.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 38. BLS: Continuing care retirement communities and assisted living employment, October 2026 — 1,021.60 thousands of jobs (+0.5% year over year)
-
-**Score:** 68/100  
-**Source:** bls-api  
-**Published:** 10/01/26  
-**Topics:** workforce, assisted_living, housing  
-**Coverage:** light — B2B 2 · B2C 0  
-**URL:** https://data.bls.gov/timeseries/CES6562330001
-
-- For readers: What a family touring communities should ask about, and what the numbers say.
-- For the trade: Operating margin, census and what the disclosure means competitively.
-- Build an original ranking, map or trend analysis from the underlying public data.
-
-### 39. CMS refreshed dataset: Medicare Claims Quality Measures
-
-**Score:** 68/100  
-**Source:** cms-provider-data  
-**Published:** 10/01/26  
-**Topics:** long_term_care, medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/ijh5-nb2v
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 40. CMS refreshed dataset: Skilled Nursing Facility Quality Reporting Program - Provider Data
-
-**Score:** 68/100  
-**Source:** cms-provider-data  
-**Published:** 10/01/26  
-**Topics:** long_term_care, medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/fykj-qjee
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-## First surfaced this week
-
-### 1. CMS refreshed dataset: Hospital General Information
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/26/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/xubh-q36u
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 2. CMS refreshed dataset: Birthing Friendly Hospitals with Geocoded Addresses
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/26/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/hbf-map
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 3. CMS refreshed dataset: CMS Medicare PSI-90 and component measures - six-digit estimate dataset
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/muwa-iene
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 4. CMS refreshed dataset: Inpatient Psychiatric Facility Quality Measure Data - by Facility
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/q9vs-r7wp
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 5. CMS refreshed dataset: Inpatient Psychiatric Facility Quality Measure Data - National
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/s5xg-sys6
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 6. CMS refreshed dataset: Inpatient Psychiatric Facility Quality Measure Data - by State
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/dc76-gh7x
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 7. CMS refreshed dataset: Medicare Spending Per Beneficiary - Hospital
-
-**Score:** 81/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** medicare_medicaid  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/rrqw-56er
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 8. BLS: Consumer Price Index, medical care, October 2026 — 595.47 index 1982-84=100
-
-**Score:** 80/100  
-**Source:** bls-api  
-**Published:** 10/01/26  
-**Topics:** financial_security, medicare_medicaid  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://data.bls.gov/timeseries/CUUR0000SAM
-
-- For readers: What it means for your retirement income and what to do before it bites.
-- For the trade: Resident affordability and what it does to rate increases and length of stay.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 9. Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026; Correction
-
-**Score:** 79/100  
-**Source:** federal-register  
-**Published:** 11/09/26  
-**Topics:** medicare_medicaid  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/09/2026-22807/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 10. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - National
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/26/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/tf3h-mrrs
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 11. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - Facility
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/48nr-hqxx
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 12. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - State
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/x663-bwbj
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 13. CMS refreshed dataset: Patient survey (HCAHPS) - Hospital
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/dgck-syfz
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 14. CMS refreshed dataset: Healthcare Associated Infections - Hospital
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/77hc-ibv8
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 15. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - Facility
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/yizn-abxn
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 16. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - National
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/s5pj-hua3
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 17. CMS refreshed dataset: Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - State
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/6pfg-whmx
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 18. CMS refreshed dataset: Patient Survey (PCH - HCAHPS) PPS-Exempt Cancer Hospital - Hospital
-
-**Score:** 79/100  
-**Source:** cms-provider-data  
-**Published:** 10/19/26  
-**Topics:** long_term_care  
-**Coverage:** reference — B2B 0 · B2C 0  
-**URL:** https://data.cms.gov/provider-data/dataset/iy27-wz37
-
-- For readers: How to plan for, pay for, or challenge a long-term care decision.
-- For the trade: Reimbursement, census mix and regulatory exposure.
-- Localize the finding by state, metro or county and identify geographic outliers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Reference data: a refreshed public file rather than an event, so the coverage-gap test does not apply.
-
-### 19. Housing and Community Development Act of 1980: Verification of Eligible Status
-
-**Score:** 77/100  
-**Source:** federal-register  
-**Published:** 11/12/26  
-**Topics:** housing  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status
-
-- For readers: What it means for an older renter or owner weighing whether to stay put or move.
-- For the trade: Occupancy, development pipeline and pricing pressure for operators.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 20. From DC: Medicare Eligibility Changes, Reduced Dental Benefits, Fair Housing Trends, and more!
-
-**Score:** 75/100  
-**Source:** justice-in-aging  
-**Published:** 11/06/26  
-**Topics:** housing, medicare_medicaid  
-**Coverage:** light — B2B 0 · B2C 1  
-**URL:** https://justiceinaging.org/from-dc-11062026/
-
-- For readers: What it means for an older renter or owner weighing whether to stay put or move.
-- For the trade: Occupancy, development pipeline and pricing pressure for operators.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 21. Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program
-
-**Score:** 75/100  
-**Source:** federal-register  
-**Published:** 11/09/26  
-**Topics:** medicare_medicaid  
-**Coverage:** light — B2B 1 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/09/2026-22792/medicare-drug-price-negotiation-program-and-medicare-prescription-drug-benefit-program
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 22. Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies
-
-**Score:** 75/100  
-**Source:** federal-register  
-**Published:** 11/09/26  
-**Topics:** medicare_medicaid, palliative_hospice  
-**Coverage:** light — B2B 1 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/09/2026-22750/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 23. Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program
-
-**Score:** 75/100  
-**Source:** federal-register  
-**Published:** 11/09/26  
-**Topics:** medicare_medicaid  
-**Coverage:** light — B2B 2 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 24. Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care
-
-**Score:** 75/100  
-**Source:** federal-register  
-**Published:** 11/10/26  
-**Topics:** medicare_medicaid  
-**Coverage:** light — B2B 0 · B2C 1  
-**URL:** https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 25. What the Recent Elections and an Evolving Federal Policy Landscape Could Mean for Medicaid Expansion Efforts in 2027
-
-**Score:** 75/100  
-**Source:** kff-feed  
-**Published:** 11/13/26  
-**Topics:** medicare_medicaid  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.kff.org/medicaid/what-the-recent-elections-and-an-evolving-federal-policy-landscape-could-mean-for-medicaid-expansion-efforts-in-2027/
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- First appearance in this pipeline — no prior run surfaced it.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 26. Medicare Cuts to 340B Drug Payments Will Hit Safety-Net Hospitals While Benefiting For-Profit Hospitals
-
-**Score:** 73/100  
-**Source:** kff-feed  
-**Published:** 11/07/26  
-**Topics:** medicare_medicaid  
-**Coverage:** light — B2B 1 · B2C 0  
-**URL:** https://www.kff.org/health-costs/medicares-proposed-cut-to-340b-drug-payments-would-hit-safety-net-hospitals-while-benefiting-for-profit-hospitals/
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 27. Alignment Between High School Career and Technical Education and Postsecondary and Workforce Outcomes in Nevada
-
-**Score:** 73/100  
-**Source:** rand-research  
-**Published:** 11/09/26  
-**Topics:** workforce  
-**Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.rand.org/pubs/research_reports/RRA4872-1.html
-
-- For readers: Whether you will be able to find and afford help at home.
-- For the trade: Wage pressure, turnover cost and staffing-ratio compliance.
-- First appearance in this pipeline — no prior run surfaced it.
-- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
-
-### 28. Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Hospices
-
-**Score:** 73/100  
-**Source:** federal-register  
-**Published:** 11/16/26  
-**Topics:** medicare_medicaid  
-**Coverage:** light — B2B 1 · B2C 0  
-**URL:** https://www.federalregister.gov/documents/2026/11/16/2026-23242/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and
-
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
-- Build an original ranking, map or trend analysis from the underlying public data.
-- First appearance in this pipeline — no prior run surfaced it.
-
-### 29. Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Home Health Agencies (HHAs)
+### 37. Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Home Health Agencies (HHAs)
 
 **Score:** 68/100  
 **Source:** federal-register  
@@ -1042,151 +542,568 @@ Confirmed coverage gaps: **63**
 - Build an original ranking, map or trend analysis from the underlying public data.
 - First appearance in this pipeline — no prior run surfaced it.
 
-### 30. Senior Housing Strongly Outperformed Other Property Types in Third Quarter
+### 38. Out-of-Pocket Costs for Insulin Among People with Medicare Decreased by Half Between 2020 and 2024
+
+**Score:** 68/100  
+**Source:** kff-feed  
+**Published:** 11/20/26  
+**Topics:** medicare_medicaid  
+**Coverage:** saturated — B2B 2 · B2C 2  
+**URL:** https://www.kff.org/medicare/out-of-pocket-costs-for-insulin-among-people-with-medicare-decreased-by-half-between-2020-and-2024/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 39. BLS: Consumer Price Index, medical care, October 2026 — 595.47 index 1982-84=100
+
+**Score:** 67/100  
+**Source:** bls-api  
+**Published:** 10/01/26  
+**Topics:** financial_security, medicare_medicaid  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://data.bls.gov/timeseries/CUUR0000SAM
+
+- For readers: What it means for your retirement income and what to do before it bites.
+- For the trade: Resident affordability and what it does to rate increases and length of stay.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 40. Housing and Community Development Act of 1980: Verification of Eligible Status
 
 **Score:** 66/100  
-**Source:** nic  
-**Published:** undated  
-**Topics:** aging_in_place, assisted_living, housing  
+**Source:** federal-register  
+**Published:** 11/12/26  
+**Topics:** housing  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.nic.org/blog/senior-housing-strongly-outperformed-other-property-types-in-third-quarter/
+**URL:** https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status
 
-- For readers: Whether staying in your own home stays realistic, and what would have to change.
-- For the trade: How home-based demand reshapes the case for congregate settings.
+- For readers: What it means for an older renter or owner weighing whether to stay put or move.
+- For the trade: Occupancy, development pipeline and pricing pressure for operators.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+## First surfaced this week
+
+### 1. Medicare Program; CY 2027 Inpatient Hospital Deductible and Hospital and Extended Care Services Coinsurance Amounts
+
+**Score:** 82/100  
+**Source:** federal-register  
+**Published:** 11/19/26  
+**Topics:** long_term_care, medicare_medicaid  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23603/medicare-program-cy-2027-inpatient-hospital-deductible-and-hospital-and-extended-care-services
+
+- For readers: How to plan for, pay for, or challenge a long-term care decision.
+- For the trade: Reimbursement, census mix and regulatory exposure.
+- Build an original ranking, map or trend analysis from the underlying public data.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 31. New Research Finds Family Caregiving is Creating a Ripple Effect of Cumulative Financial Costs for Millions of Families
+### 2. Medicare and Medicaid Programs; Quarterly Listing of Program Issuances-July Through September 2026
 
-**Score:** 62/100  
-**Source:** national-alliance-caregiving  
-**Published:** undated  
+**Score:** 79/100  
+**Source:** federal-register  
+**Published:** 11/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23540/medicare-and-medicaid-programs-quarterly-listing-of-program-issuances-july-through-september-2026
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 3. About 3 in 10 Adults Have Provided Unpaid Care to a Friend or Family Member in the Past Year, Including Higher Shares of Women and People Ages 50 to 64
+
+**Score:** 77/100  
+**Source:** kff-feed  
+**Published:** 11/19/26  
 **Topics:** caregiving  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.caregiving.org/new-research-finds-family-caregiving-is-creating-a-ripple-effect-of-cumulative-financial-costs-for-millions-of-families/
+**URL:** https://www.kff.org/public-opinion/about-3-in-10-adults-have-provided-unpaid-care-to-a-friend-or-family-member-in-the-past-year-including-higher-shares-of-women-and-people-ages-50-to-64/
 
 - For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
 - For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 32. Record High Industry Sentiment Reported Among 3,700 NIC Fall Conference Attendees
+### 4. Medicare Program; CY 2027 Part A Premiums for the Uninsured Aged and for Certain Disabled Individuals Who Have Exhausted Other Entitlement
 
-**Score:** 62/100  
-**Source:** nic  
-**Published:** undated  
+**Score:** 77/100  
+**Source:** federal-register  
+**Published:** 11/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** light — B2B 1 · B2C 1  
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23604/medicare-program-cy-2027-part-a-premiums-for-the-uninsured-aged-and-for-certain-disabled-individuals
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 5. Medicare Program; Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible Beginning January 1, 2027
+
+**Score:** 77/100  
+**Source:** federal-register  
+**Published:** 11/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** light — B2B 1 · B2C 1  
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23601/medicare-program-medicare-part-b-monthly-actuarial-rates-premium-rates-and-annual-deductible
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 6. Medicare Physician Payments: An Overview of Changes for 2027 and Broader Reform Efforts Under Discussion
+
+**Score:** 77/100  
+**Source:** kff-feed  
+**Published:** 11/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.kff.org/medicare/medicare-physician-payments-an-overview-of-changes-for-2027-and-broader-reform-efforts-under-discussion/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 7. What the Recent Elections and an Evolving Federal Policy Landscape Could Mean for Medicaid Expansion Efforts in 2027
+
+**Score:** 75/100  
+**Source:** kff-feed  
+**Published:** 11/13/26  
+**Topics:** medicare_medicaid  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.kff.org/medicaid/what-the-recent-elections-and-an-evolving-federal-policy-landscape-could-mean-for-medicaid-expansion-efforts-in-2027/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 8. Estimating the Impact of Drought on California’s Housing Needs
+
+**Score:** 75/100  
+**Source:** rand-research  
+**Published:** 11/16/26  
 **Topics:** housing  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.nic.org/blog/record-high-industry-sentiment-reported-among-3700-nic-fall-conference-attendees/
+**URL:** https://www.rand.org/pubs/external_publications/EP71564.html
 
 - For readers: What it means for an older renter or owner weighing whether to stay put or move.
 - For the trade: Occupancy, development pipeline and pricing pressure for operators.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 33. Changing with the Customer: Takeaways from the Record-Setting 2026 NIC Fall Conference
+### 9. Comparison of End-of-Life Care Processes and Outcomes for Patients Treated by Allopathic Versus Osteopathic Physicians
 
-**Score:** 62/100  
-**Source:** nic  
-**Published:** undated  
+**Score:** 75/100  
+**Source:** rand-research  
+**Published:** 11/16/26  
+**Topics:** medicare_medicaid, palliative_hospice  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.rand.org/pubs/external_publications/EP71543.html
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 10. Addressing Vehicular Homelessness
+
+**Score:** 75/100  
+**Source:** rand-research  
+**Published:** 11/16/26  
 **Topics:** housing  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.nic.org/blog/changing-with-the-customer-takeaways-from-the-record-setting-2026-nic-fall-conference/
+**URL:** https://www.rand.org/pubs/research_reports/RRA4731-1.html
 
 - For readers: What it means for an older renter or owner weighing whether to stay put or move.
 - For the trade: Occupancy, development pipeline and pricing pressure for operators.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 34. Looking Beyond Today’s Construction Pipeline
+### 11. Experiences of Unpaid Caregivers in the U.S.
 
-**Score:** 62/100  
-**Source:** nic  
-**Published:** undated  
-**Topics:** housing  
+**Score:** 75/100  
+**Source:** kff-feed  
+**Published:** 11/19/26  
+**Topics:** caregiving  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.nic.org/blog/looking-beyond-todays-construction-pipeline/
+**URL:** https://www.kff.org/public-opinion/experiences-of-unpaid-caregivers-in-the-u-s/
 
-- For readers: What it means for an older renter or owner weighing whether to stay put or move.
-- For the trade: Occupancy, development pipeline and pricing pressure for operators.
+- For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
+- For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 35. From System of Record to System of Action: PointClickCare on AI, Care Coordination and Senior Housing
+### 12. Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)
 
-**Score:** 62/100  
-**Source:** nic  
-**Published:** undated  
-**Topics:** housing  
+**Score:** 75/100  
+**Source:** federal-register  
+**Published:** 11/19/26  
+**Topics:** medicare_medicaid  
+**Coverage:** light — B2B 1 · B2C 0  
+**URL:** https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 13. Medicaid’s Home Care Support for Family Caregivers in 2026
+
+**Score:** 74/100  
+**Source:** kff-feed  
+**Published:** 11/20/26  
+**Topics:** caregiving, long_term_care, medicare_medicaid  
+**Coverage:** light — B2B 2 · B2C 0  
+**URL:** https://www.kff.org/medicaid/medicaids-home-care-support-for-family-caregivers-in-2026/
+
+- For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
+- For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 14. Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Hospices
+
+**Score:** 73/100  
+**Source:** federal-register  
+**Published:** 11/16/26  
+**Topics:** medicare_medicaid  
+**Coverage:** light — B2B 1 · B2C 0  
+**URL:** https://www.federalregister.gov/documents/2026/11/16/2026-23242/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 15. A Post-Discharge Remote Monitoring System to Enhance Adverse Event Surveillance in Patients with Multiple Chronic Conditions
+
+**Score:** 73/100  
+**Source:** rand-research  
+**Published:** 11/16/26  
+**Topics:** age_tech  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.nic.org/podcast/nic-chats/from-system-of-record-to-system-of-action-pointclickcare-on-ai-care-coordination-and-senior-housing/
+**URL:** https://www.rand.org/pubs/external_publications/EP71559.html
 
-- For readers: What it means for an older renter or owner weighing whether to stay put or move.
-- For the trade: Occupancy, development pipeline and pricing pressure for operators.
+- For readers: Whether the device or service is worth it, and what it does not do.
+- For the trade: Procurement case, integration cost and what to demand from vendors.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 36. Effect of Electronic Behavioral Nudges on Low-Value Preoperative Testing
+### 16. Payment Rates for Medicaid Home Care in 2026
+
+**Score:** 72/100  
+**Source:** kff-feed  
+**Published:** 11/20/26  
+**Topics:** medicare_medicaid, workforce  
+**Coverage:** light — B2B 2 · B2C 0  
+**URL:** https://www.kff.org/medicaid/payment-rates-for-medicaid-home-care-in-2026/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 17. How Well Do Individuals Recognize Family Risks to Retirement Security?
+
+**Score:** 71/100  
+**Source:** center-retirement-research  
+**Published:** 11/17/26  
+**Topics:** financial_security  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://crr.bc.edu/how-well-do-individuals-recognize-family-risks-to-retirement-security/
+
+- For readers: What it means for your retirement income and what to do before it bites.
+- For the trade: Resident affordability and what it does to rate increases and length of stay.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 18. Older Immigrants and Medicare Updates
+
+**Score:** 71/100  
+**Source:** justice-in-aging  
+**Published:** 11/18/26  
+**Topics:** medicare_medicaid  
+**Coverage:** light — B2B 0 · B2C 1  
+**URL:** https://justiceinaging.org/older-immigrants-and-medicare-updates/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 19. From DC: HUD Rule Alert, 2027 Medicare Premiums, Caregiving Costs, and more!
+
+**Score:** 71/100  
+**Source:** justice-in-aging  
+**Published:** 11/20/26  
+**Topics:** caregiving, housing, medicare_medicaid  
+**Coverage:** saturated — B2B 2 · B2C 2  
+**URL:** https://justiceinaging.org/from-dc-11202026/
+
+- For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
+- For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 20. Medicare, Medicaid, and Children's Health Insurance Programs: Announcement of the Extension and Modification of the Nationwide Temporary Moratorium on Enrollment of Home Health Agencies (HHAs)
+
+**Score:** 68/100  
+**Source:** federal-register  
+**Published:** 11/16/26  
+**Topics:** medicare_medicaid  
+**Coverage:** saturated — B2B 3 · B2C 0  
+**URL:** https://www.federalregister.gov/documents/2026/11/16/2026-23241/medicare-medicaid-and-childrens-health-insurance-programs-announcement-of-the-extension-and
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 21. Out-of-Pocket Costs for Insulin Among People with Medicare Decreased by Half Between 2020 and 2024
+
+**Score:** 68/100  
+**Source:** kff-feed  
+**Published:** 11/20/26  
+**Topics:** medicare_medicaid  
+**Coverage:** saturated — B2B 2 · B2C 2  
+**URL:** https://www.kff.org/medicare/out-of-pocket-costs-for-insulin-among-people-with-medicare-decreased-by-half-between-2020-and-2024/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 22. Medical Frailty and Medicaid Work Requirements: Challenges for People with Mental Health Conditions
+
+**Score:** 66/100  
+**Source:** kff-feed  
+**Published:** 11/17/26  
+**Topics:** depression_mental_health, medicare_medicaid, sarcopenia_frailty  
+**Coverage:** saturated — B2B 3 · B2C 0  
+**URL:** https://www.kff.org/medicaid/medical-frailty-and-medicaid-work-requirements-challenges-for-people-with-mental-health-conditions/
+
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- First appearance in this pipeline — no prior run surfaced it.
+
+### 23. HHS Announces $2.25 Million for Phase 1 Winners of the Caregiver AI Prize Challenge: Smarter Tools, Stronger Care
+
+**Score:** 64/100  
+**Source:** acl-news  
+**Published:** undated  
+**Topics:** caregiving  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://acl.gov/news-and-events/announcements/hhs-announces-225-million-phase-1-winners-caregiver-ai-prize
+
+- For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.
+- For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 24. Beyond Screening—Building a Maternal Mental Health Care System
 
 **Score:** 61/100  
 **Source:** rand-research  
-**Published:** 11/09/26  
-**Topics:** vision_loss  
+**Published:** 11/16/26  
+**Topics:** depression_mental_health  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.rand.org/pubs/external_publications/EP71445.html
+**URL:** https://www.rand.org/pubs/external_publications/EP71503.html
 
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 37. Beyond Occupancy: What Should Revenue Leaders Be Asking Now?
+### 25. Relationships of State Alcohol Policy Environments With Homicides and Suicides
 
-**Score:** 60/100  
-**Source:** nic  
-**Published:** undated  
-**Topics:** assisted_living  
+**Score:** 61/100  
+**Source:** rand-research  
+**Published:** 11/18/26  
+**Topics:** depression_mental_health  
 **Coverage:** gap — B2B 0 · B2C 0  
-**URL:** https://www.nic.org/blog/beyond-occupancy-what-should-revenue-leaders-be-asking-now/
+**URL:** https://www.rand.org/pubs/external_publications/EP71566.html
 
-- For readers: What a family touring communities should ask about, and what the numbers say.
-- For the trade: Operating margin, census and what the disclosure means competitively.
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 38. Resetting the Senior Living Sales and Marketing Stage: The Impact of AI
+### 26. The Role of Community Help in Mitigating the Behavioral Health Impacts of Disasters
 
-**Score:** 59/100  
-**Source:** nic  
-**Published:** undated  
-**Topics:** assisted_living, housing  
-**Coverage:** light — B2B 2 · B2C 0  
-**URL:** https://www.nic.org/blog/resetting-the-senior-living-sales-and-marketing-stage-the-impact-of-ai/
+**Score:** 61/100  
+**Source:** rand-research  
+**Published:** 11/20/26  
+**Topics:** depression_mental_health  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.rand.org/pubs/external_publications/EP71568.html
 
-- For readers: What a family touring communities should ask about, and what the numbers say.
-- For the trade: Operating margin, census and what the disclosure means competitively.
 - First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
 
-### 39. Second-Year Rural Health Fund Awards Per Rural Resident Continue to Vary Widely
+### 27. How Much Do Older Workers Value Retiree Health Insurance?
+
+**Score:** 58/100  
+**Source:** center-retirement-research  
+**Published:** 10/06/26  
+**Topics:** ageism_work  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://crr.bc.edu/how-much-do-older-workers-value-retiree-health-insurance-2/
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 28. Petition for Rulemaking of Alden Graham
+
+**Score:** 53/100  
+**Source:** federal-register  
+**Published:** 11/20/26  
+**Topics:** unclassified  
+**Coverage:** unmonitored — B2B 0 · B2C 0  
+**URL:** https://www.federalregister.gov/documents/2026/11/20/2026-23705/petition-for-rulemaking-of-alden-graham
+
+- Build an original ranking, map or trend analysis from the underlying public data.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
+
+### 29. HHS Awards More Than $3 Million to Strengthen Nutrition Services for Older Adults
+
+**Score:** 51/100  
+**Source:** acl-news  
+**Published:** undated  
+**Topics:** nutrition  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://acl.gov/news-and-events/announcements/hhs-awards-more-3-million-strengthen-nutrition-services-older-adults
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 30. Research Finds Family Caregivers Experience 40% More Days of Poor Mental Health Than Other U.S. Adults
+
+**Score:** 51/100  
+**Source:** national-alliance-caregiving  
+**Published:** undated  
+**Topics:** depression_mental_health  
+**Coverage:** gap — B2B 0 · B2C 0  
+**URL:** https://www.caregiving.org/research-finds-family-caregivers-experience-40-more-days-of-poor-mental-health-than-other-u-s-adults/
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared.
+
+### 31. How Does Medical Inflation Compare to Inflation in the Rest of the Economy?
 
 **Score:** 51/100  
 **Source:** kff-feed  
-**Published:** 11/13/26  
+**Published:** 11/18/26  
 **Topics:** unclassified  
 **Coverage:** unmonitored — B2B 0 · B2C 0  
-**URL:** https://www.kff.org/medicaid/second-year-rural-health-fund-awards-per-rural-resident-continue-to-vary-widely/
+**URL:** https://www.kff.org/health-costs/how-does-medical-inflation-compare-to-inflation-in-the-rest-of-the-economy/
 
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
 
-### 40. HHS Invests $9.7 Million to Prevent Elder Abuse and Exploitation
+### 32. Making New Jersey More Affordable for Older Adults and People with Disabilities: Raise NJ FamilyCare’s asset limits to $40,000
 
-**Score:** 49/100  
-**Source:** acl-news  
-**Published:** undated  
-**Topics:** elder_abuse  
+**Score:** 51/100  
+**Source:** justice-in-aging  
+**Published:** 11/20/26  
+**Topics:** unclassified  
 **Coverage:** unmonitored — B2B 0 · B2C 0  
-**URL:** https://acl.gov/news-and-events/announcements/hhs-invests-97-million-prevent-elder-abuse-and-exploitation
+**URL:** https://justiceinaging.org/making-new-jersey-more-affordable-for-older-adults/
 
-- For readers: The warning signs and who to call.
-- For the trade: Reporting duties, screening practice and survey risk.
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
+
+### 33. The Advancing Global Health Annual Program Statement (AGH/APS) Mechanism: Supplementing the America First MOUs
+
+**Score:** 48/100  
+**Source:** kff-feed  
+**Published:** 11/13/26  
+**Topics:** unclassified  
+**Coverage:** unmonitored — B2B 0 · B2C 0  
+**URL:** https://www.kff.org/global-health-policy/the-advancing-global-health-annual-program-statement-agh-aps-mechanism-supplementing-the-america-first-mous/
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
+
+### 34. Measles Elimination Status: What It Is and How the U.S. Could Lose It
+
+**Score:** 48/100  
+**Source:** kff-feed  
+**Published:** 11/13/26  
+**Topics:** unclassified  
+**Coverage:** unmonitored — B2B 0 · B2C 0  
+**URL:** https://www.kff.org/other-health/measles-elimination-status-what-it-is-and-how-the-u-s-could-lose-it/
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
+
+### 35. New Videos Answering Vaccine Questions, Plus a Message from Dr. Mike
+
+**Score:** 48/100  
+**Source:** alliance-aging-research  
+**Published:** 11/13/26  
+**Topics:** unclassified  
+**Coverage:** unmonitored — B2B 0 · B2C 0  
+**URL:** https://www.agingresearch.org/blog/new-videos-answering-vaccine-questions-plus-a-message-from-dr-mike/
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
+
+### 36. 120 Aging and Disability Organizations Urge Governor-Elect Becerra to Eliminate the Medi-Cal Asset Limit
+
+**Score:** 48/100  
+**Source:** justice-in-aging  
+**Published:** 11/17/26  
+**Topics:** unclassified  
+**Coverage:** unmonitored — B2B 0 · B2C 0  
+**URL:** https://justiceinaging.org/120-aging-and-disability-organizations-urge-governor-elect-becerra-to-eliminate-the-medi-cal-asset-limit/
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
+
+### 37. 120 Aging and Disability Organizations Letter to Governor-Elect Becerra
+
+**Score:** 48/100  
+**Source:** justice-in-aging  
+**Published:** 11/17/26  
+**Topics:** unclassified  
+**Coverage:** unmonitored — B2B 0 · B2C 0  
+**URL:** https://justiceinaging.org/120-aging-and-disability-organizations-letter-to-governor-elect-becerra/
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
+
+### 38. Justice in Aging Letter to Governor-Elect Becerra
+
+**Score:** 48/100  
+**Source:** justice-in-aging  
+**Published:** 11/17/26  
+**Topics:** unclassified  
+**Coverage:** unmonitored — B2B 0 · B2C 0  
+**URL:** https://justiceinaging.org/justice-in-aging-letter-to-governor-elect-becerra/
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
+
+### 39. Abortion in the United States Dashboard
+
+**Score:** 48/100  
+**Source:** kff-feed  
+**Published:** 11/16/26  
+**Topics:** unclassified  
+**Coverage:** unmonitored — B2B 0 · B2C 0  
+**URL:** https://www.kff.org/womens-health-policy/abortion-in-the-u-s-dashboard/
+
+- First appearance in this pipeline — no prior run surfaced it.
+- Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
+
+### 40. Key Global Health Positions and Officials in the U.S. Government
+
+**Score:** 48/100  
+**Source:** kff-feed  
+**Published:** 11/17/26  
+**Topics:** unclassified  
+**Coverage:** unmonitored — B2B 0 · B2C 0  
+**URL:** https://www.kff.org/global-health-policy/key-u-s-government-agency-positions-and-officials-in-global-health-policy-related-areas/
+
 - First appearance in this pipeline — no prior run surfaced it.
 - Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made.
