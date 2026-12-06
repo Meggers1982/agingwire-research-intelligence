@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T18:47:32.717222+00:00",
-  "evidence_count": 157,
-  "new_evidence_count": 3,
-  "coverage_count": 2202,
-  "monitored_publisher_count": 104,
+  "generated_at": "2026-12-06T18:44:12.143534+00:00",
+  "evidence_count": 155,
+  "new_evidence_count": 0,
+  "coverage_count": 2185,
+  "monitored_publisher_count": 105,
   "registry_publisher_count": 132,
   "monitored_topics": [
     "age_tech",
@@ -48,9 +48,9 @@
   ],
   "topic_coverage_counts": {
     "age_tech": 12,
-    "ageism_work": 1,
+    "ageism_work": 2,
     "aging_in_place": 19,
-    "assisted_living": 111,
+    "assisted_living": 112,
     "cardiovascular_disease": 4,
     "caregiving": 24,
     "chronic_pain": 1,
@@ -58,20 +58,20 @@
     "dementia": 55,
     "depression_mental_health": 19,
     "elder_abuse": 1,
-    "falls": 12,
-    "financial_security": 11,
+    "falls": 11,
+    "financial_security": 12,
     "food_security": 1,
     "fraud_scams": 7,
-    "hearing_loss": 13,
-    "housing": 83,
+    "hearing_loss": 16,
+    "housing": 82,
     "loneliness_social_connection": 6,
     "long_term_care": 49,
-    "medicare_medicaid": 80,
-    "nutrition": 13,
+    "medicare_medicaid": 67,
+    "nutrition": 14,
     "oral_health": 1,
     "palliative_hospice": 16,
     "senior_living_quality": 4,
-    "sleep": 10,
+    "sleep": 13,
     "transportation": 4,
     "workforce": 22
   },
@@ -80,7 +80,7 @@
       "source": "federal-register",
       "method": "federal_register",
       "status": "ok",
-      "items": 25
+      "items": 23
     },
     {
       "source": "bls-api",
@@ -640,11 +640,11 @@
     {
       "publisher": "Route Fifty",
       "audience": "b2b",
-      "status": "ok",
+      "status": "empty",
       "feed": "https://www.route-fifty.com/sitemap-news.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 2
+      "items": 0
     },
     {
       "publisher": "Governing",
@@ -722,7 +722,7 @@
       "feed": "https://www.modernhealthcare.com/sitemap-news.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 10
+      "items": 1
     },
     {
       "publisher": "HealthLeaders",
@@ -1197,10 +1197,11 @@
     {
       "publisher": "First for Women",
       "audience": "b2c",
-      "status": "error",
+      "status": "empty",
       "feed": "https://firstforwomen.com/sitemap.xml",
       "kind": "sitemap",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "discovered": true,
+      "items": 0
     },
     {
       "publisher": "MarketWatch Retirement",
@@ -1227,7 +1228,7 @@
       "feed": "https://www.prevention.com/sitemap_google_news.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 7
+      "items": 2
     },
     {
       "publisher": "Senior Planet",
@@ -1236,7 +1237,7 @@
       "feed": "https://seniorplanet.org/sitemap_index.xml",
       "kind": "sitemap",
       "discovered": true,
-      "items": 29
+      "items": 28
     },
     {
       "publisher": "U.S. News Retirement",
@@ -1343,58 +1344,6 @@
     }
   ],
   "evidence": [
-    {
-      "source_id": "federal-register",
-      "title": "Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval",
-      "source_type": "regulatory_filing",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "topics": [
-        "housing"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "population": null,
-      "methodology": "Federal Register API; Notice from Housing and Urban Development Department",
-      "evidence_grade": "A",
-      "summary": "This notice advises of the cause and effect of terminations of Direct Endorsement (DE) approval taken by HUD's Federal Housing Administration (FHA) against HUD-approved mortgagees through the FHA Credit Watch Termination Initiative. This notice includes a list of mortgagees that have had their DE Approval terminated.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 77,
-      "score_components": {
-        "priority": 5,
-        "novelty": 5,
-        "timeliness": 4,
-        "source_quality": 5,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What it means for an older renter or owner weighing whether to stay put or move.",
-        "For the trade: Occupancy, development pipeline and pricing pressure for operators.",
-        "Build an original ranking, map or trend analysis from the underlying public data.",
-        "First appearance in this pipeline — no prior run surfaced it.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "document_number": "2026-24720",
-        "document_type": "Notice",
-        "agencies": [
-          "Housing and Urban Development Department"
-        ],
-        "coverage_state": "gap",
-        "first_seen": "2026-12-05T18:47:32.717222+00:00",
-        "runs_seen": 1,
-        "is_new": true
-      }
-    },
     {
       "source_id": "bls-api",
       "title": "BLS: Home health care services employment, November 2026 — 1,906.80 thousands of jobs (+4.2% year over year)",
@@ -1526,53 +1475,8 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
-      }
-    },
-    {
-      "source_id": "center-retirement-research",
-      "title": "Housing Costs Aren’t Just a Gen Z Problem – Their Parents Also Pay a Price When Young Adults Buy Homes",
-      "url": "https://crr.bc.edu/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes/",
-      "source_type": "web_release",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "topics": [
-        "housing"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": null,
-      "key_findings": [],
-      "localizable": false,
-      "score": 73,
-      "score_components": {
-        "priority": 5,
-        "novelty": 5,
-        "timeliness": 5,
-        "source_quality": 2,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What it means for an older renter or owner weighing whether to stay put or move.",
-        "For the trade: Occupancy, development pipeline and pricing pressure for operators.",
-        "First appearance in this pipeline — no prior run surfaced it.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "listing_page": "https://crr.bc.edu/publications/",
-        "coverage_state": "gap",
-        "first_seen": "2026-12-05T18:47:32.717222+00:00",
-        "runs_seen": 1,
-        "is_new": true
       }
     },
     {
@@ -1705,7 +1609,64 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "cms-provider-data",
+      "title": "CMS refreshed dataset: Medical Equipment Suppliers",
+      "url": "https://data.cms.gov/provider-data/dataset/ct36-nrcq",
+      "source_type": "government_api",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [
+        "US states",
+        "US counties"
+      ],
+      "population": "Medicare-certified providers",
+      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
+      "evidence_grade": "A",
+      "summary": "A list of Suppliers that indicates the supplies carried at that location and the supplier's Medicare participation status.",
+      "key_findings": [],
+      "localizable": true,
+      "score": 72,
+      "score_components": {
+        "priority": 5,
+        "novelty": 0,
+        "timeliness": 5,
+        "source_quality": 5,
+        "coverage_gap": 3,
+        "localization": 5,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 5
+      },
+      "b2b_coverage_count": 1,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers.",
+        "Localize the finding by state, metro or county and identify geographic outliers.",
+        "Build an original ranking, map or trend analysis from the underlying public data."
+      ],
+      "raw_metadata": {
+        "record_type": "dataset",
+        "dataset_id": "ct36-nrcq",
+        "modified": "2026-12-06",
+        "next_update": null,
+        "themes": [
+          {
+            "identifier": "e12cc197-5a3f-5a4a-a9f9-3b326f938bc4",
+            "data": "Supplier directory"
+          }
+        ],
+        "coverage_state": "light",
+        "first_seen": "2026-09-03T20:29:38.474573+00:00",
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -1839,152 +1800,58 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "Pauses in Federal Medicaid Funding for California: A Timeline of Events",
-      "url": "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-california-a-timeline-of-events/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-12-03T14:09:16+00:00",
-      "topics": [
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Between May and October 2026, the Centers for Medicare and Medicaid Services paused a cumulative $3.4 billion in federal Medicaid funding for California, $2.8 billion of which was spent on home care services provided through the state’s In-Home Supportive Services program. This policy watch provides a timeline of events related to the three federal payment deferral notices issued by CMS to California in FY 2026.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 71,
-      "score_components": {
-        "priority": 5,
-        "novelty": 3,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 3
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "gap",
-        "first_seen": "2026-12-04T07:10:18.452917+00:00",
         "runs_seen": 3,
         "is_new": false
       }
     },
     {
-      "source_id": "kff-feed",
-      "title": "Pauses in Federal Medicaid Funding for Minnesota: A Timeline of Events",
-      "url": "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-minnesota-a-timeline-of-events/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-12-03T14:00:15+00:00",
+      "source_id": "federal-register",
+      "title": "Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval",
+      "source_type": "regulatory_filing",
+      "published_at": "2026-12-07T00:00:00+00:00",
       "topics": [
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Between February and July 2026, the Centers for Medicare and Medicaid Services paused a cumulative $549.7 million in federal Medicaid funding for Minnesota, $519.2 million of which has been contested by the state. This policy watch provides a timeline of events related to federal payment deferral and disallowance notices issued by CMS to Minnesota in 2026.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 71,
-      "score_components": {
-        "priority": 5,
-        "novelty": 3,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 3
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "gap",
-        "first_seen": "2026-12-04T07:10:18.452917+00:00",
-        "runs_seen": 3,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "cms-provider-data",
-      "title": "CMS refreshed dataset: Medical Equipment Suppliers",
-      "url": "https://data.cms.gov/provider-data/dataset/ct36-nrcq",
-      "source_type": "government_api",
-      "published_at": "2026-11-29T00:00:00+00:00",
-      "topics": [
-        "medicare_medicaid"
+        "housing"
       ],
       "geographies": [
-        "US states",
-        "US counties"
+        "United States"
       ],
-      "population": "Medicare-certified providers",
-      "methodology": "CMS Provider Data Catalog metastore; dataset refresh dates",
+      "population": null,
+      "methodology": "Federal Register API; Notice from Housing and Urban Development Department",
       "evidence_grade": "A",
-      "summary": "A list of Suppliers that indicates the supplies carried at that location and the supplier's Medicare participation status.",
+      "summary": "This notice advises of the cause and effect of terminations of Direct Endorsement (DE) approval taken by HUD's Federal Housing Administration (FHA) against HUD-approved mortgagees through the FHA Credit Watch Termination Initiative. This notice includes a list of mortgagees that have had their DE Approval terminated.",
       "key_findings": [],
-      "localizable": true,
-      "score": 69,
+      "localizable": false,
+      "score": 71,
       "score_components": {
         "priority": 5,
-        "novelty": 0,
+        "novelty": 3,
         "timeliness": 4,
         "source_quality": 5,
-        "coverage_gap": 3,
-        "localization": 5,
+        "coverage_gap": 5,
+        "localization": 1,
         "demand": 3,
         "consumer_utility": 3,
         "b2b_relevance": 3,
-        "visualization": 5
+        "visualization": 1
       },
-      "b2b_coverage_count": 1,
+      "b2b_coverage_count": 0,
       "b2c_coverage_count": 0,
       "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
-        "Localize the finding by state, metro or county and identify geographic outliers.",
-        "Build an original ranking, map or trend analysis from the underlying public data."
+        "For readers: What it means for an older renter or owner weighing whether to stay put or move.",
+        "For the trade: Occupancy, development pipeline and pricing pressure for operators.",
+        "Build an original ranking, map or trend analysis from the underlying public data.",
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
       ],
       "raw_metadata": {
-        "record_type": "dataset",
-        "dataset_id": "ct36-nrcq",
-        "modified": "2026-11-29",
-        "next_update": null,
-        "themes": [
-          {
-            "identifier": "e12cc197-5a3f-5a4a-a9f9-3b326f938bc4",
-            "data": "Supplier directory"
-          }
+        "document_number": "2026-24720",
+        "document_type": "Notice",
+        "agencies": [
+          "Housing and Urban Development Department"
         ],
-        "coverage_state": "light",
-        "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "coverage_state": "gap",
+        "first_seen": "2026-12-05T18:47:32.717222+00:00",
+        "runs_seen": 2,
         "is_new": false
       }
     },
@@ -2028,7 +1895,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -2072,7 +1939,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -2206,7 +2073,7 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -2264,63 +2131,18 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
     {
-      "source_id": "justice-in-aging",
-      "title": "From DC: New Long-Term Care Resource, Medicaid Work Requirements, and More",
-      "url": "https://justiceinaging.org/from-dc-12042026/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-12-04T20:53:31+00:00",
-      "topics": [
-        "long_term_care",
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "From DC is Justice in Aging's weekly roundup of national news and resources about issues impacting older adults. To receive From DC in your inbox as soon as its published, sign up for our mailing list. New Resource for Advocates to Inform Long-Term Care Policy Earlier this fall, members of the Senate Finance Committee, led [&#8230;] The post From DC: New Long-Term Care Resource, Medicaid Work Requirements, and More appeared first on Justice in Aging .",
-      "key_findings": [],
-      "localizable": false,
-      "score": 67,
-      "score_components": {
-        "priority": 5,
-        "novelty": 5,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 1,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 4,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 5,
-      "b2c_coverage_count": 3,
-      "story_angles": [
-        "For readers: How to plan for, pay for, or challenge a long-term care decision.",
-        "For the trade: Reimbursement, census mix and regulatory exposure.",
-        "First appearance in this pipeline — no prior run surfaced it."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://justiceinaging.org/feed/",
-        "coverage_state": "saturated",
-        "first_seen": "2026-12-05T18:47:32.717222+00:00",
-        "runs_seen": 1,
-        "is_new": true
-      }
-    },
-    {
       "source_id": "center-retirement-research",
-      "title": "Don’t Leave Health Insurance on Autopilot: With Medicare or an ACA Plan, It Might Pay to Switch",
-      "url": "https://crr.bc.edu/dont-leave-health-insurance-on-autopilot-with-medicare-or-an-aca-plan-it-might-pay-to-switch/",
+      "title": "Housing Costs Aren’t Just a Gen Z Problem – Their Parents Also Pay a Price When Young Adults Buy Homes",
+      "url": "https://crr.bc.edu/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes/",
       "source_type": "web_release",
-      "published_at": "2026-12-03T00:00:00+00:00",
+      "published_at": "2026-12-04T00:00:00+00:00",
       "topics": [
-        "medicare_medicaid"
+        "housing"
       ],
       "geographies": [],
       "population": null,
@@ -2345,15 +2167,15 @@
       "b2b_coverage_count": 0,
       "b2c_coverage_count": 0,
       "story_angles": [
-        "For readers: What a beneficiary should check about their own coverage, and by when.",
-        "For the trade: Payment, eligibility and compliance exposure for providers.",
+        "For readers: What it means for an older renter or owner weighing whether to stay put or move.",
+        "For the trade: Occupancy, development pipeline and pricing pressure for operators.",
         "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
       ],
       "raw_metadata": {
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "gap",
-        "first_seen": "2026-12-04T07:10:18.452917+00:00",
-        "runs_seen": 3,
+        "first_seen": "2026-12-05T18:47:32.717222+00:00",
+        "runs_seen": 2,
         "is_new": false
       }
     },
@@ -2393,7 +2215,7 @@
         "b2b_relevance": 5,
         "visualization": 5
       },
-      "b2b_coverage_count": 2,
+      "b2b_coverage_count": 3,
       "b2c_coverage_count": 1,
       "story_angles": [
         "For readers: What a family touring communities should ask about, and what the numbers say.",
@@ -2487,7 +2309,7 @@
         ],
         "coverage_state": "saturated",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -2546,7 +2368,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -2604,7 +2426,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-12-02T07:59:36.211067+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -2662,7 +2484,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-12-02T07:59:36.211067+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -2720,7 +2542,7 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -2788,7 +2610,7 @@
         "data_file": "outputs/data/acs-2023-state-profile.json",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -2847,7 +2669,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 34,
+        "runs_seen": 35,
         "is_new": false
       }
     },
@@ -2906,7 +2728,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 34,
+        "runs_seen": 35,
         "is_new": false
       }
     },
@@ -2963,7 +2785,7 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -3021,7 +2843,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 72,
+        "runs_seen": 73,
         "is_new": false
       }
     },
@@ -3154,7 +2976,95 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Pauses in Federal Medicaid Funding for California: A Timeline of Events",
+      "url": "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-california-a-timeline-of-events/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-12-03T14:09:16+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Between May and October 2026, the Centers for Medicare and Medicaid Services paused a cumulative $3.4 billion in federal Medicaid funding for California, $2.8 billion of which was spent on home care services provided through the state’s In-Home Supportive Services program. This policy watch provides a timeline of events related to the three federal payment deferral notices issued by CMS to California in FY 2026.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 64,
+      "score_components": {
+        "priority": 5,
+        "novelty": 1,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 5,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 3
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers.",
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "gap",
+        "first_seen": "2026-12-04T07:10:18.452917+00:00",
+        "runs_seen": 4,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Pauses in Federal Medicaid Funding for Minnesota: A Timeline of Events",
+      "url": "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-minnesota-a-timeline-of-events/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-12-03T14:00:15+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Between February and July 2026, the Centers for Medicare and Medicaid Services paused a cumulative $549.7 million in federal Medicaid funding for Minnesota, $519.2 million of which has been contested by the state. This policy watch provides a timeline of events related to federal payment deferral and disallowance notices issued by CMS to Minnesota in 2026.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 64,
+      "score_components": {
+        "priority": 5,
+        "novelty": 1,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 5,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 3
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers.",
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "gap",
+        "first_seen": "2026-12-04T07:10:18.452917+00:00",
+        "runs_seen": 4,
         "is_new": false
       }
     },
@@ -3206,7 +3116,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-25T19:56:51.633144+00:00",
-        "runs_seen": 11,
+        "runs_seen": 12,
         "is_new": false
       }
     },
@@ -3264,7 +3174,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -3322,7 +3232,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -3380,7 +3290,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -3438,7 +3348,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -3496,7 +3406,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -3554,7 +3464,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -3612,7 +3522,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -3670,7 +3580,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 39,
+        "runs_seen": 40,
         "is_new": false
       }
     },
@@ -3728,7 +3638,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 72,
+        "runs_seen": 73,
         "is_new": false
       }
     },
@@ -3861,16 +3771,16 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-10T17:51:20.405712+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
     {
-      "source_id": "kff-feed",
-      "title": "5 Questions and Answers About Medicaid Enrollees Who Use Long-Term Care (LTC)",
-      "url": "https://www.kff.org/medicaid/5-questions-and-answers-about-medicaid-enrollees-who-use-long-term-care-ltc/",
+      "source_id": "justice-in-aging",
+      "title": "From DC: New Long-Term Care Resource, Medicaid Work Requirements, and More",
+      "url": "https://justiceinaging.org/from-dc-12042026/",
       "source_type": "institutional_rss",
-      "published_at": "2026-12-03T14:30:00+00:00",
+      "published_at": "2026-12-04T20:53:31+00:00",
       "topics": [
         "long_term_care",
         "medicare_medicaid"
@@ -3879,7 +3789,7 @@
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "Medicaid factors that could put pressure on states to restrict spending and access to long-term care (LTC) include tightening fiscal conditions for state budgets, major reductions in federal Medicaid spending from the 2025 reconciliation law, and new federal efforts to address fraud, waste, and abuse in Medicaid, with much of the attention focused on home care services. Within this context, this issue brief analyzes Medicaid claims data to answer key questions about Medicaid enrollees who use LTC.",
+      "summary": "From DC is Justice in Aging's weekly roundup of national news and resources about issues impacting older adults. To receive From DC in your inbox as soon as its published, sign up for our mailing list. New Resource for Advocates to Inform Long-Term Care Policy Earlier this fall, members of the Senate Finance Committee, led [&#8230;] The post From DC: New Long-Term Care Resource, Medicaid Work Requirements, and More appeared first on Justice in Aging .",
       "key_findings": [],
       "localizable": false,
       "score": 61,
@@ -3896,16 +3806,16 @@
         "visualization": 1
       },
       "b2b_coverage_count": 5,
-      "b2c_coverage_count": 2,
+      "b2c_coverage_count": 3,
       "story_angles": [
         "For readers: How to plan for, pay for, or challenge a long-term care decision.",
         "For the trade: Reimbursement, census mix and regulatory exposure."
       ],
       "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
+        "feed_url": "https://justiceinaging.org/feed/",
         "coverage_state": "saturated",
-        "first_seen": "2026-12-04T07:10:18.452917+00:00",
-        "runs_seen": 3,
+        "first_seen": "2026-12-05T18:47:32.717222+00:00",
+        "runs_seen": 2,
         "is_new": false
       }
     },
@@ -3956,7 +3866,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-28T18:15:33.756285+00:00",
-        "runs_seen": 8,
+        "runs_seen": 9,
         "is_new": false
       }
     },
@@ -4007,7 +3917,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-25T19:56:51.633144+00:00",
-        "runs_seen": 11,
+        "runs_seen": 12,
         "is_new": false
       }
     },
@@ -4059,7 +3969,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-25T19:56:51.633144+00:00",
-        "runs_seen": 11,
+        "runs_seen": 12,
         "is_new": false
       }
     },
@@ -4111,7 +4021,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 17,
+        "runs_seen": 18,
         "is_new": false
       }
     },
@@ -4154,7 +4064,51 @@
         "feed_url": "https://justiceinaging.org/feed/",
         "coverage_state": "saturated",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "center-retirement-research",
+      "title": "Don’t Leave Health Insurance on Autopilot: With Medicare or an ACA Plan, It Might Pay to Switch",
+      "url": "https://crr.bc.edu/dont-leave-health-insurance-on-autopilot-with-medicare-or-an-aca-plan-it-might-pay-to-switch/",
+      "source_type": "web_release",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "topics": [
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": null,
+      "key_findings": [],
+      "localizable": false,
+      "score": 60,
+      "score_components": {
+        "priority": 5,
+        "novelty": 1,
+        "timeliness": 5,
+        "source_quality": 2,
+        "coverage_gap": 5,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 3,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "For readers: What a beneficiary should check about their own coverage, and by when.",
+        "For the trade: Payment, eligibility and compliance exposure for providers.",
+        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
+      ],
+      "raw_metadata": {
+        "listing_page": "https://crr.bc.edu/publications/",
+        "coverage_state": "gap",
+        "first_seen": "2026-12-04T07:10:18.452917+00:00",
+        "runs_seen": 4,
         "is_new": false
       }
     },
@@ -4198,7 +4152,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-09-29T18:05:10.168906+00:00",
-        "runs_seen": 37,
+        "runs_seen": 38,
         "is_new": false
       }
     },
@@ -4242,7 +4196,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-09-29T18:05:10.168906+00:00",
-        "runs_seen": 37,
+        "runs_seen": 38,
         "is_new": false
       }
     },
@@ -4286,7 +4240,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-09-09T16:38:13.943757+00:00",
-        "runs_seen": 46,
+        "runs_seen": 47,
         "is_new": false
       }
     },
@@ -4338,7 +4292,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 17,
+        "runs_seen": 18,
         "is_new": false
       }
     },
@@ -4390,7 +4344,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-14T16:37:04.155767+00:00",
-        "runs_seen": 22,
+        "runs_seen": 23,
         "is_new": false
       }
     },
@@ -4442,7 +4396,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-14T16:37:04.155767+00:00",
-        "runs_seen": 22,
+        "runs_seen": 23,
         "is_new": false
       }
     },
@@ -4493,7 +4447,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -4545,7 +4499,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-10T17:51:20.405712+00:00",
-        "runs_seen": 26,
+        "runs_seen": 27,
         "is_new": false
       }
     },
@@ -4597,7 +4551,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-08T16:40:36.146461+00:00",
-        "runs_seen": 28,
+        "runs_seen": 29,
         "is_new": false
       }
     },
@@ -4649,58 +4603,7 @@
         ],
         "coverage_state": "gap",
         "first_seen": "2026-11-08T16:40:36.146461+00:00",
-        "runs_seen": 28,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "federal-register",
-      "title": "Tribal Intergovernmental Advisory Committee Request for Member Nominations; Extension of Comment Period",
-      "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22554/tribal-intergovernmental-advisory-committee-request-for-member-nominations-extension-of-comment",
-      "source_type": "regulatory_filing",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "topics": [
-        "housing"
-      ],
-      "geographies": [
-        "United States"
-      ],
-      "population": null,
-      "methodology": "Federal Register API; Notice from Housing and Urban Development Department",
-      "evidence_grade": "A",
-      "summary": "On September 1, 2026, the Department of Housing and Urban Development (HUD) published in the Federal Register a document titled \"Tribal Intergovernmental Advisory Committee Request for Member Nominations\". This request seeks to reopen the comment period by 30 days to allow for more nominations.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 59,
-      "score_components": {
-        "priority": 5,
-        "novelty": 0,
-        "timeliness": 3,
-        "source_quality": 5,
-        "coverage_gap": 5,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 3,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "For readers: What it means for an older renter or owner weighing whether to stay put or move.",
-        "For the trade: Occupancy, development pipeline and pricing pressure for operators.",
-        "Build an original ranking, map or trend analysis from the underlying public data.",
-        "Coverage gap: monitored B2B/B2C publishers cover this beat but no close title-level match appeared."
-      ],
-      "raw_metadata": {
-        "document_number": "2026-22554",
-        "document_type": "Notice",
-        "agencies": [
-          "Housing and Urban Development Department"
-        ],
-        "coverage_state": "gap",
-        "first_seen": "2026-11-05T18:01:52.316935+00:00",
-        "runs_seen": 31,
+        "runs_seen": 29,
         "is_new": false
       }
     },
@@ -4744,7 +4647,7 @@
         "feed_url": "https://justiceinaging.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-12-03T12:39:54.689909+00:00",
-        "runs_seen": 4,
+        "runs_seen": 5,
         "is_new": false
       }
     },
@@ -4796,7 +4699,7 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 17,
+        "runs_seen": 18,
         "is_new": false
       }
     },
@@ -4840,7 +4743,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 37,
+        "runs_seen": 38,
         "is_new": false
       }
     },
@@ -4891,7 +4794,7 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 17,
+        "runs_seen": 18,
         "is_new": false
       }
     },
@@ -4935,7 +4838,7 @@
         "listing_page": "https://www.kff.org/content-type/issue-brief/",
         "coverage_state": "gap",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -4979,7 +4882,7 @@
         "listing_page": "https://www.kff.org/content-type/issue-brief/",
         "coverage_state": "gap",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
+        "runs_seen": 3,
         "is_new": false
       }
     },
@@ -5022,7 +4925,51 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "light",
         "first_seen": "2026-09-29T18:05:10.168906+00:00",
-        "runs_seen": 34,
+        "runs_seen": 35,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "5 Questions and Answers About Medicaid Enrollees Who Use Long-Term Care (LTC)",
+      "url": "https://www.kff.org/medicaid/5-questions-and-answers-about-medicaid-enrollees-who-use-long-term-care-ltc/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-12-03T14:30:00+00:00",
+      "topics": [
+        "long_term_care",
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Medicaid factors that could put pressure on states to restrict spending and access to long-term care (LTC) include tightening fiscal conditions for state budgets, major reductions in federal Medicaid spending from the 2025 reconciliation law, and new federal efforts to address fraud, waste, and abuse in Medicaid, with much of the attention focused on home care services. Within this context, this issue brief analyzes Medicaid claims data to answer key questions about Medicaid enrollees who use LTC.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 55,
+      "score_components": {
+        "priority": 5,
+        "novelty": 1,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 1,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 4,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 5,
+      "b2c_coverage_count": 2,
+      "story_angles": [
+        "For readers: How to plan for, pay for, or challenge a long-term care decision.",
+        "For the trade: Reimbursement, census mix and regulatory exposure."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "saturated",
+        "first_seen": "2026-12-04T07:10:18.452917+00:00",
+        "runs_seen": 4,
         "is_new": false
       }
     },
@@ -5066,7 +5013,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-11-24T20:40:25.828586+00:00",
-        "runs_seen": 12,
+        "runs_seen": 13,
         "is_new": false
       }
     },
@@ -5117,7 +5064,7 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 17,
+        "runs_seen": 18,
         "is_new": false
       }
     },
@@ -5169,7 +5116,7 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-11-08T16:40:36.146461+00:00",
-        "runs_seen": 28,
+        "runs_seen": 29,
         "is_new": false
       }
     },
@@ -5220,7 +5167,7 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-11-08T16:40:36.146461+00:00",
-        "runs_seen": 28,
+        "runs_seen": 29,
         "is_new": false
       }
     },
@@ -5271,7 +5218,7 @@
         ],
         "coverage_state": "light",
         "first_seen": "2026-11-06T17:29:18.070679+00:00",
-        "runs_seen": 30,
+        "runs_seen": 31,
         "is_new": false
       }
     },
@@ -5315,52 +5262,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "saturated",
         "first_seen": "2026-12-02T07:59:36.211067+00:00",
-        "runs_seen": 5,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "justice-in-aging",
-      "title": "From DC: HUD Rule Alert, 2027 Medicare Premiums, Caregiving Costs, and more!",
-      "url": "https://justiceinaging.org/from-dc-11202026/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-20T21:02:00+00:00",
-      "topics": [
-        "caregiving",
-        "housing",
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "From DC is Justice in Aging's weekly roundup of national news and resources about issues impacting older adults. To receive From DC in your inbox as soon as its published, sign up for our mailing list. Take Action to Block HUD’s Mixed-Status Rule The Department of Housing and Urban Development (HUD) released a final rule [&#8230;] The post From DC: HUD Rule Alert, 2027 Medicare Premiums, Caregiving Costs, and more! appeared first on Justice in Aging .",
-      "key_findings": [],
-      "localizable": false,
-      "score": 53,
-      "score_components": {
-        "priority": 5,
-        "novelty": 0,
-        "timeliness": 4,
-        "source_quality": 3,
-        "coverage_gap": 1,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 5,
-        "b2b_relevance": 5,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 1,
-      "b2c_coverage_count": 2,
-      "story_angles": [
-        "For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.",
-        "For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://justiceinaging.org/feed/",
-        "coverage_state": "saturated",
-        "first_seen": "2026-11-21T17:31:06.908535+00:00",
-        "runs_seen": 15,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -5403,7 +5305,7 @@
         "feed_url": "https://justiceinaging.org/feed/",
         "coverage_state": "saturated",
         "first_seen": "2026-12-02T07:59:36.211067+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -5436,7 +5338,7 @@
         "b2b_relevance": 3,
         "visualization": 1
       },
-      "b2b_coverage_count": 3,
+      "b2b_coverage_count": 2,
       "b2c_coverage_count": 1,
       "story_angles": [
         "For readers: What a beneficiary should check about their own coverage, and by when.",
@@ -5446,7 +5348,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "saturated",
         "first_seen": "2026-12-02T07:59:36.211067+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -5489,7 +5391,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "saturated",
         "first_seen": "2026-12-02T07:59:36.211067+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -5545,7 +5447,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 44,
+        "runs_seen": 45,
         "is_new": false
       }
     },
@@ -5601,7 +5503,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 45,
+        "runs_seen": 46,
         "is_new": false
       }
     },
@@ -5657,7 +5559,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 34,
+        "runs_seen": 35,
         "is_new": false
       }
     },
@@ -5713,7 +5615,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 34,
+        "runs_seen": 35,
         "is_new": false
       }
     },
@@ -5769,7 +5671,7 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 34,
+        "runs_seen": 35,
         "is_new": false
       }
     },
@@ -5825,47 +5727,52 @@
         ],
         "coverage_state": "reference",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 34,
+        "runs_seen": 35,
         "is_new": false
       }
     },
     {
-      "source_id": "rand-research",
-      "title": "Disruptions in Support Networks of People Living With Dementia",
-      "url": "https://www.rand.org/pubs/external_publications/EP71553.html",
+      "source_id": "justice-in-aging",
+      "title": "From DC: HUD Rule Alert, 2027 Medicare Premiums, Caregiving Costs, and more!",
+      "url": "https://justiceinaging.org/from-dc-11202026/",
       "source_type": "institutional_rss",
-      "published_at": "2026-12-03T08:45:00+00:00",
+      "published_at": "2026-11-20T21:02:00+00:00",
       "topics": [
-        "dementia"
+        "caregiving",
+        "housing",
+        "medicare_medicaid"
       ],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "This study assessed whether family and friends supporting adults with dementia were more likely than supporters of adults with other chronic conditions to stop helping during the COVID-19 pandemic.",
+      "summary": "From DC is Justice in Aging's weekly roundup of national news and resources about issues impacting older adults. To receive From DC in your inbox as soon as its published, sign up for our mailing list. Take Action to Block HUD’s Mixed-Status Rule The Department of Housing and Urban Development (HUD) released a final rule [&#8230;] The post From DC: HUD Rule Alert, 2027 Medicare Premiums, Caregiving Costs, and more! appeared first on Justice in Aging .",
       "key_findings": [],
       "localizable": false,
       "score": 51,
       "score_components": {
-        "priority": 2,
-        "novelty": 3,
-        "timeliness": 5,
+        "priority": 5,
+        "novelty": 0,
+        "timeliness": 3,
         "source_quality": 3,
-        "coverage_gap": 3,
+        "coverage_gap": 1,
         "localization": 1,
         "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
+        "consumer_utility": 5,
+        "b2b_relevance": 5,
         "visualization": 1
       },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 1,
-      "story_angles": [],
+      "b2b_coverage_count": 1,
+      "b2c_coverage_count": 2,
+      "story_angles": [
+        "For readers: What it changes for a family managing care at home — what to ask for, what it costs, what you are entitled to.",
+        "For the trade: Referral volume, family expectations and where unpaid care shifts demand onto providers."
+      ],
       "raw_metadata": {
-        "feed_url": "https://www.rand.org/pubs/new.xml",
-        "coverage_state": "light",
-        "first_seen": "2026-12-04T07:10:18.452917+00:00",
-        "runs_seen": 3,
+        "feed_url": "https://justiceinaging.org/feed/",
+        "coverage_state": "saturated",
+        "first_seen": "2026-11-21T17:31:06.908535+00:00",
+        "runs_seen": 16,
         "is_new": false
       }
     },
@@ -5909,7 +5816,7 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "gap",
         "first_seen": "2026-11-17T19:11:51.516999+00:00",
-        "runs_seen": 19,
+        "runs_seen": 20,
         "is_new": false
       }
     },
@@ -5953,7 +5860,7 @@
         "listing_page": "https://www.ebri.org/media",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -5999,7 +5906,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -6044,7 +5951,7 @@
         "listing_page": "https://www.ebri.org/media",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -6088,51 +5995,7 @@
         "listing_page": "https://acl.gov/news",
         "coverage_state": "gap",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 17,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-issue-briefs",
-      "title": "5 Questions and Answers About Medicaid Enrollees Who Use Long-Term Care (LTC)",
-      "url": "https://www.kff.org/medicaid/5-questions-and-answers-about-medicaid-enrollees-who-use-long-term-care-ltc/",
-      "source_type": "web_release",
-      "published_at": null,
-      "topics": [
-        "long_term_care",
-        "medicare_medicaid"
-      ],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Dec 3, 2026 Issue Brief Medicaid factors that could put pressure on states to restrict spending and access to long-term care (LTC) include tightening fiscal conditions for state budgets, major reductions in federal Medicaid spending from the 2025 reconciliation law, and new federal efforts to address fraud, waste, and abuse in Medicaid, with much of the attention focused on home care services. Wit",
-      "key_findings": [],
-      "localizable": false,
-      "score": 48,
-      "score_components": {
-        "priority": 5,
-        "novelty": 3,
-        "timeliness": 0,
-        "source_quality": 2,
-        "coverage_gap": 1,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 3,
-        "b2b_relevance": 4,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 5,
-      "b2c_coverage_count": 2,
-      "story_angles": [
-        "For readers: How to plan for, pay for, or challenge a long-term care decision.",
-        "For the trade: Reimbursement, census mix and regulatory exposure."
-      ],
-      "raw_metadata": {
-        "listing_page": "https://www.kff.org/content-type/issue-brief/",
-        "coverage_state": "saturated",
-        "first_seen": "2026-12-04T07:10:18.452917+00:00",
-        "runs_seen": 3,
+        "runs_seen": 18,
         "is_new": false
       }
     },
@@ -6177,7 +6040,7 @@
         "listing_page": "https://www.caregiving.org/",
         "coverage_state": "gap",
         "first_seen": "2026-09-16T16:56:14.102324+00:00",
-        "runs_seen": 72,
+        "runs_seen": 73,
         "is_new": false
       }
     },
@@ -6221,7 +6084,7 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "light",
         "first_seen": "2026-10-26T01:38:56.952479+00:00",
-        "runs_seen": 42,
+        "runs_seen": 43,
         "is_new": false
       }
     },
@@ -6265,7 +6128,7 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -6309,7 +6172,7 @@
         "listing_page": "https://www.kff.org/content-type/issue-brief/",
         "coverage_state": "gap",
         "first_seen": "2026-11-25T19:56:51.633144+00:00",
-        "runs_seen": 11,
+        "runs_seen": 12,
         "is_new": false
       }
     },
@@ -6353,7 +6216,7 @@
         "listing_page": "https://www.caregiving.org/",
         "coverage_state": "gap",
         "first_seen": "2026-11-09T20:43:17.846301+00:00",
-        "runs_seen": 27,
+        "runs_seen": 28,
         "is_new": false
       }
     },
@@ -6397,7 +6260,7 @@
         "listing_page": "https://www.caregiving.org/",
         "coverage_state": "gap",
         "first_seen": "2026-10-08T17:25:29.418360+00:00",
-        "runs_seen": 51,
+        "runs_seen": 52,
         "is_new": false
       }
     },
@@ -6441,7 +6304,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -6485,7 +6348,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -6529,7 +6392,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -6573,7 +6436,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -6617,7 +6480,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -6661,7 +6524,47 @@
         "listing_page": "https://www.ebri.org/media",
         "coverage_state": "light",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "rand-research",
+      "title": "Disruptions in Support Networks of People Living With Dementia",
+      "url": "https://www.rand.org/pubs/external_publications/EP71553.html",
+      "source_type": "institutional_rss",
+      "published_at": "2026-12-03T08:45:00+00:00",
+      "topics": [
+        "dementia"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "This study assessed whether family and friends supporting adults with dementia were more likely than supporters of adults with other chronic conditions to stop helping during the COVID-19 pandemic.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 44,
+      "score_components": {
+        "priority": 2,
+        "novelty": 1,
+        "timeliness": 5,
+        "source_quality": 3,
+        "coverage_gap": 3,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 1,
+      "story_angles": [],
+      "raw_metadata": {
+        "feed_url": "https://www.rand.org/pubs/new.xml",
+        "coverage_state": "light",
+        "first_seen": "2026-12-04T07:10:18.452917+00:00",
+        "runs_seen": 4,
         "is_new": false
       }
     },
@@ -6704,7 +6607,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "saturated",
         "first_seen": "2026-10-16T14:51:25.999997+00:00",
-        "runs_seen": 41,
+        "runs_seen": 42,
         "is_new": false
       }
     },
@@ -6748,7 +6651,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "gap",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -6790,7 +6693,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "gap",
         "first_seen": "2026-11-23T22:02:44.940281+00:00",
-        "runs_seen": 13,
+        "runs_seen": 14,
         "is_new": false
       }
     },
@@ -6834,7 +6737,7 @@
         "listing_page": "https://www.phinational.org/policy-research/",
         "coverage_state": "light",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -6878,7 +6781,7 @@
         "listing_page": "https://www.nic.org/insider/",
         "coverage_state": "light",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 25,
+        "runs_seen": 26,
         "is_new": false
       }
     },
@@ -6918,46 +6821,6 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-12-04T19:02:40.102977+00:00",
-        "runs_seen": 2,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "Examining Short-Term Limited-Duration Health Plans in 2026",
-      "url": "https://www.kff.org/patient-consumer-protections/examining-short-term-limited-duration-health-plans-in-2026/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-12-03T13:21:00+00:00",
-      "topics": [],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "This analysis examines the availability, premiums, cost-sharing, coverage, and limitations for short-term health plans, which are often marketed as less expensive than ACA Marketplace plans but provide less comprehensive coverage and can deny or restrict coverage for people with pre-existing conditions.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 42,
-      "score_components": {
-        "priority": 0,
-        "novelty": 3,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-12-04T07:10:18.452917+00:00",
         "runs_seen": 3,
         "is_new": false
       }
@@ -7001,7 +6864,51 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "saturated",
         "first_seen": "2026-10-26T01:38:56.952479+00:00",
-        "runs_seen": 42,
+        "runs_seen": 43,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-issue-briefs",
+      "title": "5 Questions and Answers About Medicaid Enrollees Who Use Long-Term Care (LTC)",
+      "url": "https://www.kff.org/medicaid/5-questions-and-answers-about-medicaid-enrollees-who-use-long-term-care-ltc/",
+      "source_type": "web_release",
+      "published_at": null,
+      "topics": [
+        "long_term_care",
+        "medicare_medicaid"
+      ],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Dec 3, 2026 Issue Brief Medicaid factors that could put pressure on states to restrict spending and access to long-term care (LTC) include tightening fiscal conditions for state budgets, major reductions in federal Medicaid spending from the 2025 reconciliation law, and new federal efforts to address fraud, waste, and abuse in Medicaid, with much of the attention focused on home care services. Wit",
+      "key_findings": [],
+      "localizable": false,
+      "score": 42,
+      "score_components": {
+        "priority": 5,
+        "novelty": 1,
+        "timeliness": 0,
+        "source_quality": 2,
+        "coverage_gap": 1,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 3,
+        "b2b_relevance": 4,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 5,
+      "b2c_coverage_count": 2,
+      "story_angles": [
+        "For readers: How to plan for, pay for, or challenge a long-term care decision.",
+        "For the trade: Reimbursement, census mix and regulatory exposure."
+      ],
+      "raw_metadata": {
+        "listing_page": "https://www.kff.org/content-type/issue-brief/",
+        "coverage_state": "saturated",
+        "first_seen": "2026-12-04T07:10:18.452917+00:00",
+        "runs_seen": 4,
         "is_new": false
       }
     },
@@ -7045,7 +6952,7 @@
         "listing_page": "https://www.kff.org/content-type/issue-brief/",
         "coverage_state": "saturated",
         "first_seen": "2026-12-02T07:59:36.211067+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -7078,7 +6985,7 @@
         "b2b_relevance": 3,
         "visualization": 1
       },
-      "b2b_coverage_count": 3,
+      "b2b_coverage_count": 2,
       "b2c_coverage_count": 1,
       "story_angles": [
         "For readers: What a beneficiary should check about their own coverage, and by when.",
@@ -7088,7 +6995,7 @@
         "listing_page": "https://www.kff.org/content-type/issue-brief/",
         "coverage_state": "saturated",
         "first_seen": "2026-12-02T07:59:36.211067+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -7131,7 +7038,7 @@
         "listing_page": "https://www.kff.org/content-type/issue-brief/",
         "coverage_state": "saturated",
         "first_seen": "2026-12-02T07:59:36.211067+00:00",
-        "runs_seen": 5,
+        "runs_seen": 6,
         "is_new": false
       }
     },
@@ -7174,47 +7081,7 @@
         "listing_page": "https://www.phinational.org/policy-research/",
         "coverage_state": "light",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "Donor Government Funding for Global Family Planning Fell 43% in 2025, Mostly Due to Declines in U.S. Funding",
-      "url": "https://www.kff.org/global-health-policy/donor-government-funding-for-global-family-planning-fell-43-in-2025-mostly-due-to-declines-in-u-s-funding/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-12-02T13:00:00+00:00",
-      "topics": [],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "A new KFF report finds that donor government funding for family planning in low- and middle-income countries fell to $775 million in 2025, a 43% drop from 2024 ($1.36 billion) and a decline of almost $600 million. This was the largest drop and lowest funding level since tracking began in 2012.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 38,
-      "score_components": {
-        "priority": 0,
-        "novelty": 1,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 3
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-12-03T12:39:54.689909+00:00",
-        "runs_seen": 4,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -7262,7 +7129,7 @@
         ],
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-28T18:15:33.756285+00:00",
-        "runs_seen": 8,
+        "runs_seen": 9,
         "is_new": false
       }
     },
@@ -7310,7 +7177,7 @@
         ],
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-28T18:15:33.756285+00:00",
-        "runs_seen": 8,
+        "runs_seen": 9,
         "is_new": false
       }
     },
@@ -7360,22 +7227,22 @@
         ],
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-28T18:15:33.756285+00:00",
-        "runs_seen": 8,
+        "runs_seen": 9,
         "is_new": false
       }
     },
     {
       "source_id": "kff-feed",
-      "title": "Proposed Executive Action to Restore Health Coverage for Immigrants in California",
-      "url": "https://www.kff.org/immigrant-health/proposed-executive-action-to-restore-health-coverage-for-immigrants-in-california/",
+      "title": "Examining Short-Term Limited-Duration Health Plans in 2026",
+      "url": "https://www.kff.org/patient-consumer-protections/examining-short-term-limited-duration-health-plans-in-2026/",
       "source_type": "institutional_rss",
-      "published_at": "2026-12-02T15:38:51+00:00",
+      "published_at": "2026-12-03T13:21:00+00:00",
       "topics": [],
       "geographies": [],
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "This issue brief provides an overview of recent changes to immigrants’ health coverage in California and summarizes Governor-elect Becerra’s proposals related to health care and coverage for immigrants.",
+      "summary": "This analysis examines the availability, premiums, cost-sharing, coverage, and limitations for short-term health plans, which are often marketed as less expensive than ACA Marketplace plans but provide less comprehensive coverage and can deny or restrict coverage for people with pre-existing conditions.",
       "key_findings": [],
       "localizable": false,
       "score": 36,
@@ -7399,15 +7266,15 @@
       "raw_metadata": {
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "unmonitored",
-        "first_seen": "2026-12-03T12:39:54.689909+00:00",
+        "first_seen": "2026-12-04T07:10:18.452917+00:00",
         "runs_seen": 4,
         "is_new": false
       }
     },
     {
       "source_id": "kff-feed",
-      "title": "Donor Government Funding for Family Planning in 2025",
-      "url": "https://www.kff.org/global-health-policy/donor-government-funding-for-family-planning-in-2025/",
+      "title": "Donor Government Funding for Global Family Planning Fell 43% in 2025, Mostly Due to Declines in U.S. Funding",
+      "url": "https://www.kff.org/global-health-policy/donor-government-funding-for-global-family-planning-fell-43-in-2025-mostly-due-to-declines-in-u-s-funding/",
       "source_type": "institutional_rss",
       "published_at": "2026-12-02T13:00:00+00:00",
       "topics": [],
@@ -7415,21 +7282,21 @@
       "population": null,
       "methodology": null,
       "evidence_grade": null,
-      "summary": "This report provides an analysis of donor government funding to address family planning in low- and middle-income countries in 2025.",
+      "summary": "A new KFF report finds that donor government funding for family planning in low- and middle-income countries fell to $775 million in 2025, a 43% drop from 2024 ($1.36 billion) and a decline of almost $600 million. This was the largest drop and lowest funding level since tracking began in 2012.",
       "key_findings": [],
       "localizable": false,
       "score": 36,
       "score_components": {
         "priority": 0,
         "novelty": 1,
-        "timeliness": 5,
+        "timeliness": 4,
         "source_quality": 3,
         "coverage_gap": 2,
         "localization": 1,
         "demand": 3,
         "consumer_utility": 1,
         "b2b_relevance": 1,
-        "visualization": 1
+        "visualization": 3
       },
       "b2b_coverage_count": 0,
       "b2c_coverage_count": 0,
@@ -7440,47 +7307,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-12-03T12:39:54.689909+00:00",
-        "runs_seen": 4,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "cfpb-newsroom",
-      "title": "CFPB Expands Financial Education Resources to Support Families’ Use of Trump Accounts",
-      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-expands-financial-education-resources-to-support-families-use-of-trump-accounts/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "topics": [],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Today the CFPB announced the release of five new family activities designed to help parents and caregivers talk with children about saving, investing, and planning for the future through tax-advantaged Trump Accounts.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 36,
-      "score_components": {
-        "priority": 0,
-        "novelty": 1,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-12-03T12:39:54.689909+00:00",
-        "runs_seen": 4,
+        "runs_seen": 5,
         "is_new": false
       }
     },
@@ -7523,7 +7350,7 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "saturated",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -7566,7 +7393,7 @@
         "listing_page": "https://www.phinational.org/policy-research/",
         "coverage_state": "saturated",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -7609,7 +7436,7 @@
         "listing_page": "https://www.phinational.org/policy-research/",
         "coverage_state": "saturated",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -7649,7 +7476,127 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "light",
         "first_seen": "2026-09-28T19:41:34.214143+00:00",
-        "runs_seen": 58,
+        "runs_seen": 59,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Proposed Executive Action to Restore Health Coverage for Immigrants in California",
+      "url": "https://www.kff.org/immigrant-health/proposed-executive-action-to-restore-health-coverage-for-immigrants-in-california/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-12-02T15:38:51+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "This issue brief provides an overview of recent changes to immigrants’ health coverage in California and summarizes Governor-elect Becerra’s proposals related to health care and coverage for immigrants.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 34,
+      "score_components": {
+        "priority": 0,
+        "novelty": 1,
+        "timeliness": 4,
+        "source_quality": 3,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-12-03T12:39:54.689909+00:00",
+        "runs_seen": 5,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Donor Government Funding for Family Planning in 2025",
+      "url": "https://www.kff.org/global-health-policy/donor-government-funding-for-family-planning-in-2025/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "This report provides an analysis of donor government funding to address family planning in low- and middle-income countries in 2025.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 34,
+      "score_components": {
+        "priority": 0,
+        "novelty": 1,
+        "timeliness": 4,
+        "source_quality": 3,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-12-03T12:39:54.689909+00:00",
+        "runs_seen": 5,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "cfpb-newsroom",
+      "title": "CFPB Expands Financial Education Resources to Support Families’ Use of Trump Accounts",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-expands-financial-education-resources-to-support-families-use-of-trump-accounts/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Today the CFPB announced the release of five new family activities designed to help parents and caregivers talk with children about saving, investing, and planning for the future through tax-advantaged Trump Accounts.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 34,
+      "score_components": {
+        "priority": 0,
+        "novelty": 1,
+        "timeliness": 4,
+        "source_quality": 3,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-12-03T12:39:54.689909+00:00",
+        "runs_seen": 5,
         "is_new": false
       }
     },
@@ -7689,7 +7636,7 @@
         "feed_url": "https://www.kff.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-30T23:24:13.494122+00:00",
-        "runs_seen": 6,
+        "runs_seen": 7,
         "is_new": false
       }
     },
@@ -7731,47 +7678,7 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-17T19:11:51.516999+00:00",
-        "runs_seen": 19,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "kff-feed",
-      "title": "Global COVID-19 Tracker",
-      "url": "https://www.kff.org/covid-19/global-covid-19-tracker/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-12-01T20:07:31+00:00",
-      "topics": [],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "This tracker provides data on global COVID-19 cases and deaths by country, region, and income-level. Additionally, the tracker reports current closure, economic, and health system policy responses to the COVID-19 pandemic globally. This tracker will be updated as new data are available.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 33,
-      "score_components": {
-        "priority": 0,
-        "novelty": 0,
-        "timeliness": 5,
-        "source_quality": 3,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://www.kff.org/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 58,
+        "runs_seen": 20,
         "is_new": false
       }
     },
@@ -7811,47 +7718,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-26T19:37:39.672725+00:00",
-        "runs_seen": 10,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "justice-in-aging",
-      "title": "Making New Jersey More Affordable for Older Adults and People with Disabilities: Raise NJ FamilyCare’s asset limits to $40,000",
-      "url": "https://justiceinaging.org/making-new-jersey-more-affordable-for-older-adults/",
-      "source_type": "institutional_rss",
-      "published_at": "2026-11-20T21:04:25+00:00",
-      "topics": [],
-      "geographies": [],
-      "population": null,
-      "methodology": null,
-      "evidence_grade": null,
-      "summary": "Raising NJ FamilyCare’s asset limits would advance the Sherrill administration’s affordability agenda by helping older adults and people with disabilities afford essential care while preserving modest savings. The change also offers opportunities to use state dollars more efficiently by reducing administrative burdens which will soon be further complicated by implementation of H.R. 1, connecting residents [&#8230;] The post Making New Jersey More Affordable for Older Adults and People with Disabilities: Raise NJ FamilyCare’s asset limits to $40,000 appeared first on Justice in Aging .",
-      "key_findings": [],
-      "localizable": false,
-      "score": 33,
-      "score_components": {
-        "priority": 0,
-        "novelty": 0,
-        "timeliness": 4,
-        "source_quality": 3,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 3
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "feed_url": "https://justiceinaging.org/feed/",
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-11-21T17:31:06.908535+00:00",
-        "runs_seen": 15,
+        "runs_seen": 11,
         "is_new": false
       }
     },
@@ -7898,54 +7765,7 @@
         ],
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-20T18:40:56.304360+00:00",
-        "runs_seen": 16,
-        "is_new": false
-      }
-    },
-    {
-      "source_id": "federal-register",
-      "title": "Petition for Rulemaking of New Hope Now",
-      "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22581/petition-for-rulemaking-of-new-hope-now",
-      "source_type": "regulatory_filing",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "topics": [],
-      "geographies": [
-        "United States"
-      ],
-      "population": null,
-      "methodology": "Federal Register API; Proposed Rule from Federal Trade Commission",
-      "evidence_grade": "A",
-      "summary": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from New Hope Now and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
-      "key_findings": [],
-      "localizable": false,
-      "score": 33,
-      "score_components": {
-        "priority": 0,
-        "novelty": 0,
-        "timeliness": 3,
-        "source_quality": 5,
-        "coverage_gap": 2,
-        "localization": 1,
-        "demand": 3,
-        "consumer_utility": 1,
-        "b2b_relevance": 1,
-        "visualization": 1
-      },
-      "b2b_coverage_count": 0,
-      "b2c_coverage_count": 0,
-      "story_angles": [
-        "Build an original ranking, map or trend analysis from the underlying public data.",
-        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
-      ],
-      "raw_metadata": {
-        "document_number": "2026-22581",
-        "document_type": "Proposed Rule",
-        "agencies": [
-          "Federal Trade Commission"
-        ],
-        "coverage_state": "unmonitored",
-        "first_seen": "2026-11-05T18:01:52.316935+00:00",
-        "runs_seen": 31,
+        "runs_seen": 17,
         "is_new": false
       }
     },
@@ -7989,7 +7809,7 @@
         "listing_page": "https://acl.gov/news",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8033,7 +7853,47 @@
         "listing_page": "https://acl.gov/news",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "kff-feed",
+      "title": "Global COVID-19 Tracker",
+      "url": "https://www.kff.org/covid-19/global-covid-19-tracker/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-12-01T20:07:31+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "This tracker provides data on global COVID-19 cases and deaths by country, region, and income-level. Additionally, the tracker reports current closure, economic, and health system policy responses to the COVID-19 pandemic globally. This tracker will be updated as new data are available.",
+      "key_findings": [],
+      "localizable": false,
+      "score": 31,
+      "score_components": {
+        "priority": 0,
+        "novelty": 0,
+        "timeliness": 4,
+        "source_quality": 3,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 1
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://www.kff.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-09-03T20:29:38.474573+00:00",
+        "runs_seen": 59,
         "is_new": false
       }
     },
@@ -8073,7 +7933,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-26T19:37:39.672725+00:00",
-        "runs_seen": 10,
+        "runs_seen": 11,
         "is_new": false
       }
     },
@@ -8113,7 +7973,47 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-24T20:40:25.828586+00:00",
-        "runs_seen": 12,
+        "runs_seen": 13,
+        "is_new": false
+      }
+    },
+    {
+      "source_id": "justice-in-aging",
+      "title": "Making New Jersey More Affordable for Older Adults and People with Disabilities: Raise NJ FamilyCare’s asset limits to $40,000",
+      "url": "https://justiceinaging.org/making-new-jersey-more-affordable-for-older-adults/",
+      "source_type": "institutional_rss",
+      "published_at": "2026-11-20T21:04:25+00:00",
+      "topics": [],
+      "geographies": [],
+      "population": null,
+      "methodology": null,
+      "evidence_grade": null,
+      "summary": "Raising NJ FamilyCare’s asset limits would advance the Sherrill administration’s affordability agenda by helping older adults and people with disabilities afford essential care while preserving modest savings. The change also offers opportunities to use state dollars more efficiently by reducing administrative burdens which will soon be further complicated by implementation of H.R. 1, connecting residents [&#8230;] The post Making New Jersey More Affordable for Older Adults and People with Disabilities: Raise NJ FamilyCare’s asset limits to $40,000 appeared first on Justice in Aging .",
+      "key_findings": [],
+      "localizable": false,
+      "score": 31,
+      "score_components": {
+        "priority": 0,
+        "novelty": 0,
+        "timeliness": 3,
+        "source_quality": 3,
+        "coverage_gap": 2,
+        "localization": 1,
+        "demand": 3,
+        "consumer_utility": 1,
+        "b2b_relevance": 1,
+        "visualization": 3
+      },
+      "b2b_coverage_count": 0,
+      "b2c_coverage_count": 0,
+      "story_angles": [
+        "Coverage unknown: no working publisher feed in the registry covers this topic, so no gap claim can be made."
+      ],
+      "raw_metadata": {
+        "feed_url": "https://justiceinaging.org/feed/",
+        "coverage_state": "unmonitored",
+        "first_seen": "2026-11-21T17:31:06.908535+00:00",
+        "runs_seen": 16,
         "is_new": false
       }
     },
@@ -8153,7 +8053,7 @@
         "listing_page": "https://www.caregiving.org/",
         "coverage_state": "light",
         "first_seen": "2026-11-17T19:11:51.516999+00:00",
-        "runs_seen": 19,
+        "runs_seen": 20,
         "is_new": false
       }
     },
@@ -8195,7 +8095,7 @@
         "listing_page": "https://crr.bc.edu/publications/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8235,7 +8135,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-19T18:59:38.535814+00:00",
-        "runs_seen": 17,
+        "runs_seen": 18,
         "is_new": false
       }
     },
@@ -8275,7 +8175,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-11T17:54:13.043532+00:00",
-        "runs_seen": 24,
+        "runs_seen": 25,
         "is_new": false
       }
     },
@@ -8315,7 +8215,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-11-03T17:51:25.776010+00:00",
-        "runs_seen": 31,
+        "runs_seen": 32,
         "is_new": false
       }
     },
@@ -8355,7 +8255,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-10-27T15:53:40.162673+00:00",
-        "runs_seen": 38,
+        "runs_seen": 39,
         "is_new": false
       }
     },
@@ -8395,7 +8295,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-10-27T15:53:40.162673+00:00",
-        "runs_seen": 38,
+        "runs_seen": 39,
         "is_new": false
       }
     },
@@ -8435,7 +8335,7 @@
         "listing_page": "https://acl.gov/news",
         "coverage_state": "light",
         "first_seen": "2026-10-01T17:02:24.226428+00:00",
-        "runs_seen": 58,
+        "runs_seen": 59,
         "is_new": false
       }
     },
@@ -8475,7 +8375,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-10-14T15:08:04.493367+00:00",
-        "runs_seen": 45,
+        "runs_seen": 46,
         "is_new": false
       }
     },
@@ -8515,7 +8415,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-10-02T16:17:14.035998+00:00",
-        "runs_seen": 57,
+        "runs_seen": 58,
         "is_new": false
       }
     },
@@ -8555,7 +8455,7 @@
         "feed_url": "https://www.agingresearch.org/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-28T19:41:34.214143+00:00",
-        "runs_seen": 58,
+        "runs_seen": 59,
         "is_new": false
       }
     },
@@ -8595,7 +8495,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8635,7 +8535,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8675,7 +8575,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8715,7 +8615,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8755,7 +8655,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8795,7 +8695,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8835,7 +8735,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8875,7 +8775,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8915,7 +8815,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8955,7 +8855,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -8995,7 +8895,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -9035,7 +8935,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -9075,7 +8975,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -9115,7 +9015,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -9155,7 +9055,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -9195,7 +9095,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     },
@@ -9235,7 +9135,7 @@
         "feed_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
         "coverage_state": "unmonitored",
         "first_seen": "2026-09-03T20:29:38.474573+00:00",
-        "runs_seen": 84,
+        "runs_seen": 85,
         "is_new": false
       }
     }
