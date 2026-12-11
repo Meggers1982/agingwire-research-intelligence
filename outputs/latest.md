@@ -1,262 +1,350 @@
 # AgingWire research intelligence digest
 
-Generated: 2026-12-10T00:54:04.932937+00:00
+Generated: 2026-12-11T03:26:23.468664+00:00
 
-Evidence candidates: **149** (7 new since the last run)  
-Media coverage items: **2278** from **105** working publisher feeds
+Evidence candidates: **151** (18 new since the last run)  
+Media coverage items: **2232** from **105** working publisher feeds
 
 ## Bigger picture: feature pitch
 
-**The pattern:** Having coverage and getting care have come apart for the three conditions that dominate later life. KFF's topline from its Survey of Health Access and Caregiving, published 12/08/26, reports that about 1 in 3 people with cancer, cardiovascular disease, or diabetes skipped or delayed care, often due to costs, and that similar shares report insurance denials or delays. The three condition-level spotlights followed on 12/09/26 — diabetes, cancer and cardiovascular disease — each drawing on the same survey. This is one instrument from one source rather than several sources landing on the same finding, and the pitch should be honest about that: the strength is not convergence but that the survey measures cost and denial friction by diagnosis instead of by plan type, and all four releases are unmatched by monitored publishers. Today's caregiving cluster around them does not cohere; the KFF package is the part of it that holds.
-
-**Why it matters:** For roughly a third of people carrying the diagnoses that drive most late-life spending, insurance status no longer predicts whether the appointment happened. The survey puts denials and authorization delays at a share similar to cost-driven skipping, which means a family that has done everything right — enrolled, paid the premium, picked the plan — still faces a one-in-three chance that treatment got pushed. That is the claim the three spotlights let a reporter make condition by condition rather than in the abstract.
-
-**Why pitch this now:** The three spotlights are three days old, and the Federal Register notice of 11/19/26 setting the Medicare Part B monthly premium, actuarial rates and annual deductible takes effect 01/01/27, when deductibles reset and the first bills of the plan year arrive. January is when delayed care either gets scheduled or gets delayed again.
-
-**Angle:** Does being insured still predict getting treated, when one in three people with cancer, heart disease or diabetes went without anyway, and about as many were denied or made to wait by a plan they are paying for? Working title: "Covered, and Still Waiting." For older adults managing a chronic diagnosis and the family members who handle their appointments and appeals.
-
-**Potential headlines:**
-- One in three people with cancer, heart disease or diabetes put off care
-- The denial letter is now about as common as the bill you cannot pay
-- Your deductible resets January 1 and the care you skipped is still waiting
-
-**Potential outlets:**
-- **Next Avenue** — writes survey evidence for the person it describes, and its readers are the adults managing exactly these three diagnoses.
-- **Kiplinger** — the cost-and-deductible half of the story is a Medicare money piece, timed to the 01/01/27 Part B figures.
-- **USA Today** — a national one-in-three figure with chronic-disease framing travels through the Gannett network and localizes against any state's 65+ count.
-- **LeadingAge** — provider and nonprofit members absorb the consequences of delayed treatment and contested authorizations further down the care continuum.
-
-## The pitch
-
-About 1 in 3 adults with cancer, cardiovascular disease or diabetes skipped or delayed care, often because of cost, and similar shares report insurance denials or delays. That is the topline KFF published on 12/08/26 from its Survey of Health Access and Caregiving, followed on 12/09/26 by three condition-specific spotlights. I would like to write about 1,200 words reading the three briefs as one piece of evidence: for the diagnoses that define later life, having coverage and getting treated have come apart. The story would lay out what the survey actually counts, condition by condition, then turn it into what a reader does in January, when the Medicare Part B premium and deductible announced in the Federal Register on 11/19/26 take effect on 01/01/27 and the delayed appointment becomes a new-year decision. It rests entirely on the KFF releases and the Federal Register notice, with no interviews promised. Next Avenue is the fit because your readers are the people in the sample.
+No pitch on this run. Evidence is collected every day; the feature pitch is written Monday, Wednesday and Friday.
 
 ## Story ideas
 
-**One in three people with a serious diagnosis went without care anyway**
-*About 1 in 3 People with Cancer, Cardiovascular Disease, or Diabetes Skipped or Delayed Care, Often Due to Costs; Similar Shares Report Insurance Denials or Delays*  
-- Angle: A plain reading of KFF's 12/08/26 topline from its Survey of Health Access and Caregiving for people living with one of the three conditions and the relatives who book their appointments.
-- Hook: The same survey finds denials and delays from insurers at a share similar to care skipped over cost, which means two different barriers are producing one outcome.
-- For readers: If you put off a scan, a specialist visit or a refill this year, you are in a measured group of about one in three, and the piece shows you what to put in writing when a plan denies or delays an authorization.
-- For the trade: Providers and plans are both named in the same finding, and operators serving chronic-disease populations can read it as a forecast of deferred acuity arriving later and sicker.
-- Why it matters: Knowing the denial rate sits alongside the cost rate tells you that appealing is as plausible a fix as finding the money.
-- Also: Unmatched by monitored publishers; the national one-in-three figure localizes against any state's 65+ population count.
-- Pitch to: Next Avenue, Caring.com
+**Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule**
+- For readers: What it means for your retirement income and what to do before it bites.
+- For the trade: Resident affordability and what it does to rate increases and length of stay.
+- Chart: The underlying file supports an original ranking or trend line.
+- Competitive: Monitored trades cover this beat and have not written it.
+- Pitch to: ThinkAdvisor, Fierce Healthcare, Bankrate Retirement, Forbes Retirement
+- Source: https://www.federalregister.gov/documents/2026/12/10/2026-25135/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting
 
-**What diabetes costs when the insulin, the strips and the visit all bill separately**
-*Spotlight on Diabetes: Health Care Cost and Access Challenges*  
-- Angle: A cost-and-access walkthrough built on KFF's 12/09/26 diabetes spotlight for older adults managing the condition on a fixed income.
-- Hook: The spotlight isolates one diagnosis from the survey, so the cost and insurance experience can be described for diabetes specifically rather than for the insured population generally.
-- For readers: You can compare your own year — the appointments you moved, the supplies you stretched — against what the survey found for people with the same diagnosis, and take that to your plan's appeals process.
-- For the trade: Home care and senior living operators manage diabetes daily; a measured rate of skipped care is a measured rate of avoidable deterioration on their census.
-- Why it matters: Stretching supplies is treated as a private embarrassment until a survey shows how common it is, which changes what you are willing to raise with a clinician.
-- Also: First collected this run; no monitored publisher has matched it.
-- Pitch to: Next Avenue, Caregiving.com
+**BLS: Consumer Price Index, medical care, November 2026 — 594.67 index 1982-84=100 (+1.6% year over year)**
+- Hook: November 2026: 594.67 index 1982-84=100
+- For readers: What it means for your retirement income and what to do before it bites.
+- For the trade: Resident affordability and what it does to rate increases and length of stay.
+- Chart: The underlying file supports an original ranking or trend line.
+- Competitive: Monitored trades cover this beat and have not written it.
+- Pitch to: ThinkAdvisor, Fierce Healthcare, Bankrate Retirement, Forbes Retirement
+- Source: https://data.bls.gov/timeseries/CUUR0000SAM
 
-**The treatment was approved. The authorization was not.**
-*Spotlight on Cancer: Health Care Cost and Access Challenges*  
-- Angle: KFF's 12/09/26 cancer spotlight read as a guide to where in a cancer course the cost and coverage friction actually falls, for patients and the family member handling the paperwork.
-- Hook: Cancer care is the case where a delay of weeks is clinically different from a delay of weeks in anything else, and this brief measures delay as a share.
-- For readers: Keep the dates: when the order was written, when the plan responded, when the appointment finally happened, because that timeline is what an appeal runs on.
-- For the trade: Oncology-adjacent post-acute and hospice providers inherit patients whose treatment started late, which shows up in length of stay and acuity rather than in a payer's numbers.
-- Why it matters: A delay you can document is a delay you can contest; one you only remember is not.
-- Also: Pairs with the 12/08/26 topline for a two-part treatment of the same survey.
-- Pitch to: Caregiving.com, Next Avenue
+**Medicaid Spending Growth of 8.2% Projected for State Fiscal Year 2027 As Budget Pressures Grow and Enrollment Continues to Decline**
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Chart: The figures in the finding are the spine of a simple graphic.
+- Competitive: Monitored trades cover this beat and have not written it.
+- Pitch to: Fierce Healthcare, Modern Healthcare, SeniorLiving.org, Bankrate Retirement
+- Source: https://www.kff.org/medicaid/medicaid-spending-growth-of-8-2-projected-for-state-fiscal-year-2027-as-budget-pressures-grow-and-enrollment-continues-to-decline/
 
-**Heart patients are skipping the follow-up, and the bill is why**
-*Spotlight on Cardiovascular Disease: Health Care Cost and Access Challenges*  
-- Angle: KFF's 12/09/26 cardiovascular spotlight turned into the follow-up-care question for people discharged after a cardiac event and for the spouse managing their medications.
-- Hook: Cardiovascular disease is the condition in this survey most likely to involve a hospital stay, making the cost and denial findings a readmission story as much as an access story.
-- For readers: Ask what each follow-up visit and each new prescription will cost before you leave the hospital, and ask again after 01/01/27 when the deductible resets.
-- For the trade: Skilled nursing and home health operators taking cardiac discharges can use the finding to argue for medication-cost screening at admission.
-- Why it matters: The cheapest moment to catch a cost barrier is before discharge, not after the first missed appointment.
-- Also: Cardiovascular disease was a rising topic this run, up two items.
-- Pitch to: Next Avenue, Caring.com
+**From Broadband Deployment to Household Adoption**
+- For readers: What it means for an older renter or owner weighing whether to stay put or move.
+- For the trade: Occupancy, development pipeline and pricing pressure for operators.
+- Competitive: Monitored trades cover this beat and have not written it.
+- Pitch to: Senior Housing News, Seniors Housing Business, Next Avenue, Retirement Living
+- Source: https://www.rand.org/pubs/research_reports/RRA5168-1.html
 
-**Medicare's 2027 payment rules have something in them for the person doing the caregiving**
-*Delivering Wins for Family Caregivers in Medicare’s CY 2027 Physician Fee Schedule Final Rule*  
-- Angle: A reader-facing explainer of what the National Alliance for Caregiving identifies in the CY 2027 Physician Fee Schedule final rule, for unpaid family caregivers who have never been part of a billing conversation.
-- Hook: Caregiver-facing provisions in a physician payment rule are the rare case where a family member is the subject of a Medicare regulation rather than a bystander to it.
-- For readers: Ask the physician's office directly whether caregiver training and support services are being billed for your household, because the benefit only reaches you if someone bills it.
-- For the trade: Practices and care-management groups have to decide whether to operationalize caregiver-facing codes before the CY 2027 rule year starts.
-- Why it matters: A benefit nobody tells you about is a benefit you will not receive.
-- Also: First collected this run and unmatched by monitored publishers; the fee schedule year gives it a hard calendar.
-- Pitch to: SeniorLiving.org, Bankrate Retirement
+**CMS refreshed dataset: Medical Equipment Suppliers**
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Localize: Breaks down to US states, US counties — rank the outliers.
+- Competitive: One or two monitored publishers have touched it.
+- Pitch to: Fierce Healthcare, Modern Healthcare, SeniorLiving.org, Bankrate Retirement
+- Source: https://data.cms.gov/provider-data/dataset/ct36-nrcq
 
-**What you will pay for Part B starting January is now on the record**
-*Medicare Program; Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible Beginning January 1, 2027*  
-- Angle: The Federal Register notice of 11/19/26 setting 2027 Part B premiums, actuarial rates, the deductible and income-related adjustment amounts, written for beneficiaries checking their January payment.
-- Hook: The figures take effect 01/01/27 and include the income-related monthly adjustment amounts, which is the part higher-income beneficiaries are most often surprised by.
-- For readers: Check the income-related adjustment tier against the tax year Social Security is using, and file for a reconsideration if your income has since dropped.
-- For the trade: Senior living and home care sales teams field the January affordability conversation; knowing the deductible and premium structure shapes it.
-- Why it matters: An income-related adjustment applied to a year you no longer earn is money you can get back by asking.
-- Also: No monitored publisher has matched the notice; the effective date is a hard news peg for late December.
-- Pitch to: Bankrate Retirement, Kiplinger
+**American Community Survey 2023 state aging and housing profile (52 states)**
+- Hook: California: 5,994,486 residents aged 65+
+- For readers: What it means for an older renter or owner weighing whether to stay put or move.
+- For the trade: Occupancy, development pipeline and pricing pressure for operators.
+- Localize: Breaks down to US states — rank the outliers.
+- Competitive: Monitored trades cover this beat and have not written it.
+- Pitch to: Senior Housing News, Seniors Housing Business, GOBankingRates, Kiplinger
+- Source: https://data.census.gov/table?q=DP05&y=2023
 
-**More than $20 million is going toward dementia support where people live**
-*HHS Awards More Than $20 Million to Bring Dementia Support Closer to Home*  
-- Angle: The ACL announcement of more than $20 million in HHS awards for community-based dementia support, for families who have been told there is nothing available locally.
-- Hook: Money routed to local dementia support is one of the few federal actions a family can actually locate on a map.
-- For readers: Call your Area Agency on Aging and ask whether your region is receiving any of this funding and what services it is buying.
-- For the trade: Community providers and adult day operators should know where the awards land, because it changes the local referral picture.
-- Why it matters: Dementia support that exists and dementia support you can find are different things, and the second one depends on asking.
-- Also: First collected this run; dementia was the quietest cohesive beat at three items.
-- Pitch to: DailyCaring, Family Caregiver Alliance
+**Can Senior Housing and Nursing Care Compete for Care Workers Through 2035?**
+- For readers: What a family touring communities should ask about, and what the numbers say.
+- For the trade: Operating margin, census and what the disclosure means competitively.
+- Chart: The figures in the finding are the spine of a simple graphic.
+- Competitive: Monitored trades cover this beat and have not written it.
+- Pitch to: Senior Housing News, LeadingAge, Caring.com, Where You Live Matters
+- Source: https://www.nic.org/blog/can-senior-housing-and-nursing-care-compete-for-care-workers-through-2035/
 
-**The quarterly scores behind a nursing home's star rating, one measure at a time**
-*CMS refreshed dataset: MDS Quality Measures*  
-- Angle: A read of the Minimum Data Set quality measures file, which carries a four-quarter average plus each individual quarter, for families comparing two facilities that look identical on the summary rating.
-- Hook: The quarter-by-quarter breakout shows whether a home is improving or sliding, which an annual average hides.
-- For readers: Ask the administrator to explain any measure where the most recent quarter is worse than the four-quarter average, and ask what changed.
-- For the trade: Operators are judged on an average that smooths a bad quarter; competitors and referral sources can see the quarters anyway.
-- Why it matters: A facility heading in the wrong direction and one recovering can carry the same score, and only the quarterly series tells you which you are touring.
-- Also: Localizable to state and county; a straightforward chart of improving versus declining homes.
-- Pitch to: McKnight's Long-Term Care News, Skilled Nursing News
+**Medicaid Enrollment & Spending Growth: FY 2026 & 2027**
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Chart: The figures in the finding are the spine of a simple graphic.
+- Competitive: One or two monitored publishers have touched it.
+- Pitch to: Fierce Healthcare, Modern Healthcare, SeniorLiving.org, Bankrate Retirement
+- Source: https://www.kff.org/medicaid/medicaid-enrollment-spending-growth-fy-2026-2027/
 
-**Some nursing home scores come from billing records, not from the staff filling out forms**
-*CMS refreshed dataset: Medicare Claims Quality Measures*  
-- Angle: An explainer of the claims-based, risk-adjusted nursing home quality measures and how they differ from assessment-based ones, for families trying to read Care Compare critically.
-- Hook: The same facility is scored on two different kinds of evidence, one self-reported and one drawn from Medicare claims, and the file says which is which.
-- For readers: When a home points to a strong score, ask whether it comes from claims data or from its own assessments.
-- For the trade: Risk adjustment is where operators with sicker admissions argue they are being measured unfairly; the file is where that argument gets made or lost.
-- Why it matters: Knowing which numbers a facility cannot write itself tells you which ones to trust on a tour.
-- Also: State and county level; a natural companion piece to the MDS file rather than a repeat of it.
-- Pitch to: McKnight's Long-Term Care News, Kiplinger
+**Housing Costs Aren’t Just a Gen Z Problem – Their Parents Also Pay a Price When Young Adults Buy Homes**
+- For readers: What it means for an older renter or owner weighing whether to stay put or move.
+- For the trade: Occupancy, development pipeline and pricing pressure for operators.
+- Competitive: Monitored trades cover this beat and have not written it.
+- Pitch to: Senior Housing News, Seniors Housing Business, Next Avenue, Retirement Living
+- Source: https://crr.bc.edu/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes/
 
-**Senior living added staff at a fraction of home care's pace**
-*BLS: Continuing care retirement communities and assisted living employment, November 2026 — 1,024 thousands of jobs (+1.0% year over year)*  
-- Angle: The November 2026 BLS print of 1,024 thousand jobs in continuing care retirement communities and assisted living, up 1.0% year over year, set against home health's 1,906.80 thousand and +4.2%, for readers weighing a move against staying put.
-- Hook: Two settings serving the same population are hiring at four times different rates, and the slower one is the one with a building to fill.
-- For readers: Ask a community how many open positions it is carrying on the shift your relative would need most, usually nights and weekends.
-- For the trade: A 1.0% growth rate against 4.2% in home health is a competitive labor problem before it is a census problem.
-- Why it matters: Staffing levels on the floor at 2 a.m. decide the experience of a move more than anything in the brochure.
-- Also: Coverage on this series is saturated, so the comparison with the home health print is the only fresh way in.
-- Pitch to: Senior Housing News, Retirement Living
+**Dual Eligible Basics**
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Competitive: One or two monitored publishers have touched it.
+- Pitch to: Fierce Healthcare, Modern Healthcare, SeniorLiving.org, Bankrate Retirement
+- Source: https://justiceinaging.org/dual-eligible-basics/
 
-**HUD is taking nominations for the committee that writes manufactured housing standards**
-*Manufactured Housing Consensus Committee (MHCC): Notice Inviting Nominations of Individuals To Serve on the Committee*  
-- Angle: The 11/30/26 HUD notice inviting nominations to the Manufactured Housing Consensus Committee, for older homeowners and park residents who have never had a seat at that table.
-- Hook: Manufactured housing is a major form of affordable older-adult housing, and the standards committee is openly soliciting members.
-- For readers: If you live in a manufactured home or a resident-owned community, you can nominate yourself or someone who understands what the construction and safety standards do to your repair bills.
-- For the trade: Affordable senior housing developers and operators have a direct route onto a federal standards body if they put a name forward.
-- Why it matters: Standards written without anyone who lives under them get written again the same way.
-- Also: Unmatched by monitored publishers; the housing cluster did not cohere this run, so this stands alone rather than as part of a package.
-- Pitch to: Retirement Living, Senior Housing News
+**Delivering Wins for Family Caregivers in Medicare’s CY 2027 Physician Fee Schedule Final Rule**
+- For readers: What a beneficiary should check about their own coverage, and by when.
+- For the trade: Payment, eligibility and compliance exposure for providers.
+- Chart: The figures in the finding are the spine of a simple graphic.
+- Competitive: Monitored trades cover this beat and have not written it.
+- Pitch to: Fierce Healthcare, Modern Healthcare, SeniorLiving.org, Bankrate Retirement
+- Source: https://www.caregiving.org/delivering-wins-for-family-caregivers-in-medicares-cy-2027-physician-fee-schedule-final-rule/
+
+**CFPB Joins Department of Justice and Other Federal Partners in Anti-Scam Efforts**
+- For readers: How the scam works and what protects you or a parent from it.
+- For the trade: Liability, resident protection duties and reputational exposure.
+- Competitive: Monitored trades cover this beat and have not written it.
+- Pitch to: Generations Today, Home Health Care News, Next Avenue, GOBankingRates
+- Source: https://www.consumerfinance.gov/about-us/newsroom/cfpb-joins-department-of-justice-and-other-federal-partners-in-anti-scam-efforts/
 
 ## Research trends and continuity
 
-The run moved from 153 candidates on 12/08/26 to 149 today, with 12 first surfaced here, and for the first time since 12/07/26 the new material is not another agency file reprinting itself. Four KFF releases from the Survey of Health Access and Caregiving landed on 12/08/26 and 12/09/26, pushing caregiving up three items and cardiovascular disease up two, and all four are unmatched by monitored publishers. Medicare and Medicaid shrank by five items and remains the busiest beat at 37 items from seven sources, but at 0.063 cohesion it is a tag, not a subject, and the deterministic worksheet is right to treat it as separate leads. Long-term care and workforce are the only clusters that cohere, and workforce's newest item is 39 days old, so it is holding together around nothing fresh. The nursing home Care Compare reference files — Provider Information, Ownership, Penalties, Health Deficiencies, Survey Summary, Inspection Dates — have sat at their 11/01/26 refresh through several runs without a feature, which is appropriate for republished files but leaves the MDS and claims-based quality measures as the one genuinely unpitched cut of that beat. Housing was the 12/07/26 feature and has not advanced since; the Credit Watch notice of 12/07/26 and the ACS state profile remain in the pile unused. Of 52 confirmed gaps, the KFF spotlights are the ones with a January deadline attached.
+**Volume:** 151 evidence candidates, 18 first surfaced in this run.
+**Rising topics:** financial security (+1), age tech (+1).
+**Quieter topics:** Medicare and Medicaid (-3).
+**Heaviest topics this run:** Medicare and Medicaid (39), long-term care (21), housing (14), workforce (12), financial security (11), caregiving (11).
+**Coverage posture:** 50 confirmed gaps, 50 on beats no monitored publisher covers.
 
 ## New since the last run
 
-### 1. Spotlight on Diabetes: Health Care Cost and Access Challenges
+### 1. Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule
 
-**Score:** Lead — 75/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/09/26  
-**Topics:** caregiving  
+**Score:** Lead — 80/100  
+**Source:** federal-register (regulatory_filing)  
+**Published:** 12/10/26  
+**Topics:** financial_security, medicare_medicaid  
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/public-opinion/spotlight-on-diabetes-health-care-cost-and-access-challenges/
+**Source URL:** https://www.federalregister.gov/documents/2026/12/10/2026-25135/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting
 
-Drawing on the KFF Survey of Health Access and Caregiving, this brief focuses on the experiences of adults living with diabetes.
+This notice announces the extension of the timeline for publication of a Medicare and Medicaid final rule in accordance with the Social Security Act, which allows us to extend the timeline for publication of the final rule.
 
-### 2. Spotlight on Cancer: Health Care Cost and Access Challenges
+### 2. BLS: Consumer Price Index, medical care, November 2026 — 594.67 index 1982-84=100 (+1.6% year over year)
 
-**Score:** Lead — 75/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/09/26  
-**Topics:** caregiving  
+**Score:** Lead — 80/100  
+**Source:** bls-api (government_api)  
+**Published:** 11/01/26  
+**Topics:** financial_security, medicare_medicaid  
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/public-opinion/spotlight-on-cancer-health-care-cost-and-access-challenges/
+**Source URL:** https://data.bls.gov/timeseries/CUUR0000SAM
 
-Drawing on the KFF Survey of Health Access and Caregiving, this brief focuses on the experiences of adults living with cancer.
+### 3. Medicaid Spending Growth of 8.2% Projected for State Fiscal Year 2027 As Budget Pressures Grow and Enrollment Continues to Decline
 
-### 3. Spotlight on Cardiovascular Disease: Health Care Cost and Access Challenges
-
-**Score:** Lead — 75/100  
+**Score:** Lead — 77/100  
 **Source:** kff-feed (institutional_rss)  
-**Published:** 12/09/26  
-**Topics:** cardiovascular_disease, caregiving  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/public-opinion/spotlight-on-cardiovascular-disease-health-care-cost-and-access-challenges/
-
-Drawing on the KFF Survey of Health Access and Caregiving, this brief focuses on the experiences of adults living with cardiovascular disease.
-
-### 4. About 1 in 3 People with Cancer, Cardiovascular Disease, or Diabetes Skipped or Delayed Care, Often Due to Costs; Similar Shares Report Insurance Denials or Delays
-
-**Score:** Lead — 75/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/08/26  
-**Topics:** cardiovascular_disease, caregiving  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/public-opinion/about-1-in-3-people-with-cancer-cardiovascular-disease-or-diabetes-skipped-or-delayed-care-often-due-to-costs-similar-shares-report-insurance-denials-or-delays/
-
-Drawing on data from KFF’s Survey of Health Access and Caregiving, three new reports highlight the challenges people with cancer, cardiovascular disease, and diabetes face in accessing and affording health care, including navigating their insurance coverage.
-
-### 5. Delivering Wins for Family Caregivers in Medicare’s CY 2027 Physician Fee Schedule Final Rule
-
-**Score:** Strong — 62/100  
-**Source:** national-alliance-caregiving (web_release)  
-**Published:** undated  
+**Published:** 12/10/26  
 **Topics:** medicare_medicaid  
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.caregiving.org/delivering-wins-for-family-caregivers-in-medicares-cy-2027-physician-fee-schedule-final-rule/
+**Source URL:** https://www.kff.org/medicaid/medicaid-spending-growth-of-8-2-projected-for-state-fiscal-year-2027-as-budget-pressures-grow-and-enrollment-continues-to-decline/
 
-### 6. Petition for Rulemaking of Matheus Garcia Pereira
+While enrollment growth rates have been the primary driver of Medicaid spending growth over the last two decades, this pattern has been shifting as states confront significant spending pressures stemming from higher health care costs even as enrollment declines. Total Medicaid spending grew by 9.5% in FY 2026, as enrollment declined by 4.4%, according to KFF’s 26th annual survey of state Medicaid directors.
+
+### 4. States Continue to Pursue Medicaid Program Priorities Amid Challenges Related to State Budgets and Implementation of Federal Policy Changes
+
+**Score:** Lead — 75/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/10/26  
+**Topics:** medicare_medicaid  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/medicaid/medicaid-50-state-medicaid-budget-survey-fy-2026-2027/
+
+This report highlights policy priorities and policy changes implemented in FY 2026 or planned for FY 2027 in state Medicaid programs. KFF's annual Medicaid budget survey tracks national enrollment and spending trends as well as state policy actions in key areas, including related to delivery systems, reimbursement rates and provider taxes, benefits, and pharmacy policy.
+
+### 5. From Broadband Deployment to Household Adoption
+
+**Score:** Lead — 75/100  
+**Source:** rand-research (institutional_rss)  
+**Published:** 12/10/26  
+**Topics:** housing  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.rand.org/pubs/research_reports/RRA5168-1.html
+
+Researchers analyzed 654 county-level broadband coverage expansions in the United States from 2016 to 2020. Expansions increased wired subscriptions by 4.5 per 100 housing units after five years, with rural and low-income areas seeing larger gains.
+
+### 6. Medicaid Enrollment & Spending Growth: FY 2026 & 2027
+
+**Score:** Lead — 73/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/10/26  
+**Topics:** medicare_medicaid  
+**Coverage:** lightly covered — B2B 2, B2C 0  
+**Source URL:** https://www.kff.org/medicaid/medicaid-enrollment-spending-growth-fy-2026-2027/
+
+This brief analyzes Medicaid enrollment and spending trends for FY 2026 and FY 2027, based on data from KFF's 26th annual survey of state Medicaid directors. Among the findings, total Medicaid spending is projected to grow by 8.2%, in FY 2027, while enrollment is expected to decline by 1.7%.
+
+### 7. Can Senior Housing and Nursing Care Compete for Care Workers Through 2035?
+
+**Score:** Strong — 64/100  
+**Source:** nic (web_release)  
+**Published:** undated  
+**Topics:** assisted_living, housing, long_term_care  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.nic.org/blog/can-senior-housing-and-nursing-care-compete-for-care-workers-through-2035/
+
+The U.S. population age 80 and older is projected to grow substantially over the next decade. If assisted living, continuing care retirement communities (CCRCs), and skilled nursing maintain their 2025 capture rates, NIC Analytics estimates that they would require about 675,000 net additional jobs across four core care occupations…
+
+### 8. Jack Callison on Development, Long-Term Capital, and Data Transparency in Senior Housing
+
+**Score:** Strong — 63/100  
+**Source:** nic (web_release)  
+**Published:** undated  
+**Topics:** assisted_living, housing  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.nic.org/podcast/nic-chats/jack-callison-on-development-long-term-capital-and-data-transparency-in-senior-housing/
+
+What would it take to fill 14 Wrigley Fields? That’s how Jack Callison, CEO of Sunrise Senior Living, pictures the projected shortage of senior housing units over the next five years. And it’s the backdrop for Sunrise’s decision to keep building. Lisa McCracken talks with Callison about Sunrise’s…
+
+### 9. Build Here: The Case for Funding Senior Housing Technology
+
+**Score:** Strong — 63/100  
+**Source:** nic (web_release)  
+**Published:** undated  
+**Topics:** age_tech, housing  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.nic.org/blog/build-here-the-case-for-funding-senior-housing-technology/
+
+Technology companies serving older adults have rarely found a market that rewards them. Senior housing is one where the economics can work, and investors should look there first, suggests NIC’s AgeTech Focus Area Committee. AgeTech is one of the five strategic focus areas of the 2022 NIC Strategic…
+
+### 10. Lending Activity Remains Resilient in 1H 2026 as Delinquencies Fall and Construction Financing Lags
+
+**Score:** Strong — 62/100  
+**Source:** nic (web_release)  
+**Published:** undated  
+**Topics:** housing  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.nic.org/blog/lending-activity-remains-resilient-in-1h-2026-as-delinquencies-fall-and-construction-financing-lags/
+
+NIC Analytics released the NIC Lending Trends Report for the first half (1H) of 2026. This complimentary report includes data trends spanning roughly ten years for senior housing and nursing care construction loans, mini-perm/bridge loans, permanent loans, and delinquencies from third quarter 2016 through second quarter 2026. The report is based…
+
+### 11. 3Q2026 Actual Rate Trends: Memory Care Rate Growth Slows and the Discount Widens
+
+**Score:** Strong — 62/100  
+**Source:** nic (web_release)  
+**Published:** undated  
+**Topics:** aging_in_place, assisted_living  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.nic.org/blog/3q2026-actual-rate-trends-memory-care-rate-growth-slows-and-the-discount-widens/
+
+Data from the recently released 3Q 2026 NIC MAP Actual Rates Report showed that: Year-over-year rate growth across all rate categories for the memory care segment moderated compared with the prior quarter. In the assisted living segment, initial rate growth decelerated notably. For the independent living segment,…
+
+### 12. 2026 NIC Research Year In Review
+
+**Score:** Strong — 62/100  
+**Source:** nic (web_release)  
+**Published:** undated  
+**Topics:** housing  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.nic.org/resources/2026-nic-research-year-in-review/
+
+The NIC Research & Analytics 2026 Year in Review report compiles the year's most impactful research, case studies, analyses, webinars, and more in one convenient location – your roadmap to navigating the future of senior housing and care.
+
+### 13. Medicaid Enrollment & Spending Growth: FY 2026 & 2027
+
+**Score:** Strong — 60/100  
+**Source:** kff-issue-briefs (web_release)  
+**Published:** undated  
+**Topics:** medicare_medicaid  
+**Coverage:** lightly covered — B2B 2, B2C 0  
+**Source URL:** https://www.kff.org/medicaid/medicaid-enrollment-spending-growth-fy-2026-2027/
+
+Dec 10, 2026 Issue Brief This brief analyzes Medicaid enrollment and spending trends for FY 2026 and FY 2027, based on data from KFF's 26th annual survey of state Medicaid directors. Among the findings, total Medicaid spending is projected to grow by 8.2%, in FY 2027, while enrollment is expected to decline by 1.7%.
+
+### 14. Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)
 
 **Score:** Worth a look — 53/100  
 **Source:** federal-register (regulatory_filing)  
-**Published:** 12/09/26  
+**Published:** 12/10/26  
 **Topics:** unclassified  
 **Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://www.federalregister.gov/documents/2026/12/09/2026-24976/petition-for-rulemaking-of-matheus-garcia-pereira
+**Source URL:** https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified
 
-Please take notice that the Federal Trade Commission ("Commission") received a petition for rulemaking from Matheus Garcia Pereira and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.
+The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bureau calculates the dollar amounts for provisions in Regulation Z annually; this final rule revises the amounts for provisions implementing TILA and its amendments, including the Home Ownership and Equity Protection Act of 1994 (HOEPA), and the Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act). The Bureau adjusts these amounts based on the annual percentage change
 
-### 7. Racial Disparities in Cancer Outcomes, Screening, and Treatment
+### 15. Fair Credit Reporting Act Disclosures
+
+**Score:** Worth a look — 53/100  
+**Source:** federal-register (regulatory_filing)  
+**Published:** 12/10/26  
+**Topics:** unclassified  
+**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
+**Source URL:** https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures
+
+The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures by a consumer reporting agency to a consumer pursuant to section 609 of the FCRA; this final rule establishes the maximum allowable charge for the 2027 calendar year.
+
+### 16. Individual Insurance Market Enrollment Declined by 21% Through September 2026
+
+**Score:** Worth a look — 51/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/10/26  
+**Topics:** unclassified  
+**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/affordable-care-act/individual-insurance-market-enrollment-declined-by-21-through-september-2026/
+
+Enrollment in the individual health insurance market fell 21% between September 2025 and September 2026, continuing a decline that began with fewer plan signups during the 2026 ACA Marketplace Open Enrollment Period. This marks the largest decrease in individual market enrollment since the ACA Marketplaces opened.
+
+### 17. Newborn Vitamin K Shots Decline, and Misleading Online Claims May Reinforce Parental Concerns — The Monitor
+
+**Score:** Worth a look — 51/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/10/26  
+**Topics:** unclassified  
+**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/health-information-trust/newborn-vitamin-k-shots-decline-and-misleading-online-claims-may-reinforce-parental-concerns/
+
+The share of newborns receiving the vitamin K injection routinely given to prevent potentially life-threatening vitamin K deficiency bleeding fell from 98% to 95% between 2017 and 2025, and bleeding diagnoses are rising, according to two studies published last month. New research also suggests that when readers don’t know who wrote it, AI-generated health explanations can appear as credible as those written by experts, even when they lack depth or contain inaccuracies.
+
+### 18. CFPB Announces Finalization of Rule to Streamline Mortgage Servicing for Borrowers Experiencing Payment Difficulties
 
 **Score:** Worth a look — 48/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/09/26  
+**Source:** cfpb-newsroom (institutional_rss)  
+**Published:** 12/10/26  
 **Topics:** unclassified  
 **Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/racial-equity-and-health-policy/racial-disparities-in-cancer-outcomes-screening-and-treatment/
+**Source URL:** https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/
 
-The brief examines trends in cancer incidence, mortality, and screening; factors contributing to disparities; and the implications of recent policy and technology changes for racial disparities in cancer.
+Today, the Consumer Financial Protection Bureau announced the finalization of its rule entitled Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (Final Rule), delivering regulatory relief both for borrowers struggling to make payments and for mortgage servicers.
 
 ## Evidence inventory
 
-Top 25 of 149 candidates. Full detail for every item is in `outputs/latest-inventory.md`.
+Top 25 of 151 candidates. Full detail for every item is in `outputs/latest-inventory.md`.
 
 <details>
 <summary>Show the ranked list</summary>
 
 | # | Score | Item | Published | Coverage |
 | --: | --- | --- | --- | --- |
-| 1 | Lead (75) | [Spotlight on Diabetes: Health Care Cost and Access Challenges](https://www.kff.org/public-opinion/spotlight-on-diabetes-health-care-cost-and-access-challenges/) | 12/09/26 | Gap |
-| 2 | Lead (75) | [Spotlight on Cancer: Health Care Cost and Access Challenges](https://www.kff.org/public-opinion/spotlight-on-cancer-health-care-cost-and-access-challenges/) | 12/09/26 | Gap |
-| 3 | Lead (75) | [Spotlight on Cardiovascular Disease: Health Care Cost and Access Challenges](https://www.kff.org/public-opinion/spotlight-on-cardiovascular-disease-health-care-cost-and-access-challenges/) | 12/09/26 | Gap |
-| 4 | Lead (75) | [About 1 in 3 People with Cancer, Cardiovascular Disease, or Diabetes Skipped or Delayed Care, Often Due to Costs; Similar Shares Report Insurance Denials or Delays](https://www.kff.org/public-opinion/about-1-in-3-people-with-cancer-cardiovascular-disease-or-diabetes-skipped-or-delayed-care-often-due-to-costs-similar-shares-report-insurance-denials-or-delays/) | 12/08/26 | Gap |
-| 5 | Lead (72) | [CMS refreshed dataset: 25 files refreshed, 11/01/26–12/08/26](https://data.cms.gov/provider-data/dataset/ct36-nrcq) | 12/08/26 | Light |
-| 6 | Strong (68) | [A Look at Variation in Medicaid Spending Per Enrollee by Group and Across States](https://www.kff.org/medicaid/a-look-at-variation-in-medicaid-spending-per-enrollee-by-group-and-across-states/) | 12/07/26 | Gap |
-| 7 | Strong (68) | [BLS: Home health care services employment, November 2026 — 1,906.80 thousands of jobs (+4.2% year over year)](https://data.bls.gov/timeseries/CES6562160001) | 11/01/26 | Gap |
-| 8 | Strong (66) | [Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval](https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval) | 12/07/26 | Gap |
-| 9 | Strong (66) | [BLS: Employment level, 65 years and over, November 2026 — 12,109 thousands of people (+3.6% year over year)](https://data.bls.gov/timeseries/LNU02000097) | 11/01/26 | Gap |
-| 10 | Strong (66) | [American Community Survey 2023 state aging and housing profile (52 states)](https://data.census.gov/table?q=DP05&y=2023) | undated | Gap |
-| 11 | Strong (65) | [BLS: Home health care services average hourly earnings, October 2026 — 28.15 dollars per hour (+1.9% year over year)](https://data.bls.gov/timeseries/CES6562160003) | 10/01/26 | Gap |
-| 12 | Strong (62) | [Pauses in Federal Medicaid Funding for California: A Timeline of Events](https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-california-a-timeline-of-events/) | 12/03/26 | Gap |
-| 13 | Strong (62) | [Pauses in Federal Medicaid Funding for Minnesota: A Timeline of Events](https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-minnesota-a-timeline-of-events/) | 12/03/26 | Gap |
-| 14 | Strong (62) | [BLS: Nursing care facilities employment, November 2026 — 1,598 thousands of jobs (+1.9% year over year)](https://data.bls.gov/timeseries/CES6562310001) | 11/01/26 | Light |
-| 15 | Strong (62) | [BLS: Consumer Price Index, medical care, October 2026 — 595.47 index 1982-84=100](https://data.bls.gov/timeseries/CUUR0000SAM) | 10/01/26 | Gap |
-| 16 | Strong (62) | [Delivering Wins for Family Caregivers in Medicare’s CY 2027 Physician Fee Schedule Final Rule](https://www.caregiving.org/delivering-wins-for-family-caregivers-in-medicares-cy-2027-physician-fee-schedule-final-rule/) | undated | Gap |
-| 17 | Strong (61) | [Manufactured Housing Consensus Committee (MHCC): Notice Inviting Nominations of Individuals To Serve on the Committee](https://www.federalregister.gov/documents/2026/11/30/2026-24172/manufactured-housing-consensus-committee-mhcc-notice-inviting-nominations-of-individuals-to-serve-on) | 11/30/26 | Gap |
-| 18 | Strong (61) | [Medicare, Medicaid, and Children's Health Insurance Programs; Provider Enrollment Application Fee Amount for Calendar Year 2027](https://www.federalregister.gov/documents/2026/11/25/2026-24000/medicare-medicaid-and-childrens-health-insurance-programs-provider-enrollment-application-fee-amount) | 11/25/26 | Gap |
-| 19 | Strong (61) | [Medicare Program; Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible Beginning January 1, 2027](https://www.federalregister.gov/documents/2026/11/19/2026-23601/medicare-program-medicare-part-b-monthly-actuarial-rates-premium-rates-and-annual-deductible) | 11/19/26 | Gap |
-| 20 | Strong (60) | [A Look at Medicaid Enrollment Trends Using Different Data Sources](https://www.kff.org/medicaid/a-look-at-medicaid-enrollment-trends-using-different-data-sources/) | 12/04/26 | Gap |
-| 21 | Strong (60) | [Medicare Program Integrity: Efforts to Reduce Improper Payments, Fraud, Waste and Abuse](https://www.kff.org/medicare/medicare-program-integrity-efforts-to-reduce-improper-payments-fraud-waste-and-abuse/) | 12/04/26 | Gap |
-| 22 | Strong (60) | [BLS: Continuing care retirement communities and assisted living employment, November 2026 — 1,024 thousands of jobs (+1.0% year over year)](https://data.bls.gov/timeseries/CES6562330001) | 11/01/26 | Covered |
-| 23 | Strong (59) | [Tracking Implementation of the 2025 Reconciliation Law Medicaid Work Requirements: Related Resources](https://www.kff.org/medicaid/medicaid-work-requirements-tracker-resources/) | 12/09/26 | Gap |
-| 24 | Strong (59) | [Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements Implementation Questions](https://www.kff.org/medicaid/medicaid-work-requirements-tracker-implementation-questions/) | 12/09/26 | Gap |
-| 25 | Strong (59) | [Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements Data and Policies](https://www.kff.org/medicaid/medicaid-work-requirements-tracker-state-national-data-and-policies/) | 12/09/26 | Gap |
+| 1 | Lead (80) | [Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule](https://www.federalregister.gov/documents/2026/12/10/2026-25135/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting) | 12/10/26 | Gap |
+| 2 | Lead (80) | [BLS: Consumer Price Index, medical care, November 2026 — 594.67 index 1982-84=100 (+1.6% year over year)](https://data.bls.gov/timeseries/CUUR0000SAM) | 11/01/26 | Gap |
+| 3 | Lead (77) | [Medicaid Spending Growth of 8.2% Projected for State Fiscal Year 2027 As Budget Pressures Grow and Enrollment Continues to Decline](https://www.kff.org/medicaid/medicaid-spending-growth-of-8-2-projected-for-state-fiscal-year-2027-as-budget-pressures-grow-and-enrollment-continues-to-decline/) | 12/10/26 | Gap |
+| 4 | Lead (75) | [States Continue to Pursue Medicaid Program Priorities Amid Challenges Related to State Budgets and Implementation of Federal Policy Changes](https://www.kff.org/medicaid/medicaid-50-state-medicaid-budget-survey-fy-2026-2027/) | 12/10/26 | Gap |
+| 5 | Lead (75) | [From Broadband Deployment to Household Adoption](https://www.rand.org/pubs/research_reports/RRA5168-1.html) | 12/10/26 | Gap |
+| 6 | Lead (73) | [Medicaid Enrollment & Spending Growth: FY 2026 & 2027](https://www.kff.org/medicaid/medicaid-enrollment-spending-growth-fy-2026-2027/) | 12/10/26 | Light |
+| 7 | Lead (72) | [CMS refreshed dataset: 25 files refreshed, 11/01/26–12/08/26](https://data.cms.gov/provider-data/dataset/ct36-nrcq) | 12/08/26 | Light |
+| 8 | Strong (68) | [Spotlight on Diabetes: Health Care Cost and Access Challenges](https://www.kff.org/public-opinion/spotlight-on-diabetes-health-care-cost-and-access-challenges/) | 12/09/26 | Gap |
+| 9 | Strong (68) | [Spotlight on Cancer: Health Care Cost and Access Challenges](https://www.kff.org/public-opinion/spotlight-on-cancer-health-care-cost-and-access-challenges/) | 12/09/26 | Gap |
+| 10 | Strong (68) | [Spotlight on Cardiovascular Disease: Health Care Cost and Access Challenges](https://www.kff.org/public-opinion/spotlight-on-cardiovascular-disease-health-care-cost-and-access-challenges/) | 12/09/26 | Gap |
+| 11 | Strong (68) | [About 1 in 3 People with Cancer, Cardiovascular Disease, or Diabetes Skipped or Delayed Care, Often Due to Costs; Similar Shares Report Insurance Denials or Delays](https://www.kff.org/public-opinion/about-1-in-3-people-with-cancer-cardiovascular-disease-or-diabetes-skipped-or-delayed-care-often-due-to-costs-similar-shares-report-insurance-denials-or-delays/) | 12/08/26 | Gap |
+| 12 | Strong (68) | [BLS: Home health care services employment, November 2026 — 1,906.80 thousands of jobs (+4.2% year over year)](https://data.bls.gov/timeseries/CES6562160001) | 11/01/26 | Gap |
+| 13 | Strong (66) | [BLS: Employment level, 65 years and over, November 2026 — 12,109 thousands of people (+3.6% year over year)](https://data.bls.gov/timeseries/LNU02000097) | 11/01/26 | Gap |
+| 14 | Strong (66) | [American Community Survey 2023 state aging and housing profile (52 states)](https://data.census.gov/table?q=DP05&y=2023) | undated | Gap |
+| 15 | Strong (65) | [BLS: Home health care services average hourly earnings, October 2026 — 28.15 dollars per hour (+1.9% year over year)](https://data.bls.gov/timeseries/CES6562160003) | 10/01/26 | Gap |
+| 16 | Strong (64) | [Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval](https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval) | 12/07/26 | Gap |
+| 17 | Strong (64) | [BLS: Continuing care retirement communities and assisted living employment, November 2026 — 1,024 thousands of jobs (+1.0% year over year)](https://data.bls.gov/timeseries/CES6562330001) | 11/01/26 | Light |
+| 18 | Strong (64) | [Can Senior Housing and Nursing Care Compete for Care Workers Through 2035?](https://www.nic.org/blog/can-senior-housing-and-nursing-care-compete-for-care-workers-through-2035/) | undated | Gap |
+| 19 | Strong (63) | [Jack Callison on Development, Long-Term Capital, and Data Transparency in Senior Housing](https://www.nic.org/podcast/nic-chats/jack-callison-on-development-long-term-capital-and-data-transparency-in-senior-housing/) | undated | Gap |
+| 20 | Strong (63) | [Build Here: The Case for Funding Senior Housing Technology](https://www.nic.org/blog/build-here-the-case-for-funding-senior-housing-technology/) | undated | Gap |
+| 21 | Strong (62) | [BLS: Nursing care facilities employment, November 2026 — 1,598 thousands of jobs (+1.9% year over year)](https://data.bls.gov/timeseries/CES6562310001) | 11/01/26 | Light |
+| 22 | Strong (62) | [Lending Activity Remains Resilient in 1H 2026 as Delinquencies Fall and Construction Financing Lags](https://www.nic.org/blog/lending-activity-remains-resilient-in-1h-2026-as-delinquencies-fall-and-construction-financing-lags/) | undated | Gap |
+| 23 | Strong (62) | [3Q2026 Actual Rate Trends: Memory Care Rate Growth Slows and the Discount Widens](https://www.nic.org/blog/3q2026-actual-rate-trends-memory-care-rate-growth-slows-and-the-discount-widens/) | undated | Gap |
+| 24 | Strong (62) | [2026 NIC Research Year In Review](https://www.nic.org/resources/2026-nic-research-year-in-review/) | undated | Gap |
+| 25 | Strong (61) | [Manufactured Housing Consensus Committee (MHCC): Notice Inviting Nominations of Individuals To Serve on the Committee](https://www.federalregister.gov/documents/2026/11/30/2026-24172/manufactured-housing-consensus-committee-mhcc-notice-inviting-nominations-of-individuals-to-serve-on) | 11/30/26 | Gap |
 
 </details>
 
