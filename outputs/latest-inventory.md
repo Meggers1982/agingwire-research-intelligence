@@ -1,12 +1,23 @@
 # AgingWire evidence inventory
 
-Generated: 2026-12-20T15:42:10.938833+00:00
+Generated: 2026-12-21T19:49:21.755777+00:00
 
-All **153** scored candidates from this run, ranked. The readable digest is in `outputs/latest.md`.
+All **144** scored candidates from this run, ranked. The readable digest is in `outputs/latest.md`.
 
-### 1. Medicare Program; Inflation Reduction Act of 2022 (IRA) Medicare Drug Price Negotiation Program Final Guidance
+### 1. Drug Overdose Deaths and Changing Federal Approaches to Substance Use Policy
 
-**Score:** Lead — 71/100  
+**Score:** Lead — 75/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/21/26  
+**Topics:** medicare_medicaid  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/mental-health/drug-overdose-deaths-and-changing-federal-approaches-to-substance-use-policy/
+
+This brief examines recent changes in federal substance use policy, particularly the shifts in policy direction during the second Trump administration. It looks at changes across four key areas: Medicaid, private insurance, and access to substance use disorder treatment; federal behavioral health infrastructure and treatment policy; drug control and enforcement; and homelessness, addiction treatment, and recovery.
+
+### 2. Medicare Program; Inflation Reduction Act of 2022 (IRA) Medicare Drug Price Negotiation Program Final Guidance
+
+**Score:** Lead — 73/100  
 **Source:** federal-register (regulatory_filing)  
 **Published:** 12/21/26  
 **Topics:** medicare_medicaid  
@@ -15,20 +26,18 @@ All **153** scored candidates from this run, ranked. The readable digest is in `
 
 The Centers for Medicare & Medicaid Services is announcing the availability of the final guidance for the Medicare Drug Price Negotiation Program regarding manufacturer effectuation of the maximum fair price in 2028 for the implementation of the Inflation Reduction Act of 2022 (IRA) (Pub. L. 117-169). This and other IRA-related guidance can be viewed on the CMS website at https://www.cms.gov/ priorities/medicare-prescription-drug-affordability/medicare- prescription-drug-affordability.
 
-### 2. CMS refreshed dataset: 20 files refreshed, 11/05/26–12/20/26
+### 3. CMS refreshed dataset: 12 files refreshed, 11/09/26–12/20/26
 
 **Top score:** Strong — 69/100  
 **Source:** cms-provider-data (government_api)  
 **Topics:** medicare_medicaid
 
-Released together, so this is one event rather than 20 separate leads:
+Released together, so this is one event rather than 12 separate leads:
 
 - [Medical Equipment Suppliers](https://data.cms.gov/provider-data/dataset/ct36-nrcq) — 69/100, 12/20/26
 - [National Downloadable File](https://data.cms.gov/provider-data/dataset/mj5m-pzi6) — 65/100, 12/04/26
 - [CMS Medicare PSI-90 and component measures - six-digit estimate dataset](https://data.cms.gov/provider-data/dataset/muwa-iene) — 65/100, 11/20/26
 - [Inpatient Rehabilitation Facility - Conditions](https://data.cms.gov/provider-data/dataset/ka5z-ibe3) — 65/100, 11/09/26
-- [Hospice care - National CAHPS Hospice Survey Data](https://data.cms.gov/provider-data/dataset/7cv8-v37d) — 65/100, 11/05/26
-- [Hospice care - State CAHPS Hospice Survey Data](https://data.cms.gov/provider-data/dataset/a55e-5b88) — 65/100, 11/05/26
 - [Facility Affiliation Data](https://data.cms.gov/provider-data/dataset/27ea-46a8) — 63/100, 12/04/26
 - [Complications and Deaths - Hospital](https://data.cms.gov/provider-data/dataset/ynj2-r877) — 63/100, 11/20/26
 - [Inpatient Rehabilitation Facility - General Information](https://data.cms.gov/provider-data/dataset/7t8x-u3ir) — 63/100, 11/09/26
@@ -37,14 +46,8 @@ Released together, so this is one event rather than 20 separate leads:
 - [Long-Term Care Hospital - General Information](https://data.cms.gov/provider-data/dataset/azum-44iv) — 61/100, 11/09/26
 - [Long-Term Care Hospital - Provider Data](https://data.cms.gov/provider-data/dataset/fp6g-2gsn) — 61/100, 11/09/26
 - [Long-Term Care Hospital - National Data](https://data.cms.gov/provider-data/dataset/5zdx-ny2x) — 61/100, 11/09/26
-- [Hospice - Zip Data](https://data.cms.gov/provider-data/dataset/95rg-2usp) — 52/100, 11/05/26
-- [Hospice - General Information](https://data.cms.gov/provider-data/dataset/yc9t-dgbk) — 52/100, 11/05/26
-- [Hospice - Provider Data](https://data.cms.gov/provider-data/dataset/252m-zfp9) — 52/100, 11/05/26
-- [Hospice care - Provider CAHPS Hospice Survey Data](https://data.cms.gov/provider-data/dataset/gxki-hrr8) — 52/100, 11/05/26
-- [Hospice - State Data](https://data.cms.gov/provider-data/dataset/eda0-92f0) — 52/100, 11/05/26
-- [Hospice - National Data](https://data.cms.gov/provider-data/dataset/3xeb-u9wp) — 52/100, 11/05/26
 
-### 3. From DC: New DOJ Guidance, HUD Mixed-Status Rule Blocked, and Medicaid Funding Challenge
+### 4. From DC: New DOJ Guidance, HUD Mixed-Status Rule Blocked, and Medicaid Funding Challenge
 
 **Score:** Strong — 68/100  
 **Source:** justice-in-aging (institutional_rss)  
@@ -55,40 +58,7 @@ Released together, so this is one event rather than 20 separate leads:
 
 In this week's edition: New DOJ Guidance, HUD Mixed-Status Rule Blocked, and Medicaid Funding Challenge The post From DC: New DOJ Guidance, HUD Mixed-Status Rule Blocked, and Medicaid Funding Challenge appeared first on Justice in Aging .
 
-### 4. Prescription Drug Usage Among Medicaid Expansion Adults
-
-**Score:** Strong — 68/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/18/26  
-**Topics:** medicare_medicaid  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/
-
-This analysis uses 2024 Medicaid claims data to examine prescription drug utilization among Medicaid expansion adults, with a focus on those with chronic conditions, and illustrates the implications of losing prescription drug access for these Medicaid enrollees.
-
-### 5. Notice of Annual Factors for Determining Administrative Fees for the Section 8 Housing Choice Voucher, Mainstream, and Moderate Rehabilitation Programs
-
-**Score:** Strong — 66/100  
-**Source:** federal-register (regulatory_filing)  
-**Published:** 12/17/26  
-**Topics:** housing  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.federalregister.gov/documents/2026/12/17/2026-25674/notice-of-annual-factors-for-determining-administrative-fees-for-the-section-8-housing-choice
-
-This notice announces the per unit administrative fee rates (per unit fee rates) for use in determining the on-going administrative fees for public housing agencies (PHAs) administering the Housing Choice Voucher (HCV) program and includes Mainstream Vouchers, and Moderate Rehabilitation (including the Single Room Occupancy program for homeless individuals) programs during calendar year (CY) 2026. PHAs use administrative fees to cover costs associated with administering these programs. Publishing the CY 2026 administrative fees allows PHAs to budget appropriately and is important for PHA recor
-
-### 6. Justice in Aging’s Comment on Medicare Provider Directory Rule
-
-**Score:** Strong — 66/100  
-**Source:** justice-in-aging (institutional_rss)  
-**Published:** 12/15/26  
-**Topics:** medicare_medicaid  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://justiceinaging.org/justice-in-agings-comment-on-medicare-provider-directory-rule/
-
-The post Justice in Aging’s Comment on Medicare Provider Directory Rule appeared first on Justice in Aging .
-
-### 7. American Community Survey 2023 state aging and housing profile (52 states)
+### 5. American Community Survey 2023 state aging and housing profile (52 states)
 
 **Score:** Strong — 66/100  
 **Source:** american-community-survey (government_api)  
@@ -99,7 +69,18 @@ The post Justice in Aging’s Comment on Medicare Provider Directory Rule appear
 
 State-level counts for 65+, 65-74, 75-84 and 85+ populations with median household income and housing tenure, 2023 ACS 5-year estimates.
 
-### 8. Medicare Program; Renewal of the Medicare Evidence Development & Coverage Advisory Committee (MEDCAC)
+### 6. Notice of Annual Factors for Determining Administrative Fees for the Section 8 Housing Choice Voucher, Mainstream, and Moderate Rehabilitation Programs
+
+**Score:** Strong — 64/100  
+**Source:** federal-register (regulatory_filing)  
+**Published:** 12/17/26  
+**Topics:** housing  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.federalregister.gov/documents/2026/12/17/2026-25674/notice-of-annual-factors-for-determining-administrative-fees-for-the-section-8-housing-choice
+
+This notice announces the per unit administrative fee rates (per unit fee rates) for use in determining the on-going administrative fees for public housing agencies (PHAs) administering the Housing Choice Voucher (HCV) program and includes Mainstream Vouchers, and Moderate Rehabilitation (including the Single Room Occupancy program for homeless individuals) programs during calendar year (CY) 2026. PHAs use administrative fees to cover costs associated with administering these programs. Publishing the CY 2026 administrative fees allows PHAs to budget appropriately and is important for PHA recor
+
+### 7. Medicare Program; Renewal of the Medicare Evidence Development & Coverage Advisory Committee (MEDCAC)
 
 **Score:** Strong — 64/100  
 **Source:** federal-register (regulatory_filing)  
@@ -110,7 +91,7 @@ State-level counts for 65+, 65-74, 75-84 and 85+ populations with median househo
 
 This notice announces the renewal of the Medicare Evidence Development & Coverage Advisory Committee (MEDCAC).
 
-### 9. Section 8 Housing Assistance Payments Program-Annual Adjustment Factors, Fiscal Year 2027
+### 8. Section 8 Housing Assistance Payments Program-Annual Adjustment Factors, Fiscal Year 2027
 
 **Score:** Strong — 64/100  
 **Source:** federal-register (regulatory_filing)  
@@ -121,7 +102,7 @@ This notice announces the renewal of the Medicare Evidence Development & Coverag
 
 This notice announces the FY 2027 AAFs. AAFs are used to adjust contract rents on an annual basis at units covered by certain Section 8 assistance contracts. For owners subject to a Reserve for Replacement deposit requirement, HUD also requires that the amount of the required Annual Deposit to the Replacement Reserve (ADRR) be adjusted each year by the AAF. AAFs are based on a formula that combines residential rent changes from the most recent annual Bureau of Labor Statistics Consumer Price Index (CPI) survey, market rents from a total of six possible private sector rent data sources, and uti
 
-### 10. Housing Opportunity Through Modernization Act: Implementation of Sections 102 and 104; Further Extension of Compliance Date
+### 9. Housing Opportunity Through Modernization Act: Implementation of Sections 102 and 104; Further Extension of Compliance Date
 
 **Score:** Strong — 64/100  
 **Source:** federal-register (regulatory_filing)  
@@ -132,7 +113,7 @@ This notice announces the FY 2027 AAFs. AAFs are used to adjust contract rents o
 
 This document further extends the compliance date for HUD's final rule entitled Housing Opportunity Through Modernization Act of 2016: Implementation of Sections 102 and 104 (HOTMA final rule) for certain Community Planning and Development ("CPD") programs. Specifically, HUD is extending the compliance date for the Housing Opportunities for Persons With AIDS ("HOPWA"), Emergency Solution Grants (ESG), and Continuum of Care (CoC) programs ("CPD programs") until January 1, 2028. This action is necessary to allow jurisdictions, participants, and grantees additional time for HUD to finalize implem
 
-### 11. BLS: Home health care services employment, November 2026 — 1,906.80 thousands of jobs (+4.2% year over year)
+### 10. BLS: Home health care services employment, November 2026 — 1,906.80 thousands of jobs (+4.2% year over year)
 
 **Score:** Strong — 63/100  
 **Source:** bls-api (government_api)  
@@ -140,6 +121,17 @@ This document further extends the compliance date for HUD's final rule entitled 
 **Topics:** workforce, caregiving, aging_in_place  
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://data.bls.gov/timeseries/CES6562160001
+
+### 11. Prescription Drug Usage Among Medicaid Expansion Adults
+
+**Score:** Strong — 62/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/18/26  
+**Topics:** medicare_medicaid  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/
+
+This analysis uses 2024 Medicaid claims data to examine prescription drug utilization among Medicaid expansion adults, with a focus on those with chronic conditions, and illustrates the implications of losing prescription drug access for these Medicaid enrollees.
 
 ### 12. Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule
 
@@ -170,7 +162,29 @@ This notice announces the extension of the timeline for publication of a Medicar
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://data.bls.gov/timeseries/CES6562160003
 
-### 15. Notice of Certain Operating Cost Adjustment Factors for 2027
+### 15. Drug Overdose Deaths and Changing Federal Approaches to Substance Use Policy
+
+**Score:** Strong — 62/100  
+**Source:** kff-issue-briefs (web_release)  
+**Published:** undated  
+**Topics:** medicare_medicaid  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/mental-health/drug-overdose-deaths-and-changing-federal-approaches-to-substance-use-policy/
+
+Dec 21, 2026 Issue Brief This brief examines recent changes in federal substance use policy, particularly the shifts in policy direction during the second Trump administration. It looks at changes across four key areas: Medicaid, private insurance, and access to substance use disorder treatment; federal behavioral health infrastructure and treatment policy; drug control and enforcement; and homele
+
+### 16. Why Sleep Belongs in the Conversation About Incarceration and Rehabilitation
+
+**Score:** Strong — 61/100  
+**Source:** rand-research (institutional_rss)  
+**Published:** 12/21/26  
+**Topics:** sleep  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.rand.org/pubs/external_publications/EP71597.html
+
+This commentary argues that sleep belongs in discussions of incarceration and rehabilitation, describing how correctional conditions disrupt sleep and how poor sleep can hinder reentry after release.
+
+### 17. Notice of Certain Operating Cost Adjustment Factors for 2027
 
 **Score:** Strong — 61/100  
 **Source:** federal-register (regulatory_filing)  
@@ -181,7 +195,7 @@ This notice announces the extension of the timeline for publication of a Medicar
 
 This notice establishes operating cost adjustment factors (OCAFs) for project-based assistance contracts issued under Section 8 of the United States Housing Act of 1937 and renewed under the Multifamily Assisted Housing Reform and Affordability Act of 1997 (MAHRA) for eligible multifamily housing projects having an anniversary date on or after February 11, 2027. OCAFs are annual factors used to adjust Section 8 rents renewed under section 515 or section 524 of MAHRA. Additionally, OCAFs are part of an allowable method of rent adjustment for project-based voucher contracts pursuant to the provi
 
-### 16. Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval
+### 18. Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval
 
 **Score:** Strong — 61/100  
 **Source:** federal-register (regulatory_filing)  
@@ -192,7 +206,7 @@ This notice establishes operating cost adjustment factors (OCAFs) for project-ba
 
 This notice advises of the cause and effect of terminations of Direct Endorsement (DE) approval taken by HUD's Federal Housing Administration (FHA) against HUD-approved mortgagees through the FHA Credit Watch Termination Initiative. This notice includes a list of mortgagees that have had their DE Approval terminated.
 
-### 17. Medicare, Medicaid, and Children's Health Insurance Programs; Provider Enrollment Application Fee Amount for Calendar Year 2027
+### 19. Medicare, Medicaid, and Children's Health Insurance Programs; Provider Enrollment Application Fee Amount for Calendar Year 2027
 
 **Score:** Strong — 61/100  
 **Source:** federal-register (regulatory_filing)  
@@ -203,7 +217,7 @@ This notice advises of the cause and effect of terminations of Direct Endorsemen
 
 This notice announces a $776.00 calendar year 2027 application fee for institutional providers that are initially enrolling in the Medicare or Medicaid program or the Children's Health Insurance Program (CHIP); revalidating their Medicare, Medicaid, or CHIP enrollment; or adding a new Medicare practice location. This fee is required with any enrollment application submitted on or after January 1, 2027, and on or before December 31, 2027.
 
-### 18. BLS: Nursing care facilities employment, November 2026 — 1,598 thousands of jobs (+1.9% year over year)
+### 20. BLS: Nursing care facilities employment, November 2026 — 1,598 thousands of jobs (+1.9% year over year)
 
 **Score:** Strong — 61/100  
 **Source:** bls-api (government_api)  
@@ -212,7 +226,7 @@ This notice announces a $776.00 calendar year 2027 application fee for instituti
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://data.bls.gov/timeseries/CES6562310001
 
-### 19. BLS: Employment level, 65 years and over, November 2026 — 12,109 thousands of people (+3.6% year over year)
+### 21. BLS: Employment level, 65 years and over, November 2026 — 12,109 thousands of people (+3.6% year over year)
 
 **Score:** Strong — 61/100  
 **Source:** bls-api (government_api)  
@@ -221,7 +235,18 @@ This notice announces a $776.00 calendar year 2027 application fee for instituti
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://data.bls.gov/timeseries/LNU02000097
 
-### 20. Notice of Regulatory Waiver Requests Granted for the Second Quarter of Calendar Year 2026
+### 22. Justice in Aging’s Comment on Medicare Provider Directory Rule
+
+**Score:** Strong — 60/100  
+**Source:** justice-in-aging (institutional_rss)  
+**Published:** 12/15/26  
+**Topics:** medicare_medicaid  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://justiceinaging.org/justice-in-agings-comment-on-medicare-provider-directory-rule/
+
+The post Justice in Aging’s Comment on Medicare Provider Directory Rule appeared first on Justice in Aging .
+
+### 23. Notice of Regulatory Waiver Requests Granted for the Second Quarter of Calendar Year 2026
 
 **Score:** Strong — 60/100  
 **Source:** federal-register (regulatory_filing)  
@@ -232,7 +257,7 @@ This notice announces a $776.00 calendar year 2027 application fee for instituti
 
 Section 106 of the Department of Housing and Urban Development Reform Act of 1989 (the HUD Reform Act) requires HUD to publish quarterly Federal Register notices of all regulatory waivers that HUD has approved. Each notice covers the quarterly period since the previous Federal Register notice. The purpose of this notice is to comply with the requirements of section 106 of the HUD Reform Act. This notice contains a list of regulatory waivers granted by HUD during the period beginning on April 1, 2026, and ending on June 30, 2026.
 
-### 21. Health Care in the 2026 Midterm Election
+### 24. Health Care in the 2026 Midterm Election
 
 **Score:** Strong — 59/100  
 **Source:** kff-feed (institutional_rss)  
@@ -243,7 +268,7 @@ Section 106 of the Department of Housing and Urban Development Reform Act of 198
 
 This dashboard focuses on KFF’s analysis of the role health care costs and other health policy issues played in voters’ decisions in the 2026 midterm elections, including in key Senate races. It examines the role of rising health costs on voters’ decisions, views on the Trump administration’s health care policies, and opinions on the government’s role in health care amid discussions of Medicare for All.
 
-### 22. Manufactured Housing Consensus Committee (MHCC): Notice Inviting Nominations of Individuals To Serve on the Committee
+### 25. Manufactured Housing Consensus Committee (MHCC): Notice Inviting Nominations of Individuals To Serve on the Committee
 
 **Score:** Strong — 59/100  
 **Source:** federal-register (regulatory_filing)  
@@ -254,7 +279,7 @@ This dashboard focuses on KFF’s analysis of the role health care costs and oth
 
 The Department of Housing and Urban Development (HUD or the Department) invites the public to nominate individuals for appointment, with the approval of the Secretary, to the Manufactured Housing Consensus Committee, a federal advisory committee established by the National Manufactured Housing Construction and Safety Standards Act of 1974, as amended by the Manufactured Housing Improvement Act of 2000. HUD will make appointments from nominations submitted in response to this notice but prior nominations on file may also be considered for appointments. Current MHCC members whose first term ends
 
-### 23. Rate for Assessment on Direct Payment of Fees to Representatives in 2027
+### 26. Rate for Assessment on Direct Payment of Fees to Representatives in 2027
 
 **Score:** Strong — 59/100  
 **Source:** federal-register (regulatory_filing)  
@@ -265,7 +290,7 @@ The Department of Housing and Urban Development (HUD or the Department) invites 
 
 We are announcing the assessment percentage rate under the Social Security Act (Act) is 6.3 percent for 2027.
 
-### 24. Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly
+### 27. Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly
 
 **Score:** Strong — 59/100  
 **Source:** federal-register (regulatory_filing)  
@@ -276,7 +301,7 @@ We are announcing the assessment percentage rate under the Social Security Act (
 
 This proposed rule would revise the Medicare Advantage (Part C), Medicare Prescription Drug Benefit (Part D), and Programs of All- Inclusive Care for the Elderly regulations to implement changes related to marketing and communications, drug coverage, enrollment processes, special needs plans, and other programmatic areas. Additionally, it would establish and implement a mandatory Medicare Advantage (MA) CMS Innovation Center model.
 
-### 25. BLS: Continuing care retirement communities and assisted living employment, November 2026 — 1,024 thousands of jobs (+1.0% year over year)
+### 28. BLS: Continuing care retirement communities and assisted living employment, November 2026 — 1,024 thousands of jobs (+1.0% year over year)
 
 **Score:** Strong — 59/100  
 **Source:** bls-api (government_api)  
@@ -285,7 +310,7 @@ This proposed rule would revise the Medicare Advantage (Part C), Medicare Prescr
 **Coverage:** lightly covered — B2B 1, B2C 0  
 **Source URL:** https://data.bls.gov/timeseries/CES6562330001
 
-### 26. Perspectives on Prognostication and Hospice for Nursing Home Residents Living With Alzheimer's Disease and Related Dementias
+### 29. Perspectives on Prognostication and Hospice for Nursing Home Residents Living With Alzheimer's Disease and Related Dementias
 
 **Score:** Strong — 58/100  
 **Source:** rand-research (institutional_rss)  
@@ -296,7 +321,7 @@ This proposed rule would revise the Medicare Advantage (Part C), Medicare Prescr
 
 Interviews with nursing home clinicians, administrators, and researchers explored the value of an electronic health record-based prognostic tool for identifying nursing home residents with Alzheimer's disease and related dementias who may benefit from hospice, and what its implementation would require.
 
-### 27. Pauses in Federal Medicaid Funding for Minnesota: A Timeline of Events
+### 30. Pauses in Federal Medicaid Funding for Minnesota: A Timeline of Events
 
 **Score:** Strong — 57/100  
 **Source:** kff-feed (institutional_rss)  
@@ -307,18 +332,40 @@ Interviews with nursing home clinicians, administrators, and researchers explore
 
 Between February and December 2026, the Centers for Medicare and Medicaid Services (CMS) paused a cumulative $587.4 million in federal Medicaid funding for Minnesota, $556.8 million of which was paused based on criteria contested by the state.. This policy watch provides a timeline of events related to federal payment deferral and disallowance notices issued by CMS to Minnesota in 2026.
 
-### 28. From Broadband Deployment to Household Adoption
+### 31. Tracking Implementation of the 2025 Reconciliation Law Medicaid Work Requirements: Related Resources
 
 **Score:** Strong — 57/100  
-**Source:** rand-research (institutional_rss)  
-**Published:** 12/10/26  
-**Topics:** housing  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/11/26  
+**Topics:** medicare_medicaid  
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.rand.org/pubs/research_reports/RRA5168-1.html
+**Source URL:** https://www.kff.org/medicaid/medicaid-work-requirements-tracker-resources/
 
-Researchers analyzed 654 county-level broadband coverage expansions in the United States from 2016 to 2020. Expansions increased wired subscriptions by 4.5 per 100 housing units after five years, with rural and low-income areas seeing larger gains.
+KFF resources on the Medicaid work requirements in the 2025 Reconcilation law.
 
-### 29. Are Individuals Prepared for Family Risks to Retirement Security?
+### 32. Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements Implementation Questions
+
+**Score:** Strong — 57/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/11/26  
+**Topics:** medicare_medicaid  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/medicaid/medicaid-work-requirements-tracker-implementation-questions/
+
+A list of the implementation questions relating to the Medicaid work requirements in the 2025 Reconciliation law.
+
+### 33. Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements Data and Policies
+
+**Score:** Strong — 57/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/11/26  
+**Topics:** medicare_medicaid  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/medicaid/medicaid-work-requirements-tracker-state-national-data-and-policies/
+
+Detailed state and national data related to the 2025 Reconciliation Law Medicaid Work Requirements
+
+### 34. Are Individuals Prepared for Family Risks to Retirement Security?
 
 **Score:** Strong — 56/100  
 **Source:** center-retirement-research (web_release)  
@@ -329,7 +376,7 @@ Researchers analyzed 654 county-level broadband coverage expansions in the Unite
 
 Siyan Liu , and Gal Wettstein December 15, 2026
 
-### 30. BLS: Assisted living and CCRC average hourly earnings, October 2026 — 26.05 dollars per hour (+5.1% year over year)
+### 35. BLS: Assisted living and CCRC average hourly earnings, October 2026 — 26.05 dollars per hour (+5.1% year over year)
 
 **Score:** Strong — 56/100  
 **Source:** bls-api (government_api)  
@@ -338,62 +385,18 @@ Siyan Liu , and Gal Wettstein December 15, 2026
 **Coverage:** lightly covered — B2B 1, B2C 0  
 **Source URL:** https://data.bls.gov/timeseries/CES6562330003
 
-### 31. Prescription Drug Usage Among Medicaid Expansion Adults
-
-**Score:** Strong — 56/100  
-**Source:** kff-issue-briefs (web_release)  
-**Published:** undated  
-**Topics:** medicare_medicaid  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/
-
-Dec 18, 2026 Issue Brief This analysis uses 2024 Medicaid claims data to examine prescription drug utilization among Medicaid expansion adults, with a focus on those with chronic conditions, and illustrates the implications of losing prescription drug access for these Medicaid enrollees.
-
-### 32. Tracking Implementation of the 2025 Reconciliation Law Medicaid Work Requirements: Related Resources
+### 36. Pauses in Federal Medicaid Funding for California: A Timeline of Events
 
 **Score:** Worth a look — 53/100  
 **Source:** kff-feed (institutional_rss)  
-**Published:** 12/11/26  
+**Published:** 12/21/26  
 **Topics:** medicare_medicaid  
-**Coverage:** lightly covered — B2B 1, B2C 0  
-**Source URL:** https://www.kff.org/medicaid/medicaid-work-requirements-tracker-resources/
+**Coverage:** well covered — B2B 3, B2C 0  
+**Source URL:** https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-california-a-timeline-of-events/
 
-KFF resources on the Medicaid work requirements in the 2025 Reconcilation law.
+The Centers for Medicare and Medicaid Services (CMS) paused a cumulative $3.5B in federal Medicaid funding for California in FY 2026, $2.9B of which was spent on home care services provided through the state’s In-Home Supportive Services. This policy watch provides a timeline of events related to the three federal payment deferral notices issued by CMS.
 
-### 33. Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements Implementation Questions
-
-**Score:** Worth a look — 53/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/11/26  
-**Topics:** medicare_medicaid  
-**Coverage:** lightly covered — B2B 1, B2C 0  
-**Source URL:** https://www.kff.org/medicaid/medicaid-work-requirements-tracker-implementation-questions/
-
-A list of the implementation questions relating to the Medicaid work requirements in the 2025 Reconciliation law.
-
-### 34. Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements Data and Policies
-
-**Score:** Worth a look — 53/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/11/26  
-**Topics:** medicare_medicaid  
-**Coverage:** lightly covered — B2B 1, B2C 0  
-**Source URL:** https://www.kff.org/medicaid/medicaid-work-requirements-tracker-state-national-data-and-policies/
-
-Detailed state and national data related to the 2025 Reconciliation Law Medicaid Work Requirements
-
-### 35. Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements
-
-**Score:** Worth a look — 53/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/11/26  
-**Topics:** medicare_medicaid  
-**Coverage:** lightly covered — B2B 2, B2C 0  
-**Source URL:** https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/
-
-KFF's interactive tracks key data and policies that will affect how states implement Medicaid work requirements, which are required under the 2025 budget reconciliation law starting in January 2027. The tracker includes state-level data on Medicaid enrollment and renewal outcomes as well as current state enrollment and renewal policies.
-
-### 36. Housing Costs Aren’t Just a Gen Z Problem – Their Parents Also Pay a Price When Young Adults Buy Homes
+### 37. Housing Costs Aren’t Just a Gen Z Problem – Their Parents Also Pay a Price When Young Adults Buy Homes
 
 **Score:** Worth a look — 53/100  
 **Source:** center-retirement-research (web_release)  
@@ -402,7 +405,7 @@ KFF's interactive tracks key data and policies that will affect how states imple
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://crr.bc.edu/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes/
 
-### 37. Don’t Leave Health Insurance on Autopilot: With Medicare or an ACA Plan, It Might Pay to Switch
+### 38. Don’t Leave Health Insurance on Autopilot: With Medicare or an ACA Plan, It Might Pay to Switch
 
 **Score:** Worth a look — 53/100  
 **Source:** center-retirement-research (web_release)  
@@ -411,7 +414,7 @@ KFF's interactive tracks key data and policies that will affect how states imple
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://crr.bc.edu/dont-leave-health-insurance-on-autopilot-with-medicare-or-an-aca-plan-it-might-pay-to-switch/
 
-### 38. CFPB Joins Department of Justice and Other Federal Partners in Anti-Scam Efforts
+### 39. CFPB Joins Department of Justice and Other Federal Partners in Anti-Scam Efforts
 
 **Score:** Worth a look — 53/100  
 **Source:** cfpb-newsroom (institutional_rss)  
@@ -421,17 +424,6 @@ KFF's interactive tracks key data and policies that will affect how states imple
 **Source URL:** https://www.consumerfinance.gov/about-us/newsroom/cfpb-joins-department-of-justice-and-other-federal-partners-in-anti-scam-efforts/
 
 The CFPB joined the Department of Justice and federal partners to announce new and ongoing anti-scam efforts and protect consumers from financial fraud.
-
-### 39. Alliance Resources and Live Event Help Beneficiaries Navigate Medicare Open Enrollment Season
-
-**Score:** Worth a look — 53/100  
-**Source:** alliance-aging-research (institutional_rss)  
-**Published:** 10/15/26  
-**Topics:** medicare_medicaid  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.agingresearch.org/blog/alliance-resources-and-live-event-help-beneficiaries-navigate-medicare-open-enrollment-season/
-
-The post Alliance Resources and Live Event Help Beneficiaries Navigate Medicare Open Enrollment Season appeared first on Alliance for Aging Research .
 
 ### 40. How Well Do Individuals Recognize Family Risks to Retirement Security?
 
@@ -477,29 +469,40 @@ EBRI Press Release June 2, 2026 2 pages Summary Full Content
 
 EBRI Press Release April 21, 2026 2 pages Summary Full Content
 
-### 44. Sleep Duration and Daytime Sleepiness Among Adolescents
+### 44. Prescription Drug Usage Among Medicaid Expansion Adults
+
+**Score:** Worth a look — 49/100  
+**Source:** kff-issue-briefs (web_release)  
+**Published:** undated  
+**Topics:** medicare_medicaid  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/
+
+Dec 18, 2026 Issue Brief This analysis uses 2024 Medicaid claims data to examine prescription drug utilization among Medicaid expansion adults, with a focus on those with chronic conditions, and illustrates the implications of losing prescription drug access for these Medicaid enrollees.
+
+### 45. What 40 Years Has Taught Us Most: A Look Back on the Alliance’s Big 4-0 Celebration Year
 
 **Score:** Worth a look — 48/100  
-**Source:** rand-research (institutional_rss)  
-**Published:** 12/17/26  
-**Topics:** sleep  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.rand.org/pubs/external_publications/EP71595.html
+**Source:** alliance-aging-research (institutional_rss)  
+**Published:** 12/21/26  
+**Topics:** unclassified  
+**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
+**Source URL:** https://www.agingresearch.org/blog/what-40-years-has-taught-us-most-a-look-back-on-the-alliances-big-4-0-celebration-year/
 
-This cross-sectional study describes sleep duration, timing, and daytime sleepiness among US youths aged 12 to 21 and compares California youths, after the state's later school start time mandate, with peers in other states.
+The post What 40 Years Has Taught Us Most: A Look Back on the Alliance’s Big 4-0 Celebration Year appeared first on Alliance for Aging Research .
 
-### 45. Sleep Health Among Black Adults in the United States (2015-2025)
+### 46. State and Local Actions to Sustain and Support Sexual and Reproductive Health Care After Dobbs
 
 **Score:** Worth a look — 48/100  
-**Source:** rand-research (institutional_rss)  
-**Published:** 12/17/26  
-**Topics:** sleep  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.rand.org/pubs/external_publications/EP71594.html
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/21/26  
+**Topics:** unclassified  
+**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/womens-health-policy/state-and-local-actions-to-sustain-and-support-sexual-and-reproductive-health-care-after-dobbs/
 
-This scoping review maps research published from 2015 to 2025 on sleep health among Black adults in the United States across six sleep dimensions and identifies gaps in measurement, populations, and study design.
+This brief reviews approaches that states and local governments have used to provide supplemental funding for sexual and reproductive health care since Dobbs and how these appropriations have supported access to care.
 
-### 46. How Much Do People with Medicare Pay for Coverage?
+### 47. How Much Do People with Medicare Pay for Coverage?
 
 **Score:** Worth a look — 48/100  
 **Source:** kff-feed (institutional_rss)  
@@ -509,17 +512,6 @@ This scoping review maps research published from 2015 to 2025 on sleep health am
 **Source URL:** https://www.kff.org/medicare/how-much-do-people-with-medicare-pay-for-coverage/
 
 While Medicare covers a wide range of health care services, Medicare beneficiaries generally pay out-of-pocket for their monthly premiums, deductibles, and cost sharing for Medicare covered services. This brief provides an overview of the costs faced by Medicare beneficiaries in traditional Medicare, Medicare Advantage, and Medicare Part D, including premiums, deductibles, copays, and coinsurance, focusing on costs in 2027.
-
-### 47. Medicaid Enrollment & Spending Growth: FY 2026 & 2027
-
-**Score:** Worth a look — 48/100  
-**Source:** kff-issue-briefs (web_release)  
-**Published:** undated  
-**Topics:** medicare_medicaid  
-**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/medicaid/medicaid-enrollment-spending-growth-fy-2026-2027/
-
-Dec 10, 2026 Issue Brief This brief analyzes Medicaid enrollment and spending trends for FY 2026 and FY 2027, based on data from KFF's 26th annual survey of state Medicaid directors. Among the findings, total Medicaid spending is projected to grow by 8.2%, in FY 2027, while enrollment is expected to decline by 1.7%.
 
 ### 48. How Do Medicaid Policies for Home- and Community-Based Services Impact the Jobs and Wages of the Formal Care Workforce?
 
@@ -565,7 +557,40 @@ What would it take to fill 14 Wrigley Fields? That’s how Jack Callison, CEO of
 
 Technology companies serving older adults have rarely found a market that rewards them. Senior housing is one where the economics can work, and investors should look there first, suggests NIC’s AgeTech Focus Area Committee. AgeTech is one of the five strategic focus areas of the 2022 NIC Strategic…
 
-### 52. Delivering Wins for Family Caregivers in Medicare’s CY 2027 Physician Fee Schedule Final Rule
+### 52. Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household
+
+**Score:** Worth a look — 46/100  
+**Source:** federal-register (regulatory_filing)  
+**Published:** 12/21/26  
+**Topics:** unclassified  
+**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
+**Source URL:** https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in
+
+We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA household policy and increased the risk of improper SSI payments; the fact that very few PA households are based on one household member's receipt of RCA; 
+
+### 53. Sleep Duration and Daytime Sleepiness Among Adolescents
+
+**Score:** Worth a look — 46/100  
+**Source:** rand-research (institutional_rss)  
+**Published:** 12/17/26  
+**Topics:** sleep  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.rand.org/pubs/external_publications/EP71595.html
+
+This cross-sectional study describes sleep duration, timing, and daytime sleepiness among US youths aged 12 to 21 and compares California youths, after the state's later school start time mandate, with peers in other states.
+
+### 54. Sleep Health Among Black Adults in the United States (2015-2025)
+
+**Score:** Worth a look — 46/100  
+**Source:** rand-research (institutional_rss)  
+**Published:** 12/17/26  
+**Topics:** sleep  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.rand.org/pubs/external_publications/EP71594.html
+
+This scoping review maps research published from 2015 to 2025 on sleep health among Black adults in the United States across six sleep dimensions and identifies gaps in measurement, populations, and study design.
+
+### 55. Delivering Wins for Family Caregivers in Medicare’s CY 2027 Physician Fee Schedule Final Rule
 
 **Score:** Worth a look — 46/100  
 **Source:** national-alliance-caregiving (web_release)  
@@ -574,7 +599,7 @@ Technology companies serving older adults have rarely found a market that reward
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://www.caregiving.org/delivering-wins-for-family-caregivers-in-medicares-cy-2027-physician-fee-schedule-final-rule/
 
-### 53. New Research Finds Family Caregiving is Creating a Ripple Effect of Cumulative Financial Costs for Millions of Families
+### 56. New Research Finds Family Caregiving is Creating a Ripple Effect of Cumulative Financial Costs for Millions of Families
 
 **Score:** Worth a look — 46/100  
 **Source:** national-alliance-caregiving (web_release)  
@@ -583,7 +608,7 @@ Technology companies serving older adults have rarely found a market that reward
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://www.caregiving.org/new-research-finds-family-caregiving-is-creating-a-ripple-effect-of-cumulative-financial-costs-for-millions-of-families/
 
-### 54. National Alliance for Caregiving Selected As Workplace Innovation Now Challenge Awardee
+### 57. National Alliance for Caregiving Selected As Workplace Innovation Now Challenge Awardee
 
 **Score:** Worth a look — 46/100  
 **Source:** national-alliance-caregiving (web_release)  
@@ -592,7 +617,7 @@ Technology companies serving older adults have rarely found a market that reward
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://www.caregiving.org/national-alliance-for-caregiving-selected-as-workplace-innovation-now-challenge-awardee/
 
-### 55. Subscribe to the NIC Insider ▶
+### 58. Subscribe to the NIC Insider ▶
 
 **Score:** Worth a look — 46/100  
 **Source:** nic (web_release)  
@@ -603,7 +628,7 @@ Technology companies serving older adults have rarely found a market that reward
 
 NIC Insider: The most trusted and objective insights, exclusive data, and key senior housing industry access—delivered straight to your inbox monthly. In this edition: Care worker competition, lending and delinquency trends, 3Q rate data, senior housing technology funding, the consumer of the future, and our 2026 Research Year in Review. Subscribe to the NIC Insider ▶
 
-### 56. Lending Activity Remains Resilient in 1H 2026 as Delinquencies Fall and Construction Financing Lags
+### 59. Lending Activity Remains Resilient in 1H 2026 as Delinquencies Fall and Construction Financing Lags
 
 **Score:** Worth a look — 46/100  
 **Source:** nic (web_release)  
@@ -614,7 +639,7 @@ NIC Insider: The most trusted and objective insights, exclusive data, and key se
 
 NIC Analytics released the NIC Lending Trends Report for the first half (1H) of 2026. This complimentary report includes data trends spanning roughly ten years for senior housing and nursing care construction loans, mini-perm/bridge loans, permanent loans, and delinquencies from third quarter 2016 through second quarter 2026. The report is based…
 
-### 57. 3Q2026 Actual Rate Trends: Memory Care Rate Growth Slows and the Discount Widens
+### 60. 3Q2026 Actual Rate Trends: Memory Care Rate Growth Slows and the Discount Widens
 
 **Score:** Worth a look — 46/100  
 **Source:** nic (web_release)  
@@ -625,7 +650,7 @@ NIC Analytics released the NIC Lending Trends Report for the first half (1H) of 
 
 Data from the recently released 3Q 2026 NIC MAP Actual Rates Report showed that: Year-over-year rate growth across all rate categories for the memory care segment moderated compared with the prior quarter. In the assisted living segment, initial rate growth decelerated notably. For the independent living segment,…
 
-### 58. 2026 NIC Research Year In Review
+### 61. 2026 NIC Research Year In Review
 
 **Score:** Worth a look — 46/100  
 **Source:** nic (web_release)  
@@ -636,7 +661,7 @@ Data from the recently released 3Q 2026 NIC MAP Actual Rates Report showed that:
 
 The NIC Research & Analytics 2026 Year in Review report compiles the year's most impactful research, case studies, analyses, webinars, and more in one convenient location – your roadmap to navigating the future of senior housing and care.
 
-### 59. Measuring What Matters: Incorporating Family Caregiver Impact into Healthcare Decisions
+### 62. Measuring What Matters: Incorporating Family Caregiver Impact into Healthcare Decisions
 
 **Score:** Worth a look — 45/100  
 **Source:** national-alliance-caregiving (web_release)  
@@ -645,29 +670,16 @@ The NIC Research & Analytics 2026 Year in Review report compiles the year's most
 **Coverage:** lightly covered — B2B 1, B2C 1  
 **Source URL:** https://www.caregiving.org/caregiver-inclusive-value-initiative/
 
-### 60. Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household
+### 63. Workforce Research and Strategy Services
 
 **Score:** Worth a look — 44/100  
-**Source:** federal-register (regulatory_filing)  
-**Published:** 12/21/26  
-**Topics:** unclassified  
-**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in
+**Source:** phi-workforce (web_release)  
+**Published:** undated  
+**Topics:** workforce  
+**Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
+**Source URL:** https://www.phinational.org/service/workforce-research-strategy/
 
-We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA household policy and increased the risk of improper SSI payments; the fact that very few PA households are based on one household member's receipt of RCA; 
-
-### 61. Feeling Heard and Understood in Outpatient Palliative Care
-
-**Score:** Worth a look — 44/100  
-**Source:** rand-research (institutional_rss)  
-**Published:** 12/17/26  
-**Topics:** palliative_hospice  
-**Coverage:** lightly covered — B2B 1, B2C 0  
-**Source URL:** https://www.rand.org/pubs/external_publications/EP71583.html
-
-This prospective cohort study examines how feeling heard and understood changes over time in outpatient palliative care and how it relates to other aspects of patient experience and health status.
-
-### 62. Workforce Interventions
+### 64. Workforce Interventions
 
 **Score:** Worth a look — 44/100  
 **Source:** phi-workforce (web_release)  
@@ -676,7 +688,7 @@ This prospective cohort study examines how feeling heard and understood changes 
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://www.phinational.org/issue/workforce-interventions/
 
-### 63. Can Senior Housing and Nursing Care Compete for Care Workers Through 2035?
+### 65. Can Senior Housing and Nursing Care Compete for Care Workers Through 2035?
 
 **Score:** Worth a look — 44/100  
 **Source:** nic (web_release)  
@@ -687,7 +699,7 @@ This prospective cohort study examines how feeling heard and understood changes 
 
 The U.S. population age 80 and older is projected to grow substantially over the next decade. If assisted living, continuing care retirement communities (CCRCs), and skilled nursing maintain their 2025 capture rates, NIC Analytics estimates that they would require about 675,000 net additional jobs across four core care occupations…
 
-### 64. Justice in Aging’s response to the Senate Finance Committee’s Request for Information: Delivering an Affordable Home Care Guarantee for American Families
+### 66. Justice in Aging’s response to the Senate Finance Committee’s Request for Information: Delivering an Affordable Home Care Guarantee for American Families
 
 **Score:** Worth a look — 42/100  
 **Source:** justice-in-aging (institutional_rss)  
@@ -698,18 +710,7 @@ The U.S. population age 80 and older is projected to grow substantially over the
 
 The post Justice in Aging’s response to the Senate Finance Committee’s Request for Information: Delivering an Affordable Home Care Guarantee for American Families appeared first on Justice in Aging .
 
-### 65. Eight Key Facts About Non-Merger Provider Affiliations
-
-**Score:** Worth a look — 42/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/18/26  
-**Topics:** unclassified  
-**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/health-costs/eight-key-facts-about-non-merger-provider-affiliations/
-
-Hospitals, physicians, and other entities form many kinds of relationships that stop short of common ownership. This brief describes these non-merger affiliations, which have received less attention than mergers but can raise similar price and quality concerns.
-
-### 66. Finding Your New Year’s Resolve in 2027
+### 67. Finding Your New Year’s Resolve in 2027
 
 **Score:** Worth a look — 42/100  
 **Source:** alliance-aging-research (institutional_rss)  
@@ -720,18 +721,18 @@ Hospitals, physicians, and other entities form many kinds of relationships that 
 
 The post Finding Your New Year’s Resolve in 2027 appeared first on Alliance for Aging Research .
 
-### 67. Proposed Settlement will Require Maryland Department of Health to Inspect Nursing Homes for Health and Safety
+### 68. Feeling Heard and Understood in Outpatient Palliative Care
 
 **Score:** Worth a look — 42/100  
-**Source:** justice-in-aging (institutional_rss)  
+**Source:** rand-research (institutional_rss)  
 **Published:** 12/17/26  
-**Topics:** unclassified  
-**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://justiceinaging.org/proposed-settlement-will-require-maryland-department-of-health-to-inspect-nursing-homes-for-health-and-safety/
+**Topics:** palliative_hospice  
+**Coverage:** lightly covered — B2B 1, B2C 0  
+**Source URL:** https://www.rand.org/pubs/external_publications/EP71583.html
 
-On December 14, 2026, Judge Matthew J. Maddox in the United States District Court of Maryland issued preliminary approval of a proposed settlement in Connor v. Maryland Department of Health. The class action challenged the Department’s failure to investigate complaints and conduct legally required inspection surveys of the state’s nursing facilities. Plaintiffs are a group [&#8230;] The post Proposed Settlement will Require Maryland Department of Health to Inspect Nursing Homes for Health and Safety appeared first on Justice in Aging .
+This prospective cohort study examines how feeling heard and understood changes over time in outpatient palliative care and how it relates to other aspects of patient experience and health status.
 
-### 68. Can Equity Investments Help Social Security’s Long-Run Financing?
+### 69. Can Equity Investments Help Social Security’s Long-Run Financing?
 
 **Score:** Worth a look — 42/100  
 **Source:** center-retirement-research (web_release)  
@@ -742,7 +743,7 @@ On December 14, 2026, Judge Matthew J. Maddox in the United States District Cour
 
 Alicia H. Munnell , and Jean-Pierre Aubry May 19, 2026
 
-### 69. NADRC Webinar on Connecting People Living With Dementia to Local Resources Through Faith Communities
+### 70. NADRC Webinar on Connecting People Living With Dementia to Local Resources Through Faith Communities
 
 **Score:** Worth a look — 42/100  
 **Source:** acl-news (web_release)  
@@ -751,7 +752,7 @@ Alicia H. Munnell , and Jean-Pierre Aubry May 19, 2026
 **Coverage:** confirmed gap (beat is monitored, no match found) — B2B 0, B2C 0  
 **Source URL:** https://acl.gov/news-and-events/announcements/nadrc-webinar-connecting-people-living-dementia-local-resources
 
-### 70. Focus on Wandering & Elopement in Alzheimer’s Disease: Why It Happens and How to Keep Your Loved One Safe
+### 71. Focus on Wandering & Elopement in Alzheimer’s Disease: Why It Happens and How to Keep Your Loved One Safe
 
 **Score:** Worth a look — 41/100  
 **Source:** alliance-aging-research (institutional_rss)  
@@ -762,7 +763,7 @@ Alicia H. Munnell , and Jean-Pierre Aubry May 19, 2026
 
 The post Focus on Wandering & Elopement in Alzheimer&#8217;s Disease: Why It Happens and How to Keep Your Loved One Safe appeared first on Alliance for Aging Research .
 
-### 71. Planning for Social Security Uncertainty
+### 72. Planning for Social Security Uncertainty
 
 **Score:** Worth a look — 40/100  
 **Source:** center-retirement-research (web_release)  
@@ -771,7 +772,7 @@ The post Focus on Wandering & Elopement in Alzheimer&#8217;s Disease: Why It Hap
 **Coverage:** well covered — B2B 1, B2C 4  
 **Source URL:** https://crr.bc.edu/planning-for-social-security-uncertainty/
 
-### 72. Workforce Data Center
+### 73. Workforce Data Center
 
 **Score:** Worth a look — 40/100  
 **Source:** phi-workforce (web_release)  
@@ -780,27 +781,7 @@ The post Focus on Wandering & Elopement in Alzheimer&#8217;s Disease: Why It Hap
 **Coverage:** lightly covered — B2B 1, B2C 0  
 **Source URL:** https://www.phinational.org/policy-research/workforce-data-center/
 
-### 73. Workforce Research and Strategy Services
-
-**Score:** Worth a look — 40/100  
-**Source:** phi-workforce (web_release)  
-**Published:** undated  
-**Topics:** workforce  
-**Coverage:** lightly covered — B2B 1, B2C 0  
-**Source URL:** https://www.phinational.org/service/workforce-research-strategy/
-
-### 74. A Profile of Adults Ages 55–64 Who Are Uninsured
-
-**Score:** Background — 38/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/17/26  
-**Topics:** unclassified  
-**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/uninsured/a-profile-of-adults-ages-55-64-who-are-uninsured/
-
-Who are the 3.1 million uninsured adults ages 55-64? A new data note looks at why they lack coverage and what it means for their access to care and finances.
-
-### 75. Petition for Rulemaking of Joseph William Ramirez
+### 74. Petition for Rulemaking of Joseph William Ramirez
 
 **Score:** Background — 38/100  
 **Source:** federal-register (regulatory_filing)  
@@ -811,7 +792,7 @@ Who are the 3.1 million uninsured adults ages 55-64? A new data note looks at wh
 
 Please take notice that the Federal Trade Commission ("Commission") received a petition for rulemaking from Joseph William Ramirez and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.
 
-### 76. Petition for Rulemaking of the Association of Home Appliance Manufacturers
+### 75. Petition for Rulemaking of the Association of Home Appliance Manufacturers
 
 **Score:** Background — 38/100  
 **Source:** federal-register (regulatory_filing)  
@@ -822,7 +803,7 @@ Please take notice that the Federal Trade Commission ("Commission") received a p
 
 Please take notice that the Federal Trade Commission ("Commission") received a petition for rulemaking from the Association of Home Appliance Manufacturers and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.
 
-### 77. Petition for Rulemaking of Stephen N.B. Jones, Jr.
+### 76. Petition for Rulemaking of Stephen N.B. Jones, Jr.
 
 **Score:** Background — 38/100  
 **Source:** federal-register (regulatory_filing)  
@@ -833,7 +814,7 @@ Please take notice that the Federal Trade Commission ("Commission") received a p
 
 Please take notice that the Federal Trade Commission ("Commission") received a petition for rulemaking from Stephen N.B. Jones, Jr., and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.
 
-### 78. How Much Do People with Medicare Pay for Coverage?
+### 77. How Much Do People with Medicare Pay for Coverage?
 
 **Score:** Background — 38/100  
 **Source:** kff-issue-briefs (web_release)  
@@ -844,16 +825,27 @@ Please take notice that the Federal Trade Commission ("Commission") received a p
 
 Dec 14, 2026 Issue Brief While Medicare covers a wide range of health care services, Medicare beneficiaries generally pay out-of-pocket for their monthly premiums, deductibles, and cost sharing for Medicare covered services. This brief provides an overview of the costs faced by Medicare beneficiaries in traditional Medicare, Medicare Advantage, and Medicare Part D, including premiums, deductibles,
 
-### 79. National Health Spending Explorer
+### 78. Eight Key Facts About Non-Merger Provider Affiliations
+
+**Score:** Background — 36/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/18/26  
+**Topics:** unclassified  
+**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/health-costs/eight-key-facts-about-non-merger-provider-affiliations/
+
+Hospitals, physicians, and other entities form many kinds of relationships that stop short of common ownership. This brief describes these non-merger affiliations, which have received less attention than mergers but can raise similar price and quality concerns.
+
+### 79. A Profile of Adults Ages 55–64 Who Are Uninsured
 
 **Score:** Background — 36/100  
 **Source:** kff-feed (institutional_rss)  
 **Published:** 12/17/26  
 **Topics:** unclassified  
 **Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/health-costs/national-health-spending-explorer/
+**Source URL:** https://www.kff.org/uninsured/a-profile-of-adults-ages-55-64-who-are-uninsured/
 
-The Health Spending Explorer on the Peterson-KFF Health System Tracker helps users examine spending trends by federal, state and local governments, private companies, and individuals across different types of health services, including hospitals, physicians and clinics, and prescription drugs.
+Who are the 3.1 million uninsured adults ages 55-64? A new data note looks at why they lack coverage and what it means for their access to care and finances.
 
 ### 80. The Social Security Claiming Guide
 
@@ -943,7 +935,29 @@ The Board and the Bureau (collectively, Agencies) are finalizing amendments to t
 
 The OCC, the Board, and the Bureau are finalizing amendments to the official interpretations for their regulations that implement section 129H of the Truth in Lending Act (TILA). Section 129H of TILA establishes special appraisal requirements for "higher-risk mortgages," termed "higher-priced mortgage loans" or "HPMLs" in the agencies' regulations. The regulations provide that transactions of $25,000 or less are exempt from these requirements, adjusted annually based on any annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the 
 
-### 88. Evaluating California's Behavioral Health Integrated Plans for Older Adults
+### 88. Proposed Settlement will Require Maryland Department of Health to Inspect Nursing Homes for Health and Safety
+
+**Score:** Background — 34/100  
+**Source:** justice-in-aging (institutional_rss)  
+**Published:** 12/17/26  
+**Topics:** unclassified  
+**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
+**Source URL:** https://justiceinaging.org/proposed-settlement-will-require-maryland-department-of-health-to-inspect-nursing-homes-for-health-and-safety/
+
+On December 14, 2026, Judge Matthew J. Maddox in the United States District Court of Maryland issued preliminary approval of a proposed settlement in Connor v. Maryland Department of Health. The class action challenged the Department’s failure to investigate complaints and conduct legally required inspection surveys of the state’s nursing facilities. Plaintiffs are a group [&#8230;] The post Proposed Settlement will Require Maryland Department of Health to Inspect Nursing Homes for Health and Safety appeared first on Justice in Aging .
+
+### 89. National Health Spending Explorer
+
+**Score:** Background — 34/100  
+**Source:** kff-feed (institutional_rss)  
+**Published:** 12/17/26  
+**Topics:** unclassified  
+**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
+**Source URL:** https://www.kff.org/health-costs/national-health-spending-explorer/
+
+The Health Spending Explorer on the Peterson-KFF Health System Tracker helps users examine spending trends by federal, state and local governments, private companies, and individuals across different types of health services, including hospitals, physicians and clinics, and prescription drugs.
+
+### 90. Evaluating California's Behavioral Health Integrated Plans for Older Adults
 
 **Score:** Background — 34/100  
 **Source:** justice-in-aging (institutional_rss)  
@@ -954,7 +968,7 @@ The OCC, the Board, and the Bureau are finalizing amendments to the official int
 
 Transcript Yasmin Peled: Hello, everyone, and welcome to today's webinar presentation, Evaluating California's Behavioral Health Integrated Plans for Older Adults. I'm Yasmin Peled, director of California government affairs at Justice in Aging. Today, I'm joined by my colleague from Justice in Aging, Vivianne Mbaku, director of California behavioral health advocacy. Next slide. Before we begin, [&#8230;] The post Evaluating California&#039;s Behavioral Health Integrated Plans for Older Adults appeared first on Justice in Aging .
 
-### 89. The U.S. Government and Global Tuberculosis Efforts
+### 91. The U.S. Government and Global Tuberculosis Efforts
 
 **Score:** Background — 34/100  
 **Source:** kff-feed (institutional_rss)  
@@ -965,7 +979,7 @@ Transcript Yasmin Peled: Hello, everyone, and welcome to today's webinar present
 
 This fact sheet explains the U.S. government's role in addressing the global tuberculosis epidemic, including the history of U.S. involvement and funding trends.
 
-### 90. The U.S. & The Global Fund to Fight AIDS, Tuberculosis and Malaria
+### 92. The U.S. & The Global Fund to Fight AIDS, Tuberculosis and Malaria
 
 **Score:** Background — 34/100  
 **Source:** kff-feed (institutional_rss)  
@@ -976,7 +990,7 @@ This fact sheet explains the U.S. government's role in addressing the global tub
 
 This updated fact sheet examines the U.S. role in the Global Fund, an independent, multilateral financing entity that raises significant new resources to combat HIV/AIDS, tuberculosis (TB), and malaria in low- and middle- income countries.
 
-### 91. Potential Impacts of the Elimination of DEI Initiatives on Medical Education
+### 93. Potential Impacts of the Elimination of DEI Initiatives on Medical Education
 
 **Score:** Background — 34/100  
 **Source:** kff-feed (institutional_rss)  
@@ -987,7 +1001,7 @@ This updated fact sheet examines the U.S. role in the Global Fund, an independen
 
 This brief outlines the role of DEI initiatives in medical education, the impact and response to the Trump administration’s anti-DEI policies, and implications for these policies going forward.
 
-### 92. Older Women Have Much to Gain if Congress Improves Key Programs
+### 94. Older Women Have Much to Gain if Congress Improves Key Programs
 
 **Score:** Background — 34/100  
 **Source:** justice-in-aging (institutional_rss)  
@@ -998,7 +1012,7 @@ This brief outlines the role of DEI initiatives in medical education, the impact
 
 While many dream of retirement as an opportunity to spend time with family and enjoy new experiences, for some older women, it can be a vulnerable time filled with financial stress. Older women aged 65 and over, particularly Black and Latina women, face higher rates of poverty. Amid an affordability crisis, their ability to pay [&#8230;] The post Older Women Have Much to Gain if Congress Improves Key Programs appeared first on Justice in Aging .
 
-### 93. Still Up at Night: More Expert Views on AI in Health Care
+### 95. Still Up at Night: More Expert Views on AI in Health Care
 
 **Score:** Background — 34/100  
 **Source:** kff-feed (institutional_rss)  
@@ -1009,7 +1023,7 @@ While many dream of retirement as an opportunity to spend time with family and e
 
 The series ends where every episode did, with one question: what keeps you up at night? This time it is the guests we have not yet heard from on that question, from the lab bench to the hospital boardroom, from Berlin and Tel Aviv to the U.S. Their answers run from the promise of discovery to the risks of a technology no one fully controls. But first, Chip opens the episode with five lessons of his own, drawn from seven months of conversations, on where AI is taking health care and what it still has to prove.
 
-### 94. How Much Do Older Workers Value Retiree Health Insurance?
+### 96. How Much Do Older Workers Value Retiree Health Insurance?
 
 **Score:** Background — 34/100  
 **Source:** center-retirement-research (web_release)  
@@ -1020,7 +1034,7 @@ The series ends where every episode did, with one question: what keeps you up at
 
 Gal Wettstein October 6, 2026
 
-### 95. Abortion on the Ballot in 2026: Polling Insights from Voters in Four States
+### 97. Abortion on the Ballot in 2026: Polling Insights from Voters in Four States
 
 **Score:** Background — 33/100  
 **Source:** kff-feed (institutional_rss)  
@@ -1031,18 +1045,7 @@ Gal Wettstein October 6, 2026
 
 This dashboard provides KFF’s analysis of the role abortion played in voters’ decisions in the 2026 midterm elections, with a focus on four states with abortion-related ballot measures: Idaho, Missouri, Nevada, and Virginia. It examines support for each of the measures across groups, including additional questions in Missouri, where voters were asked to weigh in on a ballot measure that combined questions of abortion access with restrictions on gender-affirming care.
 
-### 96. Petition for Rulemaking of Alden Graham
-
-**Score:** Background — 33/100  
-**Source:** federal-register (regulatory_filing)  
-**Published:** 11/20/26  
-**Topics:** unclassified  
-**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://www.federalregister.gov/documents/2026/11/20/2026-23705/petition-for-rulemaking-of-alden-graham
-
-Please take notice that the Federal Trade Commission ("Commission") received a petition for rulemaking from Alden Graham and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.
-
-### 97. Events and Observances
+### 98. Events and Observances
 
 **Score:** Background — 32/100  
 **Source:** acl-news (web_release)  
@@ -1053,7 +1056,7 @@ Please take notice that the Federal Trade Commission ("Commission") received a p
 
 Additional Resources Events and Observances May is Older Americans Month and June 15 is World Elder Abuse Awareness Day. Learn more about these and other events and observances. Available for download ACL logos, fact sheets, ready-to-publish articles, infographics, and more.
 
-### 98. Available for download
+### 99. Available for download
 
 **Score:** Background — 32/100  
 **Source:** acl-news (web_release)  
@@ -1064,7 +1067,7 @@ Additional Resources Events and Observances May is Older Americans Month and Jun
 
 Additional Resources Events and Observances May is Older Americans Month and June 15 is World Elder Abuse Awareness Day. Learn more about these and other events and observances. Available for download ACL logos, fact sheets, ready-to-publish articles, infographics, and more.
 
-### 99. Global COVID-19 Tracker
+### 100. Global COVID-19 Tracker
 
 **Score:** Background — 31/100  
 **Source:** kff-feed (institutional_rss)  
@@ -1075,7 +1078,7 @@ Additional Resources Events and Observances May is Older Americans Month and Jun
 
 This tracker provides data on global COVID-19 cases and deaths by country, region, and income-level. Additionally, the tracker reports current closure, economic, and health system policy responses to the COVID-19 pandemic globally. This tracker will be updated as new data are available.
 
-### 100. The Advancing Global Health Annual Program Statement (AGH/APS) Mechanism: Supplementing the America First MOUs
+### 101. The Advancing Global Health Annual Program Statement (AGH/APS) Mechanism: Supplementing the America First MOUs
 
 **Score:** Background — 31/100  
 **Source:** kff-feed (institutional_rss)  
@@ -1086,29 +1089,7 @@ This tracker provides data on global COVID-19 cases and deaths by country, regio
 
 To shed greater light on U.S. global health efforts under the AFGHS, this analysis examines the Advancing Global Health APS (AGH/APS) award opportunities announced to date by looking at how funding may be directed across countries and selected areas of global health programming, painting a fuller picture of how continued U.S. global health investment may look in a post-USAID foreign aid landscape.
 
-### 101. About Six in Ten Surveyed Hospitals Used AI for Billing or Claims Purposes in 2025
-
-**Score:** Background — 31/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/11/26  
-**Topics:** unclassified  
-**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/health-costs/about-six-in-ten-surveyed-hospitals-used-ai-for-billing-or-claims-purposes-in-2025/
-
-This analysis describes the extent to which hospitals have adopted AI for billing and claims purposes, using data from the 2025 American Hospital Association (AHA) Information Technology (IT) Survey.
-
-### 102. Tracking Insurer Participation Changes in the ACA Marketplaces in 2027
-
-**Score:** Background — 31/100  
-**Source:** kff-feed (institutional_rss)  
-**Published:** 12/10/26  
-**Topics:** unclassified  
-**Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
-**Source URL:** https://www.kff.org/affordable-care-act/tracking-insurer-participation-changes-in-the-aca-marketplaces-in-2027/
-
-This interactive tracks announced insurer exits from and entries into the ACA Marketplaces for 2027.
-
-### 103. CFPB Announces Finalization of Rule to Streamline Mortgage Servicing for Borrowers Experiencing Payment Difficulties
+### 102. CFPB Announces Finalization of Rule to Streamline Mortgage Servicing for Borrowers Experiencing Payment Difficulties
 
 **Score:** Background — 31/100  
 **Source:** cfpb-newsroom (institutional_rss)  
@@ -1119,7 +1100,7 @@ This interactive tracks announced insurer exits from and entries into the ACA Ma
 
 Today, the Consumer Financial Protection Bureau announced the finalization of its rule entitled Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (Final Rule), delivering regulatory relief both for borrowers struggling to make payments and for mortgage servicers.
 
-### 104. ‘King of the Road’: Age-Related Changes Can Affect but Not End Behind-the-Wheel Independence
+### 103. ‘King of the Road’: Age-Related Changes Can Affect but Not End Behind-the-Wheel Independence
 
 **Score:** Background — 31/100  
 **Source:** alliance-aging-research (institutional_rss)  
@@ -1130,7 +1111,7 @@ Today, the Consumer Financial Protection Bureau announced the finalization of it
 
 The post ‘King of the Road’: Age-Related Changes Can Affect but Not End Behind-the-Wheel Independence appeared first on Alliance for Aging Research .
 
-### 105. Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans
+### 104. Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans
 
 **Score:** Background — 31/100  
 **Source:** cfpb-newsroom (institutional_rss)  
@@ -1141,7 +1122,7 @@ The post ‘King of the Road’: Age-Related Changes Can Affect but Not End Behi
 
 The CFPB, FRB, and OCC are announcing that the 2027 threshold for higher-priced mortgage loans that are subject to special appraisal requirements will increase from $34,200 to $35,500.
 
-### 106. Research Finds Family Caregivers Experience 40% More Days of Poor Mental Health Than Other U.S. Adults
+### 105. Research Finds Family Caregivers Experience 40% More Days of Poor Mental Health Than Other U.S. Adults
 
 **Score:** Background — 31/100  
 **Source:** national-alliance-caregiving (web_release)  
@@ -1150,7 +1131,7 @@ The CFPB, FRB, and OCC are announcing that the 2027 threshold for higher-priced 
 **Coverage:** lightly covered — B2B 1, B2C 0  
 **Source URL:** https://www.caregiving.org/research-finds-family-caregivers-experience-40-more-days-of-poor-mental-health-than-other-u-s-adults/
 
-### 107. Employers and Older Workers: 2006 and 2019 Surveys
+### 106. Employers and Older Workers: 2006 and 2019 Surveys
 
 **Score:** Background — 29/100  
 **Source:** center-retirement-research (web_release)  
@@ -1159,7 +1140,7 @@ The CFPB, FRB, and OCC are announcing that the 2027 threshold for higher-priced 
 **Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
 **Source URL:** https://crr.bc.edu/employers-and-older-workers-crr-survey-data/
 
-### 108. CFPB Expands Financial Education Resources to Support Families’ Use of Trump Accounts
+### 107. CFPB Expands Financial Education Resources to Support Families’ Use of Trump Accounts
 
 **Score:** Background — 28/100  
 **Source:** cfpb-newsroom (institutional_rss)  
@@ -1170,7 +1151,7 @@ The CFPB, FRB, and OCC are announcing that the 2027 threshold for higher-priced 
 
 Today the CFPB announced the release of five new family activities designed to help parents and caregivers talk with children about saving, investing, and planning for the future through tax-advantaged Trump Accounts.
 
-### 109. Agencies Announce Dollar Thresholds for Applicability of Truth in Lending and Consumer Leasing Rules for Consumer Credit and Lease Transactions
+### 108. Agencies Announce Dollar Thresholds for Applicability of Truth in Lending and Consumer Leasing Rules for Consumer Credit and Lease Transactions
 
 **Score:** Background — 28/100  
 **Source:** cfpb-newsroom (institutional_rss)  
@@ -1179,7 +1160,7 @@ Today the CFPB announced the release of five new family activities designed to h
 **Coverage:** unknown — no monitored publisher covers this beat — B2B 0, B2C 0  
 **Source URL:** https://www.consumerfinance.gov/about-us/newsroom/agencies-announce-dollar-thresholds-for-applicability-of-truth-in-lending-and-consumer-leasing-rules-for-consumer-credit-and-lease-transactions/
 
-### 110. Healthy Habits for the Holiday Season
+### 109. Healthy Habits for the Holiday Season
 
 **Score:** Background — 28/100  
 **Source:** alliance-aging-research (institutional_rss)  
@@ -1190,7 +1171,7 @@ Today the CFPB announced the release of five new family activities designed to h
 
 The post Healthy Habits for the Holiday Season appeared first on Alliance for Aging Research .
 
-### 111. New Videos Answer Common Vaccine Questions
+### 110. New Videos Answer Common Vaccine Questions
 
 **Score:** Background — 28/100  
 **Source:** alliance-aging-research (institutional_rss)  
@@ -1201,7 +1182,7 @@ The post Healthy Habits for the Holiday Season appeared first on Alliance for Ag
 
 The post New Videos Answer Common Vaccine Questions appeared first on Alliance for Aging Research .
 
-### 112. Supporting Our Seniors in Service this Veterans Day
+### 111. Supporting Our Seniors in Service this Veterans Day
 
 **Score:** Background — 28/100  
 **Source:** alliance-aging-research (institutional_rss)  
@@ -1211,6 +1192,15 @@ The post New Videos Answer Common Vaccine Questions appeared first on Alliance f
 **Source URL:** https://www.agingresearch.org/blog/supporting-our-seniors-in-service-this-veterans-day/
 
 The post Supporting Our Seniors in Service this Veterans Day appeared first on Alliance for Aging Research .
+
+### 112. Take Steps to Prevent Falls
+
+**Score:** Background — 28/100  
+**Source:** acl-news (web_release)  
+**Published:** undated  
+**Topics:** falls  
+**Coverage:** lightly covered — B2B 1, B2C 1  
+**Source URL:** https://acl.gov/news-and-events/acl-blog/take-steps-prevent-falls
 
 ### 113. We’re Hiring a Development Coordinator
 
@@ -1382,16 +1372,7 @@ Washington, D.C.—Today, the Consumer Financial Protection Bureau (CFPB) filed 
 
 Today, in the Consumer Financial Protection Bureau’s (CFPB) November 12, 2021 lawsuit against FirstCash, Inc., and nineteen subsidiaries alleging violations of the Military Lending Act (MLA), the parties reached a settlement and jointly filed a stipulated final judgment and proposed order, which if entered by the court, would resolve the lawsuit.
 
-### 129. Take Steps to Prevent Falls
-
-**Score:** Background — 24/100  
-**Source:** acl-news (web_release)  
-**Published:** undated  
-**Topics:** falls  
-**Coverage:** well covered — B2B 2, B2C 2  
-**Source URL:** https://acl.gov/news-and-events/acl-blog/take-steps-prevent-falls
-
-### 130. CFPB Amends Wise Order for Remittance Practices
+### 129. CFPB Amends Wise Order for Remittance Practices
 
 **Score:** Background — 22/100  
 **Source:** cfpb-newsroom (institutional_rss)  
@@ -1402,7 +1383,7 @@ Today, in the Consumer Financial Protection Bureau’s (CFPB) November 12, 2021 
 
 The CFPB amended its January 30, 2025 consent order with the international remittance company Wise resolving claims including advertising inaccurate fees and failing to properly disclose exchange rates and other costs.
 
-### 131. CFPB Announcement Regarding Enforcement Actions Related to Buy Now, Pay Later Loans
+### 130. CFPB Announcement Regarding Enforcement Actions Related to Buy Now, Pay Later Loans
 
 **Score:** Background — 22/100  
 **Source:** cfpb-newsroom (institutional_rss)  
@@ -1413,7 +1394,7 @@ The CFPB amended its January 30, 2025 consent order with the international remit
 
 The CFPB is announcing that it will not prioritize enforcement actions taken on the basis of the Truth in Lending (Regulation Z); Use of Digital User Accounts to Access Buy Now, Pay Later Loans, 89 Fed. Reg. 47,068 (May 31, 2024) (“Buy Now, Pay Later”).
 
-### 132. CFPB Keeps Its Enforcement and Supervision Resources Focused on Pressing Threats to Consumers
+### 131. CFPB Keeps Its Enforcement and Supervision Resources Focused on Pressing Threats to Consumers
 
 **Score:** Background — 22/100  
 **Source:** cfpb-newsroom (institutional_rss)  
@@ -1424,7 +1405,7 @@ The CFPB is announcing that it will not prioritize enforcement actions taken on 
 
 The CFPB is announcing that it will not prioritize enforcement or supervision actions with regard to entities that are currently outside the stay imposed under Texas Bankers Association v. CFPB, No. 24-40705 (CA5).
 
-### 133. CFPB Offers Regulatory Relief From Registration Requirements for Small Loan Providers
+### 132. CFPB Offers Regulatory Relief From Registration Requirements for Small Loan Providers
 
 **Score:** Background — 22/100  
 **Source:** cfpb-newsroom (institutional_rss)  
@@ -1435,7 +1416,7 @@ The CFPB is announcing that it will not prioritize enforcement or supervision ac
 
 The Consumer Financial Protection Bureau will not prioritize enforcement or supervision actions for entities that do not satisfy future deadlines to submit registration information under the regulation titled "Registry of Nonbank Covered Persons Subject to Certain Agency and Court Orders".
 
-### 134. 2024 HMDA Data on Mortgage Lending Now Available
+### 133. 2024 HMDA Data on Mortgage Lending Now Available
 
 **Score:** Background — 22/100  
 **Source:** cfpb-newsroom (institutional_rss)  
