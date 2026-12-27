@@ -1,9 +1,9 @@
 # AgingWire research intelligence digest
 
-Generated: 2026-12-26T16:23:45.503943+00:00
+Generated: 2026-12-27T16:58:33.009250+00:00
 
 Evidence candidates: **145** (0 new since the last run)  
-Media coverage items: **2123** from **103** working publisher feeds
+Media coverage items: **2061** from **103** working publisher feeds
 
 ## Bigger picture: feature pitch
 
@@ -45,12 +45,12 @@ No pitch on this run. Evidence is collected every day; the feature pitch is writ
 - Pitch to: Workspan Daily, SHRM HR News, Next Avenue, Caring.com
 - Source: https://data.bls.gov/timeseries/CES6562160001
 
-**Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges**
-- For readers: What a beneficiary should check about their own coverage, and by when.
-- For the trade: Payment, eligibility and compliance exposure for providers.
+**Racial Disparities in Health Care Costs and Affordability**
+- For readers: What it means for an older renter or owner weighing whether to stay put or move.
+- For the trade: Occupancy, development pipeline and pricing pressure for operators.
 - Competitive: Monitored trades cover this beat and have not written it.
-- Pitch to: Fierce Healthcare, Modern Healthcare, SeniorLiving.org, Bankrate Retirement
-- Source: https://www.kff.org/medicaid/medicaid-work-requirements-and-substance-use-disorders-exclusion-pathways-and-challenges/
+- Pitch to: Senior Housing News, Seniors Housing Business, Next Avenue, Retirement Living
+- Source: https://www.kff.org/racial-equity-and-health-policy/racial-disparities-in-health-care-costs-and-affordability/
 
 **From DC: New DOJ Guidance, HUD Mixed-Status Rule Blocked, and Medicaid Funding Challenge**
 - For readers: What a beneficiary should check about their own coverage, and by when.
@@ -106,11 +106,8 @@ No pitch on this run. Evidence is collected every day; the feature pitch is writ
 ## Research trends and continuity
 
 **Volume:** 145 evidence candidates, 0 first surfaced in this run.
-**Quieter topics:** dementia (-9), Medicare and Medicaid (-3), palliative and hospice care (-1), financial security (-1).
-**Sources that stopped returning items:** nia-news.
-**Sources that resumed:** alliance-aging-research.
 **Heaviest topics this run:** Medicare and Medicaid (36), housing (18), financial security (14), workforce (13), long-term care (6), caregiving (6).
-**Coverage posture:** 61 confirmed gaps, 56 on beats no monitored publisher covers.
+**Coverage posture:** 60 confirmed gaps, 58 on beats no monitored publisher covers.
 
 ## Evidence inventory
 
@@ -123,31 +120,31 @@ Top 25 of 145 candidates. Full detail for every item is in `outputs/latest-inven
 
 | # | Score | Item | Published | Coverage |
 | --: | --- | --- | --- | --- |
-| 1 | Strong (67) | [CMS refreshed dataset: 5 files refreshed, 11/20/26–12/20/26](https://data.cms.gov/provider-data/dataset/ct36-nrcq) | 12/20/26 | Reference |
+| 1 | Strong (69) | [CMS refreshed dataset: 5 files refreshed, 11/20/26–12/27/26](https://data.cms.gov/provider-data/dataset/ct36-nrcq) | 12/27/26 | Reference |
 | 2 | Strong (66) | [American Community Survey 2023 state aging and housing profile (52 states)](https://data.census.gov/table?q=DP05&y=2023) | undated | Gap |
 | 3 | Strong (64) | [Medicare and Medicaid Programs; Application From the Center for Improvement in Healthcare Quality for Continued Approval of Its Critical Access Hospital Accreditation Program](https://www.federalregister.gov/documents/2026/12/22/2026-26030/medicare-and-medicaid-programs-application-from-the-center-for-improvement-in-healthcare-quality-for) | 12/22/26 | Gap |
 | 4 | Strong (63) | [BLS: Home health care services employment, November 2026 — 1,906.80 thousands of jobs (+4.2% year over year)](https://data.bls.gov/timeseries/CES6562160001) | 11/01/26 | Gap |
-| 5 | Strong (62) | [Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges](https://www.kff.org/medicaid/medicaid-work-requirements-and-substance-use-disorders-exclusion-pathways-and-challenges/) | 12/23/26 | Gap |
-| 6 | Strong (62) | [Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies; Correction](https://www.federalregister.gov/documents/2026/12/23/2026-26168/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh) | 12/23/26 | Light |
-| 7 | Strong (62) | [How Has U.S. Spending on Health Care Changed Over Time?](https://www.kff.org/health-costs/how-has-health-spending-changed-over-time/) | 12/22/26 | Gap |
-| 8 | Strong (62) | [Racial Disparities in Health Care Costs and Affordability](https://www.kff.org/racial-equity-and-health-policy/racial-disparities-in-health-care-costs-and-affordability/) | 12/22/26 | Gap |
-| 9 | Strong (62) | [Social Security Acquiescence Ruling 26-1(2): Sczepanski v. Saul, 946 F.3d 152 (2d Cir. 2020): Considering Vocational Evidence About Employer Probationary-Period Practices and Policies at the Last Step of the Sequential Evaluation Process for Initial Claims and Continuing Disability Reviews](https://www.federalregister.gov/documents/2026/12/22/2026-25966/social-security-acquiescence-ruling-26-12-sczepanski-v-saul-946-f3d-152-2d-cir-2020-considering) | 12/22/26 | Gap |
-| 10 | Strong (62) | [Request for Information on Extending the Duration of Form SSA-827](https://www.federalregister.gov/documents/2026/12/22/2026-25964/request-for-information-on-extending-the-duration-of-form-ssa-827) | 12/22/26 | Gap |
-| 11 | Strong (62) | [BLS: Consumer Price Index, medical care, November 2026 — 594.67 index 1982-84=100 (+1.6% year over year)](https://data.bls.gov/timeseries/CUUR0000SAM) | 11/01/26 | Gap |
-| 12 | Strong (62) | [BLS: Home health care services average hourly earnings, October 2026 — 28.15 dollars per hour (+1.9% year over year)](https://data.bls.gov/timeseries/CES6562160003) | 10/01/26 | Gap |
-| 13 | Strong (61) | [Medicare Program; Inflation Reduction Act of 2022 (IRA) Medicare Drug Price Negotiation Program Final Guidance](https://www.federalregister.gov/documents/2026/12/21/2026-25858/medicare-program-inflation-reduction-act-of-2022-ira-medicare-drug-price-negotiation-program-final) | 12/21/26 | Gap |
-| 14 | Strong (61) | [Notice of Annual Factors for Determining Administrative Fees for the Section 8 Housing Choice Voucher, Mainstream, and Moderate Rehabilitation Programs](https://www.federalregister.gov/documents/2026/12/17/2026-25674/notice-of-annual-factors-for-determining-administrative-fees-for-the-section-8-housing-choice) | 12/17/26 | Gap |
-| 15 | Strong (61) | [Medicare Program; Renewal of the Medicare Evidence Development & Coverage Advisory Committee (MEDCAC)](https://www.federalregister.gov/documents/2026/12/16/2026-25548/medicare-program-renewal-of-the-medicare-evidence-development-and-coverage-advisory-committee-medcac) | 12/16/26 | Gap |
-| 16 | Strong (61) | [Section 8 Housing Assistance Payments Program-Annual Adjustment Factors, Fiscal Year 2027](https://www.federalregister.gov/documents/2026/12/16/2026-25534/section-8-housing-assistance-payments-program-annual-adjustment-factors-fiscal-year-2027) | 12/16/26 | Gap |
-| 17 | Strong (61) | [Housing Opportunity Through Modernization Act: Implementation of Sections 102 and 104; Further Extension of Compliance Date](https://www.federalregister.gov/documents/2026/12/15/2026-25479/housing-opportunity-through-modernization-act-implementation-of-sections-102-and-104-further) | 12/15/26 | Gap |
-| 18 | Strong (61) | [BLS: Nursing care facilities employment, November 2026 — 1,598 thousands of jobs (+1.9% year over year)](https://data.bls.gov/timeseries/CES6562310001) | 11/01/26 | Gap |
-| 19 | Strong (61) | [BLS: Employment level, 65 years and over, November 2026 — 12,109 thousands of people (+3.6% year over year)](https://data.bls.gov/timeseries/LNU02000097) | 11/01/26 | Gap |
+| 5 | Strong (62) | [Racial Disparities in Health Care Costs and Affordability](https://www.kff.org/racial-equity-and-health-policy/racial-disparities-in-health-care-costs-and-affordability/) | 12/22/26 | Gap |
+| 6 | Strong (62) | [Social Security Acquiescence Ruling 26-1(2): Sczepanski v. Saul, 946 F.3d 152 (2d Cir. 2020): Considering Vocational Evidence About Employer Probationary-Period Practices and Policies at the Last Step of the Sequential Evaluation Process for Initial Claims and Continuing Disability Reviews](https://www.federalregister.gov/documents/2026/12/22/2026-25966/social-security-acquiescence-ruling-26-12-sczepanski-v-saul-946-f3d-152-2d-cir-2020-considering) | 12/22/26 | Gap |
+| 7 | Strong (62) | [Request for Information on Extending the Duration of Form SSA-827](https://www.federalregister.gov/documents/2026/12/22/2026-25964/request-for-information-on-extending-the-duration-of-form-ssa-827) | 12/22/26 | Gap |
+| 8 | Strong (62) | [BLS: Consumer Price Index, medical care, November 2026 — 594.67 index 1982-84=100 (+1.6% year over year)](https://data.bls.gov/timeseries/CUUR0000SAM) | 11/01/26 | Gap |
+| 9 | Strong (62) | [BLS: Home health care services average hourly earnings, October 2026 — 28.15 dollars per hour (+1.9% year over year)](https://data.bls.gov/timeseries/CES6562160003) | 10/01/26 | Gap |
+| 10 | Strong (61) | [Medicare Program; Inflation Reduction Act of 2022 (IRA) Medicare Drug Price Negotiation Program Final Guidance](https://www.federalregister.gov/documents/2026/12/21/2026-25858/medicare-program-inflation-reduction-act-of-2022-ira-medicare-drug-price-negotiation-program-final) | 12/21/26 | Gap |
+| 11 | Strong (61) | [Notice of Annual Factors for Determining Administrative Fees for the Section 8 Housing Choice Voucher, Mainstream, and Moderate Rehabilitation Programs](https://www.federalregister.gov/documents/2026/12/17/2026-25674/notice-of-annual-factors-for-determining-administrative-fees-for-the-section-8-housing-choice) | 12/17/26 | Gap |
+| 12 | Strong (61) | [Medicare Program; Renewal of the Medicare Evidence Development & Coverage Advisory Committee (MEDCAC)](https://www.federalregister.gov/documents/2026/12/16/2026-25548/medicare-program-renewal-of-the-medicare-evidence-development-and-coverage-advisory-committee-medcac) | 12/16/26 | Gap |
+| 13 | Strong (61) | [Section 8 Housing Assistance Payments Program-Annual Adjustment Factors, Fiscal Year 2027](https://www.federalregister.gov/documents/2026/12/16/2026-25534/section-8-housing-assistance-payments-program-annual-adjustment-factors-fiscal-year-2027) | 12/16/26 | Gap |
+| 14 | Strong (61) | [Housing Opportunity Through Modernization Act: Implementation of Sections 102 and 104; Further Extension of Compliance Date](https://www.federalregister.gov/documents/2026/12/15/2026-25479/housing-opportunity-through-modernization-act-implementation-of-sections-102-and-104-further) | 12/15/26 | Gap |
+| 15 | Strong (61) | [BLS: Nursing care facilities employment, November 2026 — 1,598 thousands of jobs (+1.9% year over year)](https://data.bls.gov/timeseries/CES6562310001) | 11/01/26 | Gap |
+| 16 | Strong (61) | [BLS: Employment level, 65 years and over, November 2026 — 12,109 thousands of people (+3.6% year over year)](https://data.bls.gov/timeseries/LNU02000097) | 11/01/26 | Gap |
+| 17 | Strong (60) | [Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges](https://www.kff.org/medicaid/medicaid-work-requirements-and-substance-use-disorders-exclusion-pathways-and-challenges/) | 12/23/26 | Gap |
+| 18 | Strong (60) | [Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies; Correction](https://www.federalregister.gov/documents/2026/12/23/2026-26168/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh) | 12/23/26 | Light |
+| 19 | Strong (60) | [How Has U.S. Spending on Health Care Changed Over Time?](https://www.kff.org/health-costs/how-has-health-spending-changed-over-time/) | 12/22/26 | Gap |
 | 20 | Strong (60) | [Drug Overdose Deaths and Changing Federal Approaches to Substance Use Policy](https://www.kff.org/mental-health/drug-overdose-deaths-and-changing-federal-approaches-to-substance-use-policy/) | 12/21/26 | Gap |
 | 21 | Strong (60) | [Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule](https://www.federalregister.gov/documents/2026/12/10/2026-25135/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting) | 12/10/26 | Gap |
-| 22 | Strong (59) | [Medicaid Home Care in 2026: What to Know Ahead of the 2027 Policy Debates](https://www.kff.org/medicaid/medicaid-home-care-in-2026-what-to-know-ahead-of-the-2027-policy-debates/) | 12/23/26 | Light |
-| 23 | Strong (59) | [Notice of Certain Operating Cost Adjustment Factors for 2027](https://www.federalregister.gov/documents/2026/12/11/2026-25220/notice-of-certain-operating-cost-adjustment-factors-for-2027) | 12/11/26 | Gap |
-| 24 | Strong (59) | [Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval](https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval) | 12/07/26 | Gap |
-| 25 | Strong (59) | [Manufactured Housing Consensus Committee (MHCC): Notice Inviting Nominations of Individuals To Serve on the Committee](https://www.federalregister.gov/documents/2026/11/30/2026-24172/manufactured-housing-consensus-committee-mhcc-notice-inviting-nominations-of-individuals-to-serve-on) | 11/30/26 | Gap |
+| 22 | Strong (59) | [Notice of Certain Operating Cost Adjustment Factors for 2027](https://www.federalregister.gov/documents/2026/12/11/2026-25220/notice-of-certain-operating-cost-adjustment-factors-for-2027) | 12/11/26 | Gap |
+| 23 | Strong (59) | [Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval](https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval) | 12/07/26 | Gap |
+| 24 | Strong (59) | [Manufactured Housing Consensus Committee (MHCC): Notice Inviting Nominations of Individuals To Serve on the Committee](https://www.federalregister.gov/documents/2026/11/30/2026-24172/manufactured-housing-consensus-committee-mhcc-notice-inviting-nominations-of-individuals-to-serve-on) | 11/30/26 | Gap |
+| 25 | Strong (59) | [BLS: Continuing care retirement communities and assisted living employment, November 2026 — 1,024 thousands of jobs (+1.0% year over year)](https://data.bls.gov/timeseries/CES6562330001) | 11/01/26 | Light |
 
 </details>
 
