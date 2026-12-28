@@ -1,13 +1,34 @@
 # AgingWire research intelligence digest
 
-Generated: 2026-12-27T16:58:33.009250+00:00
+Generated: 2026-12-28T20:49:00.496464+00:00
 
 Evidence candidates: **145** (0 new since the last run)  
-Media coverage items: **2061** from **103** working publisher feeds
+Media coverage items: **2101** from **104** working publisher feeds
 
 ## Bigger picture: feature pitch
 
-No pitch on this run. Evidence is collected every day; the feature pitch is written Monday, Wednesday and Friday.
+*Worksheet, not a finished pitch — the angle and headline still need writing. Cluster: Medicare and Medicaid, cohesion 0.06.*
+
+**No single pattern.** Medicare and Medicaid was the busiest beat this run — 32 items from 7 sources — but they share a tag rather than a subject. Work these as separate leads:
+- **cms-provider-data** — CMS refreshed dataset: Medical Equipment Suppliers (12/27/26)
+- **federal-register** — Medicare and Medicaid Programs; Application From the Center for Improvement in Healthcare Quality for Continued Approval of Its… (12/22/26)
+- **kff-feed** — Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges (12/23/26)
+- **justice-in-aging** — From DC: New DOJ Guidance, HUD Mixed-Status Rule Blocked, and Medicaid Funding Challenge (12/18/26)
+- **center-retirement-research** — Don’t Leave Health Insurance on Autopilot: With Medicare or an ACA Plan, It Might Pay to Switch (12/03/26)
+- **kff-issue-briefs** — Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges
+
+**Why now:** the newest item is 1 day old; 19 of 32 are unmatched by the publishers being monitored; 3 break below the national level; 8 sit on structured data a chart can be built from.
+
+**Where it could land** (from the monitored registry, excluding anyone already found reporting it):
+- Consumer: SeniorLiving.org — Senior living, care, aging in place, finance, Medicare, technology, retirement, Tier 2. Major consumer senior-living publisher; useful target and competitor for state rankings/data studies.
+- Consumer: Bankrate Retirement — Retirement, Social Security, Medicare, long-term care, savings, Tier 2. Strong consumer finance target and frequent survey/data publisher.
+- Consumer: Forbes Retirement — Retirement, Social Security, Medicare, money, longevity, Tier 2. Broad amplification potential for national/state aging economics.
+- Trade: Fierce Healthcare — Payers, providers, policy, Medicare, digital health, finance, Tier 2. Strong secondary healthcare target for Medicare, access, utilization and aging-tech data.
+- Trade: Modern Healthcare — Healthcare business, policy, finance, workforce, Medicare/Medicaid, Tier 3. Prestige target for major aging-healthcare datasets with national significance.
+- Trade: InsuranceNewsNet — Annuities, life/LTC insurance, retirement, Medicare, Tier 2. Strong for long-term care insurance, retirement and longevity-finance data.
+
+**Also holding together this run:**
+- workforce — 3 sources, 6 items, 3 unmatched
 
 ## Story ideas
 
@@ -107,7 +128,7 @@ No pitch on this run. Evidence is collected every day; the feature pitch is writ
 
 **Volume:** 145 evidence candidates, 0 first surfaced in this run.
 **Heaviest topics this run:** Medicare and Medicaid (36), housing (18), financial security (14), workforce (13), long-term care (6), caregiving (6).
-**Coverage posture:** 60 confirmed gaps, 58 on beats no monitored publisher covers.
+**Coverage posture:** 60 confirmed gaps, 56 on beats no monitored publisher covers.
 
 ## Evidence inventory
 
@@ -139,19 +160,19 @@ Top 25 of 145 candidates. Full detail for every item is in `outputs/latest-inven
 | 17 | Strong (60) | [Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges](https://www.kff.org/medicaid/medicaid-work-requirements-and-substance-use-disorders-exclusion-pathways-and-challenges/) | 12/23/26 | Gap |
 | 18 | Strong (60) | [Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies; Correction](https://www.federalregister.gov/documents/2026/12/23/2026-26168/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh) | 12/23/26 | Light |
 | 19 | Strong (60) | [How Has U.S. Spending on Health Care Changed Over Time?](https://www.kff.org/health-costs/how-has-health-spending-changed-over-time/) | 12/22/26 | Gap |
-| 20 | Strong (60) | [Drug Overdose Deaths and Changing Federal Approaches to Substance Use Policy](https://www.kff.org/mental-health/drug-overdose-deaths-and-changing-federal-approaches-to-substance-use-policy/) | 12/21/26 | Gap |
-| 21 | Strong (60) | [Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule](https://www.federalregister.gov/documents/2026/12/10/2026-25135/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting) | 12/10/26 | Gap |
-| 22 | Strong (59) | [Notice of Certain Operating Cost Adjustment Factors for 2027](https://www.federalregister.gov/documents/2026/12/11/2026-25220/notice-of-certain-operating-cost-adjustment-factors-for-2027) | 12/11/26 | Gap |
-| 23 | Strong (59) | [Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval](https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval) | 12/07/26 | Gap |
-| 24 | Strong (59) | [Manufactured Housing Consensus Committee (MHCC): Notice Inviting Nominations of Individuals To Serve on the Committee](https://www.federalregister.gov/documents/2026/11/30/2026-24172/manufactured-housing-consensus-committee-mhcc-notice-inviting-nominations-of-individuals-to-serve-on) | 11/30/26 | Gap |
-| 25 | Strong (59) | [BLS: Continuing care retirement communities and assisted living employment, November 2026 — 1,024 thousands of jobs (+1.0% year over year)](https://data.bls.gov/timeseries/CES6562330001) | 11/01/26 | Light |
+| 20 | Strong (60) | [Medicare and Medicaid Programs; Hospital Condition of Participation: Prohibiting Sex-Rejecting Procedures for Children; Extension of Timeline for Publication of Final Rule](https://www.federalregister.gov/documents/2026/12/10/2026-25135/medicare-and-medicaid-programs-hospital-condition-of-participation-prohibiting-sex-rejecting) | 12/10/26 | Gap |
+| 21 | Strong (59) | [Notice of Certain Operating Cost Adjustment Factors for 2027](https://www.federalregister.gov/documents/2026/12/11/2026-25220/notice-of-certain-operating-cost-adjustment-factors-for-2027) | 12/11/26 | Gap |
+| 22 | Strong (59) | [Credit Watch Termination Initiative; Terminations of Direct Endorsement (DE) Approval](https://www.federalregister.gov/documents/2026/12/07/2026-24720/credit-watch-termination-initiative-terminations-of-direct-endorsement-de-approval) | 12/07/26 | Gap |
+| 23 | Strong (59) | [Manufactured Housing Consensus Committee (MHCC): Notice Inviting Nominations of Individuals To Serve on the Committee](https://www.federalregister.gov/documents/2026/11/30/2026-24172/manufactured-housing-consensus-committee-mhcc-notice-inviting-nominations-of-individuals-to-serve-on) | 11/30/26 | Gap |
+| 24 | Strong (59) | [BLS: Continuing care retirement communities and assisted living employment, November 2026 — 1,024 thousands of jobs (+1.0% year over year)](https://data.bls.gov/timeseries/CES6562330001) | 11/01/26 | Light |
+| 25 | Strong (57) | [Medicaid Home Care in 2026: What to Know Ahead of the 2027 Policy Debates](https://www.kff.org/medicaid/medicaid-home-care-in-2026-what-to-know-ahead-of-the-2027-policy-debates/) | 12/23/26 | Light |
 
 </details>
 
 ## Pipeline health
 
 Evidence sources: **16 ok**, **0 empty**, **2 error**  
-Publisher feeds: **103 working** of **132 in the registry** (26 error, 3 no feed found)
+Publisher feeds: **104 working** of **132 in the registry** (25 error, 3 no feed found)
 
 ### Evidence-source errors
 
